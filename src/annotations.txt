@@ -1,0 +1,428 @@
+# Format
+# ## section-id            -> following "= ..." line replaces the section intro (HTML)
+# @article-id | badge      -> status badge in the card header
+# Name | badge | *         -> badge for the list item whose first <b> is Name ; * = key item
+# ~ text                   -> bold the first occurrence of text in the card's prose (key zone)
+# + Label | html           -> add a fact line to the card
+
+## france
+= Gradient climatique clé : océanique à l'ouest, continental à l'est et au nord, méditerranéen au sud.
+= <b>Système :</b> AOC (appellation d'origine contrôlée, nom français) = AOP (appellation d'origine protégée, nom européen) : toute AOC est une AOP.<br>En dessous : IGP (indication géographique protégée, ex. Pays d'Oc), puis Vin de France.<br><b>Niveaux de l'AOC</b>, du plus large au plus précis :<br>→ <b>régionale</b> : Bordeaux, Bourgogne, Alsace, Champagne, Côtes du Rhône<br>→ <b>sous-régionale</b> : Haut-Médoc, Côtes du Rhône Villages, Muscadet Sèvre et Maine<br>→ <b>communale ou « village »</b> : Pauillac, Gevrey-Chambertin, Sancerre (on dit <b>cru</b> dans le Rhône et le Beaujolais)<br>→ <b>Premier Cru</b> puis <b>Grand Cru</b> : une parcelle (« climat » ou lieu-dit) en Bourgogne, à Chablis, en Alsace<br>À part : Bordeaux classe des châteaux, la Champagne des villages.
+= <b>Régions et appellations du programme :</b><br>→ <b>Bordeaux</b> : rive gauche (Médoc, Graves), rive droite (Saint-Émilion, Pomerol), Entre-Deux-Mers<br>→ <b>Dordogne et Sud-Ouest</b> : Bergerac, Monbazillac, Cahors, Madiran, Jurançon, IGP Côtes de Gascogne<br>→ <b>Bourgogne</b> : Chablis, Côte d'Or, Côte Chalonnaise, Mâconnais<br>→ <b>Beaujolais</b><br>→ <b>Alsace</b><br>→ <b>Val de Loire</b> : Pays nantais, Anjou-Saumur, Touraine, Centre<br>→ <b>Vallée du Rhône</b> : Rhône septentrional, Rhône méridional<br>→ <b>Sud de la France</b> : Languedoc, Roussillon, Provence<br>→ <b>Champagne</b>, et <b>crémants</b> des autres régions
+
+@bordeaux | AOC · régionale → communale
+Médoc / Haut-Médoc | AOC · sous-régionales
+Saint-Estèphe | AOC · communale
+Pauillac | AOC · communale | *
+Saint-Julien | AOC · communale
+Margaux | AOC · communale
+Graves / Pessac-Léognan | AOC · sous-régionales
+Sauternes & Barsac | AOC · communales (liquoreux) | *
+Saint-Émilion | AOC · communale (+ St-Émilion Grand Cru) | *
+Pomerol | AOC · communale
+Entre-Deux-Mers | AOC · sous-régionale
+Côtes de Bordeaux | AOC · sous-régionale
+Bordeaux / Bordeaux Supérieur | AOC · régionales
+
+@sud-ouest | AOC + IGP
+Bergerac | AOC · sous-régionale
+Monbazillac | AOC · communale (liquoreux)
+Cahors | AOC · sous-régionale | *
+Madiran | AOC · sous-régionale | *
+Côtes de Gascogne | IGP | *
+Jurançon | AOC · sous-régionale
+
+@bourgogne | AOC · régionale → Grand Cru
+~ Chablis
+~ Côte d'Or
+~ Mâconnais
+
+@chablis | AOC · communale → Grand Cru
+Chablis → Chablis Premier Cru → Chablis Grand Cru | AOC · communale → Grand Cru | *
+
+@cote-dor | AOC · communale → Grand Cru
+Gevrey-Chambertin | AOC · communale (+ Grands Crus) | *
+Vougeot | AOC · communale (+ Grand Cru)
+Vosne-Romanée | AOC · communale | *
+Nuits-Saint-Georges | AOC · communale
+Aloxe-Corton | AOC · communale (+ Grands Crus)
+Beaune | AOC · communale
+Pommard | AOC · communale
+Volnay | AOC · communale
+Meursault | AOC · communale | *
+Puligny-Montrachet | AOC · communale
+Chassagne-Montrachet | AOC · communale
+
+@chalonnaise | AOC · communale → Premier Cru
+Rully | AOC · communale | *
+Mercurey | AOC · communale | *
+Givry | AOC · communale
+Montagny | AOC · communale
+
+@maconnais | AOC · régionale → communale
+Mâcon, Mâcon-Villages, Mâcon + village | AOC · régionales | *
+Pouilly-Fuissé | AOC · communale (+ Premiers Crus) | *
+Saint-Véran | AOC · communale
+
+@beaujolais | AOC · régionale → communale (cru)
+Beaujolais → Beaujolais-Villages → 10 crus | AOC · régionale → communale (cru) | *
+Moulin-à-Vent, Morgon | AOC · communales (crus) | *
+Fleurie, Brouilly | AOC · communales (crus)
+
+@alsace | AOC · régionale → Grand Cru
+Alsace | AOC · régionale | *
+Alsace Grand Cru | AOC · Grand Cru (51) | *
+Vendanges Tardives (VT) | Mention
+Sélection de Grains Nobles (SGN) | Mention
+Crémant d'Alsace | AOC · régionale (mousseux) | *
+
+@loire-nantais | AOC · régionale → sous-régionale
+Muscadet | AOC · régionale | *
+
+@loire-anjou | AOC · régionale → communale
+Savennières | AOC · communale | *
+Coteaux du Layon | AOC · sous-régionale (+ villages) | *
+Anjou blanc / rouge | AOC · régionale
+Rosé d'Anjou, Cabernet d'Anjou | AOC · régionales
+Saumur-Champigny | AOC · sous-régionale | *
+Saumur | AOC · sous-régionale
+
+@loire-touraine | AOC · régionale → communale
+Vouvray | AOC · communales | *
+Chinon, Bourgueil | AOC · communales | *
+Touraine | AOC · régionale
+
+@loire-centre | AOC · communale
+Sancerre | AOC · communale | *
+Pouilly-Fumé | AOC · communale | *
+Menetou-Salon | AOC · communale
+
+@rhone-nord | AOC · communale (cru)
+Côte-Rôtie | AOC · communale (cru) | *
+Condrieu | AOC · communale (cru) | *
+Saint-Joseph | AOC · communale (cru)
+Hermitage | AOC · communale (cru) | *
+Crozes-Hermitage | AOC · communale (cru)
+Cornas | AOC · communale (cru)
+
+@rhone-sud | AOC · régionale → communale (cru)
+Côtes du Rhône | AOC · régionale | *
+Côtes du Rhône Villages | AOC · régionale (avec ou sans village)
+Châteauneuf-du-Pape | AOC · communale (cru) | *
+Gigondas | AOC · communale (cru) | *
+Vacqueyras | AOC · communale (cru)
+Lirac | AOC · communale (cru)
+Tavel | AOC · communale (cru, rosé)
+Beaumes-de-Venise | AOC · communale (cru) + AOC VDN
+
+@languedoc | AOC + IGP
+Languedoc | AOC · régionale
+Corbières | AOC · sous-régionale | *
+Minervois | AOC · sous-régionale | *
+Fitou | AOC · sous-régionale
+Picpoul de Pinet | AOC · sous-régionale
+Pays d'Oc | IGP | *
+
+@roussillon | AOC · régionale → sous-régionale
+Côtes du Roussillon | AOC · régionale
+Côtes du Roussillon Villages | AOC · sous-régionale (+ villages) | *
+
+@provence | AOC · régionale → communale
+Côtes de Provence | AOC · régionale (+ dénominations de terroir) | *
+Bandol | AOC · communale | *
+
+@champagne | AOC · régionale
+Non millésimé (NV) | Style | *
+Millésimé | Mention | *
+Blanc de Blancs / Blanc de Noirs | Mention | *
+Rosé | Style
+Grand Cru / Premier Cru | Mention (classement des villages)
+
+@cremants | AOC · régionale (mousseux)
+Crémant d'Alsace | AOC · régionale | *
+Crémant de Bourgogne | AOC · régionale | *
+Crémant de Loire, Saumur mousseux, Vouvray mousseux | AOC · régionale + communales | *
+
+## allemagne
+= Parmi les vignobles les plus septentrionaux (47-52° N). Les meilleurs sites bordent le Rhin et ses affluents : la rivière adoucit les températures et réfléchit la lumière, les pentes raides orientées sud captent le soleil.
+= <b>Régions et appellations du programme :</b><br>→ <b>Mosel</b><br>→ <b>Rheingau</b><br>→ <b>Nahe</b>, <b>Rheinhessen</b><br>→ <b>Pfalz</b><br>→ <b>Baden</b>, <b>Franken</b>, <b>Ahr</b>
+
+@allemagne-general | Anbaugebiete · 13 régions
+@allemagne-legal | Qualitätswein + Prädikatswein
+@mosel | Anbaugebiet · région
+Bernkastel, Piesport, Wehlen | Communes | *
+@rheingau | Anbaugebiet · région
+Johannisberg, Rüdesheim | Communes
+@nahe-rheinhessen | Anbaugebiet · 2 régions
+Nahe | Anbaugebiet · région
+Rheinhessen | Anbaugebiet · région | *
+Schlossböckelheim, Nierstein | Communes
+@pfalz | Anbaugebiet · région
+Forst, Deidesheim | Communes
+@baden-franken | Anbaugebiet · 3 régions
+Baden | Anbaugebiet · région | *
+Franken | Anbaugebiet · région | *
+Ahr | Anbaugebiet · région | *
+
+## autriche
+= <b>Système :</b><br>→ Wein (« vin »)<br>→ Landwein (« vin de pays ») = IGP<br>→ Qualitätswein (« vin de qualité ») = AOP<br><b>DAC</b> (Districtus Austriae Controllatus, « district autrichien contrôlé ») : appellations régionales liées à un style typique.<br>Mentions de maturité (Prädikat) comme en Allemagne.
+= <b>Régions et appellations du programme :</b><br>→ <b>Niederösterreich</b> : Wachau DAC, Weinviertel DAC<br>→ <b>Burgenland</b><br>→ <b>Steiermark</b><br>→ <b>Wien</b>
+
+@autriche-general | Qualitätswein + DAC
+Wachau | DAC | *
+Weinviertel | DAC | *
+Burgenland | Région
+Steiermark (Styrie) | Région
+Wien (Vienne) | Région
+
+## hongrie
+= <b>Système :</b><br>→ <b>OEM</b> (oltalom alatt álló eredetmegjelölés) = AOP<br>→ <b>OFJ</b> (oltalom alatt álló földrajzi jelzés) = IGP<br>Tokaj est une OEM régionale.
+
+@tokaj | OEM · régionale
+Tokaji Aszú | OEM Tokaj · style | *
+Eszencia | OEM Tokaj · style
+Late Harvest | OEM Tokaj · style
+Furmint sec | OEM Tokaj · style (sec)
+
+## grece
+= Climat méditerranéen chaud ; ce sont l'altitude et la mer qui rafraîchissent. Force du pays : ses cépages autochtones.
+= <b>Système :</b><br>→ <b>POP</b> / ΠΟΠ (« appellation d'origine protégée ») = AOP : Naoussa, Nemea, Santorin, Mantinia<br>→ <b>PGE</b> / ΠΓΕ (« indication géographique protégée ») = IGP, anciennement Topikos Oinos (« vin de pays »)<br>→ vin sans IG
+= <b>Régions et appellations du programme :</b><br>→ <b>Macédoine</b> : Naoussa<br>→ <b>Péloponnèse</b> : Nemea<br>→ <b>Cyclades</b> : Santorin
+
+@naoussa | POP
+@nemea | POP
+@santorin | POP
+
+## italie
+= Des Alpes à la Sicile : les montagnes (Alpes, Apennins) et la mer modèrent un climat globalement chaud.
+= <b>Système :</b><br>→ <b>DOCG</b> (Denominazione di Origine Controllata e Garantita, « contrôlée et garantie ») = AOP<br>→ <b>DOC</b> (« contrôlée ») = AOP<br>→ <b>IGT</b> (Indicazione Geografica Tipica, « typique ») = IGP<br>→ Vino<br><b>Mentions :</b><br>Classico (« classique ») : zone historique d'origine<br>Superiore (« supérieur ») : plus d'alcool ou plus de vieillissement<br>Riserva (« réserve ») : vieillissement plus long<br>Rosso di… (« rouge de… ») : version plus jeune et plus simple
+= <b>Régions et appellations du programme :</b><br>→ <b>Italie du Nord</b> : Trentin-Haut-Adige, Frioul-Vénétie Julienne, Vénétie, Piémont<br>→ <b>Italie centrale</b> : Toscane, Ombrie, Latium, Marches, Abruzzes<br>→ <b>Italie du Sud</b> : Campanie, Basilicate, Pouilles, Sicile
+
+@trentin-haut-adige | DOC
+Alto Adige | DOC | *
+@frioul | DOCG + DOC
+Collio, Friuli Colli Orientali | DOC | *
+Friuli Grave | DOC
+@venetie | DOCG + DOC
+Soave / Soave Classico | DOC | *
+Valpolicella | DOC
+Valpolicella Ripasso | DOC
+Amarone della Valpolicella | DOCG | *
+Recioto della Valpolicella | DOCG
+Prosecco | DOC
+Conegliano Valdobbiadene Prosecco Superiore | DOCG | *
+Pinot Grigio delle Venezie | DOC
+@piemont | DOCG + DOC
+Barolo | DOCG | *
+Barbaresco | DOCG | *
+Barbera d'Asti | DOCG | *
+Dolcetto d'Alba | DOC
+Gavi | DOCG
+Asti | DOCG
+@toscane | DOCG + DOC + IGT
+Chianti | DOCG
+Chianti Classico | DOCG | *
+Brunello di Montalcino | DOCG | *
+Vino Nobile di Montepulciano | DOCG
+Bolgheri et IGT Toscana | DOC + IGT | *
+@italie-centre | DOCG + DOC
+Frascati | DOC
+Orvieto | DOC
+Verdicchio dei Castelli di Jesi | DOC | *
+Montepulciano d'Abruzzo | DOC | *
+@italie-sud | DOCG + DOC
+Taurasi | DOCG | *
+Fiano di Avellino | DOCG | *
+Greco di Tufo | DOCG
+Aglianico del Vulture | DOC (Superiore : DOCG)
+Primitivo | Cépage | *
+Salice Salentino | DOC
+@sicile | DOCG + DOC + IGT
+Etna | DOC | *
+Sicilia, Terre Siciliane | DOC + IGT | *
+
+## espagne
+= Trois climats : océanique au nord-ouest (vert, humide), continental chaud et sec sur le plateau central de la Meseta (« plateau », 600-900 m), méditerranéen à l'est.
+= <b>Système</b>, du plus strict au plus large :<br>→ <b>VP</b> (Vino de Pago, « vin de domaine ») : un seul domaine d'exception<br>→ <b>DOCa</b> (Denominación de Origen Calificada, « qualifiée » ; DOQ en catalan) : seulement Rioja et Priorat<br>→ <b>DO</b> (Denominación de Origen, « appellation d'origine »)<br>→ <b>VT</b> (Vino de la Tierra, « vin de pays ») = IGP<br>→ Vino de España<br>VP, DOCa et DO sont des AOP.
+= <b>Vieillissement des rouges</b> (règle générale ; Rioja et Ribera entre parenthèses) :<br>→ Joven (« jeune ») : peu ou pas d'élevage<br>→ Crianza (« élevage ») : 24 mois dont 6 en fût (12 en fût)<br>→ Reserva (« réserve ») : 36 mois dont 12 en fût<br>→ Gran Reserva (« grande réserve ») : 60 mois dont 18 en fût (24 en fût)
+= <b>Régions et appellations du programme :</b><br>→ <b>Haut-Èbre</b> : Rioja (DOCa), Navarra, Calatayud, Cariñena<br>→ <b>Catalogne</b> : Penedès, Cava, Priorat (DOCa)<br>→ <b>Vallée du Duero</b> : Ribera del Duero, Toro, Rueda<br>→ <b>Nord-Ouest</b> : Rías Baixas, Bierzo<br>→ <b>Levant</b> : Valencia, Jumilla, Yecla<br>→ <b>Castille-La Manche</b> : La Mancha, Valdepeñas<br>→ <b>Andalousie</b> (vins fortifiés) : Jerez (Xérès)
+
+@rioja | DOCa
+@navarre-aragon | DO
+Navarra | DO | *
+Calatayud, Cariñena | DO | *
+@priorat | DOCa (DOQ en catalan)
+@penedes-cava | DO
+Penedès | DO
+@ribera | DO
+@toro-rueda | DO
+Toro | DO | *
+Rueda | DO | *
+@bierzo | DO
+@rias-baixas | DO
+@la-mancha | DO
+@levante | DO
+@xeres | DO
+Fino | Style · sec | *
+Manzanilla | Style · sec (DO Manzanilla-Sanlúcar)
+Amontillado | Style · sec | *
+Palo Cortado | Style · sec
+Oloroso | Style · sec | *
+Pedro Ximénez (PX) | Style · très doux
+
+## portugal
+= Très riche en cépages autochtones.
+= <b>Système :</b><br>→ <b>DOC</b> (Denominação de Origem Controlada, « appellation d'origine contrôlée ») = AOP<br>→ <b>Vinho Regional</b> (« vin régional ») = IGP<br>→ Vinho (« vin »)
+= <b>Régions et appellations du programme :</b><br>→ <b>Vinho Verde</b><br>→ <b>Douro</b> : vins tranquilles et Porto<br>→ <b>Dão</b>, <b>Bairrada</b><br>→ <b>Alentejo</b>, <b>Lisboa</b>
+
+@vinho-verde | DOC
+@douro | DOC
+@porto | DOC
+Ruby | Style · doux
+LBV (Late Bottled Vintage) | Style · doux | *
+Vintage | Style · doux | *
+Tawny | Style · doux | *
+@dao-bairrada | DOC
+Dão | DOC | *
+Bairrada | DOC | *
+@alentejo | DOC + Vinho Regional
+Alentejo | DOC + Vinho Regional | *
+Lisboa | Vinho Regional + DOC
+
+## usa
+= <b>Système :</b> <b>AVA</b> (American Viticultural Area, « zone viticole américaine ») : zone purement géographique, sans règles de cépage, de rendement ou de pratique.<br>Du plus large au plus précis :<br>→ <b>État</b> (California) : 100 % de raisins de l'État<br>→ <b>Comté</b> (Sonoma County) : 75 %<br>→ <b>AVA</b> (Napa Valley) : 85 %<br>→ <b>Sous-AVA</b> (Oakville, dans Napa Valley) : 85 %<br>Nom de cépage sur l'étiquette : 75 % (Oregon : 90 % pour la plupart des cépages).
+= <b>Régions et appellations du programme :</b><br>→ <b>Californie</b> : North Coast (Napa Valley, Sonoma, Mendocino), Central Coast (Santa Cruz Mountains, Monterey, Paso Robles, Santa Barbara), Central Valley<br>→ <b>Oregon</b> : Willamette Valley<br>→ <b>Washington</b> : Columbia Valley, Yakima Valley<br>→ <b>New York</b> : Finger Lakes
+
+@californie | État
++ Zones clés | <strong class="kz">North Coast</strong> (Napa, Sonoma, Mendocino), <strong class="kz">Central Coast</strong> (de Santa Cruz à Santa Barbara), <strong class="kz">Central Valley</strong> (volume).
+@napa | AVA
+Los Carneros | AVA (partagée avec Sonoma)
+Stags Leap District | AVA | *
+Oakville, Rutherford | AVA | *
+Howell Mountain, Mount Veeder | AVA (montagne) | *
+@sonoma | Comté + AVA
+Sonoma Coast | AVA | *
+Russian River Valley | AVA | *
+Alexander Valley | AVA | *
+Dry Creek Valley | AVA
+@californie-autres | Comté + AVA
+Mendocino (Anderson Valley) | Comté + AVA
+Santa Cruz Mountains | AVA
+Monterey | Comté + AVA | *
+Paso Robles | AVA | *
+Santa Maria Valley (Santa Barbara) | AVA | *
+Central Valley (San Joaquin) | Région (Lodi : AVA)
+@oregon | AVA
+@washington | AVA
+Columbia Valley | AVA | *
+Yakima Valley | AVA | *
+@new-york | AVA
+
+## canada
+= <b>Système :</b> <b>VQA</b> (Vintners Quality Alliance, « alliance qualité des vignerons ») garantit l'origine et la qualité.<br>→ Ontario : Niagara Peninsula<br>→ Colombie-Britannique : Okanagan Valley<br>Icewine (« vin de glace ») : mention strictement encadrée.
+= <b>Régions et appellations du programme :</b><br>→ <b>Ontario</b> : Niagara Peninsula<br>→ <b>Colombie-Britannique</b> : Okanagan Valley
+
+@ontario | VQA
++ Zones clés | <strong class="kz">Niagara Peninsula</strong> : la principale zone.
+@okanagan | VQA
++ Zones clés | <strong class="kz">Sud de la vallée</strong> (plus chaud, plus sec) : rouges ; <strong class="kz">nord de la vallée</strong> (plus frais) : blancs.
+
+## chili
+= <b>Système :</b> <b>DO</b> (Denominación de Origen, « appellation d'origine ») emboîtées :<br>→ <b>Région</b> : Coquimbo, Aconcagua, Vallée centrale (Valle Central), Sud (Sur)<br>→ <b>Sous-région</b> : une vallée (Maipo, Rapel…)<br>→ <b>Zone</b> : ex. Colchagua<br>Depuis 2011, mentions selon la distance à la mer : <b>Costa</b> (« côte »), <b>Entre Cordilleras</b> (« entre cordillères »), <b>Andes</b>.<br>Règle des 75 % (85 % pour l'export vers l'UE).
+= <b>Régions et appellations du programme :</b><br>→ <b>Coquimbo</b> : Elqui, Limarí<br>→ <b>Aconcagua</b> : Aconcagua, Casablanca, San Antonio (Leyda)<br>→ <b>Vallée centrale</b> : Maipo, Cachapoal, Colchagua, Curicó, Maule<br>→ <b>Sud</b> : Itata, Bío-Bío, Malleco
+
+@chili-general | DO
+~ Costa
+~ Entre Cordilleras
+Elqui, Limarí | DO · sous-régions
+Aconcagua Valley | DO · sous-région
+Casablanca Valley | DO · sous-région | *
+San Antonio (Leyda) | DO · sous-région (Leyda : zone)
+Maipo | DO · sous-région | *
+Cachapoal, Colchagua | DO · zones | *
+Curicó | DO · sous-région
+Maule | DO · sous-région
+Itata, Bío-Bío, Malleco | DO · sous-régions
+
+## argentine
+= <b>Système :</b> <b>IG</b> (Indicación Geográfica, « indication géographique ») emboîtées :<br>→ région<br>→ province (ex. Mendoza)<br>→ département ou vallée (ex. Valle de Uco, Luján de Cuyo)<br>Deux <b>DOC</b> seulement (Denominación de Origen Controlada, « appellation contrôlée ») : Luján de Cuyo et San Rafael.
+= <b>Régions et appellations du programme :</b><br>→ <b>Mendoza</b> : Luján de Cuyo, Valle de Uco, Est de Mendoza<br>→ <b>Autres provinces</b> : Salta (Cafayate), La Rioja, San Juan, Patagonie
+
+@argentine-general | IG + DOC
+Salta (Cafayate) | IG · province (Cafayate : IG) | *
+Mendoza | IG · province
+Luján de Cuyo | DOC + IG | *
+Valle de Uco | IG · région | *
+Est de Mendoza | IG · zone
+San Juan | IG · province
+Patagonie | IG · provinces
+La Rioja (argentine) | IG · province
+
+## afrique-du-sud
+= <b>Système :</b> <b>WO</b> (Wine of Origin, « vin d'origine »), du plus large au plus précis :<br>→ <b>Geographical Unit</b> (« unité géographique ») : ex. Western Cape<br>→ <b>Region</b> (« région ») : ex. Coastal Region<br>→ <b>District</b> : ex. Stellenbosch<br>→ <b>Ward</b> (« quartier », sous-zone) : ex. Elim<br>Single Vineyard : parcelle enregistrée.
+= <b>Régions et appellations du programme :</b><br>→ <b>Coastal Region</b> : Stellenbosch, Paarl, Swartland, Durbanville, Constantia<br>→ <b>Cape South Coast</b> : Elgin, Walker Bay, Elim<br>→ <b>Breede River Valley</b> : Robertson, Worcester
+
+@afrique-du-sud-general | WO · Geographical Unit
+Stellenbosch | WO · district | *
+Paarl | WO · district
+Swartland | WO · district | *
+Durbanville, Constantia (Cape Town) | WO · wards
+Elgin | WO · district
+Walker Bay (Hemel-en-Aarde) | WO · district | *
+Elim | WO · ward
+Robertson | WO · district
+Worcester | WO · district
+
+## australie
+= <b>Système :</b> <b>GI</b> (Geographical Indication, « indication géographique »), du plus large au plus précis :<br>→ <b>État</b> : ex. South Australia<br>→ <b>Zone</b> : ex. Barossa<br>→ <b>Région</b> : ex. Barossa Valley<br>→ <b>Sous-région</b><br>Règle des 85 % pour la région, le cépage et le millésime.<br>La GI multi-États South Eastern Australia (« Australie du Sud-Est ») sert aux vins de marque à gros volume.<br>L'Australie-Méridionale n'a jamais eu de phylloxéra (quarantaine stricte) : vignes franches très anciennes.
+= <b>Régions et appellations du programme :</b><br>→ <b>Australie-Méridionale</b> : Barossa Valley, Eden Valley, Clare Valley, McLaren Vale, Adelaide Hills, Coonawarra, Riverland<br>→ <b>Victoria</b> : Yarra Valley, Mornington Peninsula, Geelong, Heathcote, Goulburn Valley, Rutherglen, Murray Darling<br>→ <b>Nouvelle-Galles du Sud</b> : Hunter Valley, Riverina<br>→ <b>Australie-Occidentale</b> : Margaret River, Great Southern<br>→ <b>Tasmanie</b>
+
+@australie-general | GI
++ Zones clés | <strong class="kz">South Australia</strong> (Barossa, McLaren Vale, Coonawarra, Clare et Eden Valley), <strong class="kz">Victoria</strong> (Yarra Valley, Rutherglen), <strong class="kz">Western Australia</strong> (Margaret River).
+@barossa | GI · région
+@eden-clare | GI · régions
+Eden Valley | GI · région | *
+Clare Valley | GI · région | *
+@mclaren-vale | GI · régions
+McLaren Vale | GI · région | *
+Adelaide Hills | GI · région | *
+@coonawarra | GI · régions
+Riverland | GI · région
+@victoria | GI · État
+Yarra Valley | GI · région | *
+Mornington Peninsula | GI · région
+Geelong | GI · région
+Heathcote | GI · région | *
+Goulburn Valley | GI · région
+Rutherglen | GI · région | *
+Murray Darling | GI · région
+@nsw | GI · État
+Hunter Valley | GI · zone et région | *
+Riverina | GI · région | *
+@western-australia | GI · État
+Margaret River | GI · région | *
+Great Southern | GI · région | *
+@tasmanie | GI · État
+
+## nouvelle-zelande
+= <b>Système :</b> <b>GI</b> (Geographical Indications, « indications géographiques ») enregistrées depuis 2018 :<br>→ régions : Marlborough, Hawke's Bay, Central Otago…<br>→ GI plus petites à l'intérieur : ex. Martinborough<br>Règle des 85 %.
+= <b>Régions et appellations du programme :</b><br>→ <b>Île du Nord</b> : Auckland, Gisborne, Hawke's Bay, Wairarapa (Martinborough)<br>→ <b>Île du Sud</b> : Marlborough, Nelson, Canterbury, Central Otago
+
+@nz-general | GI
++ Zones clés | <strong class="kz">Marlborough</strong> (Sauvignon blanc), <strong class="kz">Central Otago</strong> (Pinot noir), <strong class="kz">Hawke's Bay</strong> (rouges bordelais et Syrah).
+@marlborough | GI
+@central-otago | GI
+@nz-autres | GI
+Auckland | GI
+Gisborne | GI
+Hawke's Bay | GI (Gimblett Gravels : marque collective) | *
+Wairarapa / Martinborough | GI (Martinborough : GI incluse) | *
+Nelson | GI
+Canterbury | GI
+
+# Appellations citées en passage : statut inséré juste après leur 1re mention
+# & article-id | texte | statut
+& loire-anjou | Rosé de Loire | AOC · régionale
+& loire-anjou | Crémant de Loire aussi | AOC · régionale
+& californie-autres | Lodi | AVA
+& argentine-general | Maipú | IG · département

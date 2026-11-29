@@ -1,0 +1,79 @@
+# article-id | cépages principaux (mis en gras : 1re occurrence, d'abord dans la ligne Cépages)
+bordeaux | Merlot ; Cabernet Sauvignon ; Sémillon
+sud-ouest | Malbec ; Tannat ; Colombard
+bourgogne | Pinot noir ; Chardonnay
+chablis | Chardonnay
+cote-dor | Pinot noir
+maconnais | Chardonnay ; Gamay
+beaujolais | Gamay
+alsace | Riesling ; Gewurztraminer ; Pinot gris
+loire-nantais | Melon blanc
+loire-anjou | Chenin blanc ; Cabernet Franc
+loire-touraine | Chenin blanc ; Cabernet Franc
+loire-centre | Sauvignon blanc ; Pinot noir
+rhone-nord | Syrah ; Viognier ; Marsanne
+rhone-sud | Grenache ; Syrah ; Mourvèdre
+languedoc | Grenache ; Syrah ; Carignan
+roussillon | Grenache ; Carignan ; Syrah
+provence | Grenache ; Cinsault ; Mourvèdre
+champagne | Pinot noir ; Meunier ; Chardonnay
+cremants | Pinot blanc ; Chardonnay ; Chenin blanc
+allemagne-general | Riesling ; Müller-Thurgau ; Spätburgunder
+mosel | Riesling
+rheingau | Riesling ; Spätburgunder
+nahe-rheinhessen | Riesling ; Müller-Thurgau ; Silvaner
+pfalz | Riesling ; Spätburgunder
+baden-franken | Spätburgunder ; Silvaner
+autriche-general | Grüner Veltliner ; Riesling ; Blaufränkisch
+tokaj | Furmint ; Hárslevelű
+naoussa | Xinomavro
+nemea | Agiorgitiko
+santorin | Assyrtiko
+trentin-haut-adige | Pinot grigio ; Chardonnay
+frioul | Pinot grigio ; Sauvignon
+venetie | Garganega ; Corvina ; Glera
+piemont | Nebbiolo ; Barbera ; Moscato bianco
+toscane | Sangiovese ; Cabernet Sauvignon
+italie-centre | Verdicchio ; Montepulciano
+italie-sud | Aglianico ; Primitivo ; Fiano
+sicile | Nero d'Avola
+rioja | Tempranillo ; Garnacha ; Viura
+navarre-aragon | Garnacha ; Tempranillo
+priorat | Garnacha ; Cariñena
+penedes-cava | Macabeo ; Xarel·lo ; Parellada
+ribera | Tempranillo
+toro-rueda | Tempranillo ; Verdejo
+bierzo | Mencía
+rias-baixas | Albariño
+la-mancha | Airén ; Tempranillo
+levante | Monastrell
+xeres | Palomino ; Pedro Ximénez
+vinho-verde | Alvarinho ; Loureiro ; Arinto
+douro | Touriga Nacional ; Touriga Franca ; Tinta Roriz
+dao-bairrada | Touriga Nacional ; Baga
+alentejo | Aragonês ; Trincadeira ; Alicante Bouschet
+californie | Cabernet Sauvignon ; Chardonnay ; Zinfandel
+napa | Cabernet Sauvignon ; Chardonnay
+sonoma | Pinot noir ; Chardonnay ; Zinfandel
+californie-autres | Pinot noir ; Chardonnay ; Zinfandel
+oregon | Pinot noir ; Pinot gris ; Chardonnay
+washington | Cabernet Sauvignon ; Merlot ; Syrah
+new-york | Riesling ; Cabernet Franc
+ontario | Vidal ; Riesling ; Cabernet Franc
+okanagan | Merlot ; Pinot noir
+chili-general | Cabernet Sauvignon ; Carmenère ; Sauvignon blanc
+argentine-general | Malbec ; Torrontés ; Bonarda
+afrique-du-sud-general | Chenin blanc ; Pinotage ; Cabernet Sauvignon
+australie-general | Shiraz ; Cabernet Sauvignon ; Chardonnay
+barossa | Shiraz ; Grenache
+eden-clare | Riesling ; Shiraz
+mclaren-vale | Shiraz ; Grenache ; Chardonnay
+coonawarra | Cabernet Sauvignon
+victoria | Chardonnay ; Pinot noir ; Shiraz
+nsw | Sémillon ; Shiraz
+western-australia | Cabernet Sauvignon ; Chardonnay ; Riesling
+tasmanie | Chardonnay ; Pinot noir
+nz-general | Sauvignon blanc ; Pinot noir ; Chardonnay
+marlborough | Sauvignon blanc
+central-otago | Pinot noir
+nz-autres | Chardonnay ; Merlot ; Pinot noir

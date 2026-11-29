@@ -1,0 +1,2048 @@
+{
+ "sheets": [
+  {
+   "id": "f25",
+   "title": "Terroirs — Amériques",
+   "rows": [
+    {
+     "group": "États-Unis",
+     "name": "Napa Valley : fond · montagne",
+     "status": "AVA",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen chaud",
+     "mods": [
+      "brouillard",
+      "courant"
+     ],
+     "relief": [
+      "vallee",
+      "montagne"
+     ],
+     "soils": [
+      "alluvions",
+      "volcanique"
+     ],
+     "grapes": [
+      [
+       "cabernet sauvignon",
+       "n"
+      ],
+      [
+       "merlot",
+       "n"
+      ],
+      [
+       "cabernet franc",
+       "n"
+      ],
+      [
+       "chardonnay",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "cônes drainants (benches)"
+     ],
+     "chai": [
+      "chêne français neuf"
+     ],
+     "style": "cabernet puissant, fruits noirs mûrs ; montagne : tannins plus puissants",
+     "atlas": "napa",
+     "doute": "",
+     "top": true
+    },
+    {
+     "group": "États-Unis",
+     "name": "Los Carneros",
+     "status": "AVA (partagée avec Sonoma)",
+     "star": false,
+     "climate": "med",
+     "climate_label": "méditerranéen frais",
+     "mods": [
+      "vent",
+      "mer"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "argile"
+     ],
+     "grapes": [
+      [
+       "chardonnay",
+       "b"
+      ],
+      [
+       "pinot noir",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "chardonnay, pinot noir : acidité élevée, fruits rouges ; mousseux",
+     "atlas": "napa",
+     "doute": "sols et relief hors atlas (connaissance générale) ; frais = baie de San Pablo",
+     "top": false
+    },
+    {
+     "group": "États-Unis",
+     "name": "Sonoma Coast · Russian River Valley",
+     "status": "AVA",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen frais",
+     "mods": [
+      "brouillard",
+      "courant",
+      "mer"
+     ],
+     "relief": [
+      "vallee",
+      "coteaux"
+     ],
+     "soils": [
+      "sable"
+     ],
+     "grapes": [
+      [
+       "pinot noir",
+       "n"
+      ],
+      [
+       "chardonnay",
+       "b"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "pinot noir cerise rouge, framboise ; chardonnay riche mais frais",
+     "atlas": "sonoma",
+     "doute": "sols hors atlas (connaissance générale)",
+     "top": true
+    },
+    {
+     "group": "États-Unis",
+     "name": "Dry Creek · Alexander Valley",
+     "status": "AVA",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen chaud",
+     "mods": [
+      "sec"
+     ],
+     "relief": [
+      "vallee"
+     ],
+     "soils": [
+      "alluvions"
+     ],
+     "grapes": [
+      [
+       "cabernet sauvignon",
+       "n"
+      ],
+      [
+       "merlot",
+       "n"
+      ],
+      [
+       "zinfandel",
+       "n"
+      ],
+      [
+       "sauvignon blanc",
+       "b"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "Alexander : cabernet, merlot mûrs ; Dry Creek : zinfandel, sauvignon blanc",
+     "atlas": "sonoma",
+     "doute": "sols hors atlas (connaissance générale)",
+     "top": false
+    },
+    {
+     "group": "États-Unis",
+     "name": "Mendocino · Anderson Valley",
+     "status": "Comté + AVA",
+     "star": false,
+     "climate": "med",
+     "climate_label": "méditerranéen frais",
+     "mods": [
+      "brouillard",
+      "mer"
+     ],
+     "relief": [
+      "vallee"
+     ],
+     "soils": [
+      "alluvions"
+     ],
+     "grapes": [
+      [
+       "pinot noir",
+       "n"
+      ],
+      [
+       "chardonnay",
+       "b"
+      ],
+      [
+       "gewurztraminer",
+       "b"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "méthode traditionnelle"
+     ],
+     "style": "mousseux ; pinot noir, gewurztraminer : acidité élevée",
+     "atlas": "californie-autres",
+     "doute": "sols hors atlas (connaissance générale) ; chardonnay ajouté pour le mousseux",
+     "top": false
+    },
+    {
+     "group": "États-Unis",
+     "name": "Lodi · Central Valley",
+     "status": "Région (Lodi : AVA)",
+     "star": false,
+     "climate": "med",
+     "climate_label": "méditerranéen chaud",
+     "mods": [
+      "sec",
+      "fleuve"
+     ],
+     "relief": [
+      "plaine"
+     ],
+     "soils": [
+      "fertile",
+      "alluvions"
+     ],
+     "grapes": [
+      [
+       "zinfandel",
+       "n"
+      ],
+      [
+       "chardonnay",
+       "b"
+      ],
+      [
+       "cabernet sauvignon",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "irrigation",
+      "vendange mécanique"
+     ],
+     "chai": [],
+     "style": "~70 % des volumes, entrée de gamme ; Lodi : zinfandel vieilles vignes",
+     "atlas": "californie-autres",
+     "doute": "chardonnay, cabernet et sols hors atlas (connaissance générale) ; Lodi : brises du delta (code fleuve)",
+     "top": false
+    },
+    {
+     "group": "États-Unis",
+     "name": "Monterey · Santa Cruz Mountains",
+     "status": "AVA",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen frais",
+     "mods": [
+      "vent",
+      "mer",
+      "alt"
+     ],
+     "relief": [
+      "vallee",
+      "montagne"
+     ],
+     "soils": [
+      "sable"
+     ],
+     "grapes": [
+      [
+       "chardonnay",
+       "b"
+      ],
+      [
+       "pinot noir",
+       "n"
+      ],
+      [
+       "cabernet sauvignon",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "vignobles mécanisés"
+     ],
+     "chai": [],
+     "style": "Monterey : chardonnay, pinot noir ; Santa Cruz : cabernet de garde",
+     "atlas": "californie-autres",
+     "doute": "sols hors atlas (connaissance générale) ; statut exact : Monterey « Comté + AVA » ★, Santa Cruz Mountains « AVA »",
+     "top": false
+    },
+    {
+     "group": "États-Unis",
+     "name": "Paso Robles",
+     "status": "AVA",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen chaud",
+     "mods": [
+      "diurne"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "calcaire"
+     ],
+     "grapes": [
+      [
+       "syrah",
+       "n"
+      ],
+      [
+       "grenache",
+       "n"
+      ],
+      [
+       "zinfandel",
+       "n"
+      ],
+      [
+       "cabernet sauvignon",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "cépages rhodaniens, zinfandel, cabernet : fruit mûr, fort en alcool",
+     "atlas": "californie-autres",
+     "doute": "sols hors atlas (connaissance générale) ; grenache = « cépages rhodaniens » de l'atlas",
+     "top": false
+    },
+    {
+     "group": "États-Unis",
+     "name": "Santa Maria Valley (Santa Barbara)",
+     "status": "AVA",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen frais",
+     "mods": [
+      "courant",
+      "brouillard",
+      "mer"
+     ],
+     "relief": [
+      "vallee"
+     ],
+     "soils": [
+      "sable"
+     ],
+     "grapes": [
+      [
+       "pinot noir",
+       "n"
+      ],
+      [
+       "chardonnay",
+       "b"
+      ],
+      [
+       "syrah",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "parmi les plus frais de Californie : pinot noir, chardonnay, syrah",
+     "atlas": "californie-autres",
+     "doute": "sols hors atlas (connaissance générale) ; vallées est-ouest ouvertes sur le Pacifique",
+     "top": false
+    },
+    {
+     "group": "États-Unis",
+     "name": "Oregon — Willamette Valley",
+     "status": "AVA",
+     "star": true,
+     "climate": "oce",
+     "climate_label": "océanique tempéré",
+     "mods": [
+      "pluie"
+     ],
+     "relief": [
+      "vallee",
+      "coteaux"
+     ],
+     "soils": [
+      "volcanique",
+      "loess"
+     ],
+     "grapes": [
+      [
+       "pinot noir",
+       "n"
+      ],
+      [
+       "pinot gris",
+       "b"
+      ],
+      [
+       "chardonnay",
+       "b"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "pinot noir corps léger à moyen, acidité élevée, fruits rouges ; bourguignon",
+     "atlas": "oregon",
+     "doute": "sols sédimentaires marins : pas de code",
+     "top": true
+    },
+    {
+     "group": "États-Unis",
+     "name": "Washington — Columbia · Yakima Valley",
+     "status": "AVA",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental sec",
+     "mods": [
+      "ombre",
+      "sec",
+      "diurne"
+     ],
+     "relief": [
+      "vallee",
+      "plaine"
+     ],
+     "soils": [
+      "sable",
+      "loess"
+     ],
+     "grapes": [
+      [
+       "cabernet sauvignon",
+       "n"
+      ],
+      [
+       "merlot",
+       "n"
+      ],
+      [
+       "syrah",
+       "n"
+      ],
+      [
+       "riesling",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "irrigation",
+      "franches de pied"
+     ],
+     "chai": [],
+     "style": "fruit mûr, acidité moyenne(+) ; style entre Napa et Bordeaux",
+     "atlas": "washington",
+     "doute": "gel d'hiver qui tue les ceps : pas de code ; relief plaine hors atlas",
+     "top": false
+    },
+    {
+     "group": "États-Unis",
+     "name": "New York — Finger Lakes",
+     "status": "AVA",
+     "star": false,
+     "climate": "cont",
+     "climate_label": "continental frais",
+     "mods": [
+      "lac"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "schiste"
+     ],
+     "grapes": [
+      [
+       "riesling",
+       "b"
+      ],
+      [
+       "cabernet franc",
+       "n"
+      ],
+      [
+       "pinot noir",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "riesling sec à doux, acidité élevée ; vins de glace",
+     "atlas": "new-york",
+     "doute": "sols (schiste) et coteaux hors atlas (connaissance générale)",
+     "top": false
+    },
+    {
+     "group": "Canada",
+     "name": "Ontario — Niagara Peninsula",
+     "status": "VQA",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental frais",
+     "mods": [
+      "lac",
+      "vent"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "argile",
+      "calcaire"
+     ],
+     "grapes": [
+      [
+       "vidal",
+       "b"
+      ],
+      [
+       "riesling",
+       "b"
+      ],
+      [
+       "cabernet franc",
+       "n"
+      ],
+      [
+       "chardonnay",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "vendange gelée"
+     ],
+     "chai": [
+      "pressurage raisins gelés"
+     ],
+     "style": "Icewine très doux, acidité élevée, pêche, abricot, litchi ; vins secs",
+     "atlas": "ontario",
+     "doute": "sols hors atlas (connaissance générale) ; escarpement du Niagara codé coteaux ; vidal = hybride",
+     "top": false
+    },
+    {
+     "group": "Canada",
+     "name": "Colombie-Britannique — Okanagan Valley",
+     "status": "VQA",
+     "star": false,
+     "climate": "cont",
+     "climate_label": "continental semi-aride",
+     "mods": [
+      "lac",
+      "ombre",
+      "sec"
+     ],
+     "relief": [
+      "vallee"
+     ],
+     "soils": [
+      "sable"
+     ],
+     "grapes": [
+      [
+       "merlot",
+       "n"
+      ],
+      [
+       "cabernet sauvignon",
+       "n"
+      ],
+      [
+       "syrah",
+       "n"
+      ],
+      [
+       "pinot noir",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "irrigation"
+     ],
+     "chai": [],
+     "style": "sud chaud : merlot, cabernet, syrah ; nord frais : blancs aromatiques",
+     "atlas": "okanagan",
+     "doute": "sols hors atlas (connaissance générale)",
+     "top": false
+    },
+    {
+     "group": "Chili",
+     "name": "Coquimbo — Elqui · Limarí",
+     "status": "DO · sous-régions",
+     "star": false,
+     "climate": "med",
+     "climate_label": "méditerranéen frais",
+     "mods": [
+      "courant",
+      "brouillard",
+      "sec"
+     ],
+     "relief": [
+      "vallee"
+     ],
+     "soils": [
+      "calcaire"
+     ],
+     "grapes": [
+      [
+       "chardonnay",
+       "b"
+      ],
+      [
+       "sauvignon blanc",
+       "b"
+      ],
+      [
+       "syrah",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "irrigation"
+     ],
+     "chai": [],
+     "style": "Limarí (calcaire) : chardonnay acidité élevée, agrumes",
+     "atlas": "chili-general",
+     "doute": "sauvignon blanc et syrah hors atlas (connaissance générale)",
+     "top": false
+    },
+    {
+     "group": "Chili",
+     "name": "Aconcagua Valley",
+     "status": "DO · sous-région",
+     "star": false,
+     "climate": "med",
+     "climate_label": "méditerranéen chaud",
+     "mods": [
+      "sec"
+     ],
+     "relief": [
+      "vallee"
+     ],
+     "soils": [
+      "alluvions"
+     ],
+     "grapes": [
+      [
+       "cabernet sauvignon",
+       "n"
+      ],
+      [
+       "syrah",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "irrigation"
+     ],
+     "chai": [],
+     "style": "rouges mûrs, corps puissant : cabernet, syrah",
+     "atlas": "chili-general",
+     "doute": "sols hors atlas (connaissance générale)",
+     "top": false
+    },
+    {
+     "group": "Chili",
+     "name": "Casablanca · San Antonio (Leyda)",
+     "status": "DO · sous-régions (Leyda : zone)",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen frais",
+     "mods": [
+      "courant",
+      "brouillard",
+      "mer"
+     ],
+     "relief": [
+      "vallee",
+      "coteaux"
+     ],
+     "soils": [
+      "granite",
+      "argile"
+     ],
+     "grapes": [
+      [
+       "sauvignon blanc",
+       "b"
+      ],
+      [
+       "chardonnay",
+       "b"
+      ],
+      [
+       "pinot noir",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "gel de printemps",
+      "eau rare (puits)"
+     ],
+     "chai": [],
+     "style": "sauvignon blanc acidité élevée, agrumes, herbe coupée ; pinot noir",
+     "atlas": "chili-general",
+     "doute": "sols hors atlas (connaissance générale)",
+     "top": false
+    },
+    {
+     "group": "Chili",
+     "name": "Vallée centrale — Maipo",
+     "status": "DO · sous-région",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen chaud",
+     "mods": [
+      "diurne",
+      "sec"
+     ],
+     "relief": [
+      "vallee",
+      "coteaux"
+     ],
+     "soils": [
+      "alluvions"
+     ],
+     "grapes": [
+      [
+       "cabernet sauvignon",
+       "n"
+      ],
+      [
+       "carmenère",
+       "n"
+      ],
+      [
+       "merlot",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "irrigation"
+     ],
+     "chai": [],
+     "style": "cabernet élégant, cassis, menthe, tannins moyens",
+     "atlas": "chili-general",
+     "doute": "sols hors atlas (connaissance générale) ; diurne = air froid des Andes la nuit",
+     "top": true
+    },
+    {
+     "group": "Chili",
+     "name": "Vallée centrale — Cachapoal · Colchagua",
+     "status": "DO · zones",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen chaud",
+     "mods": [
+      "diurne",
+      "sec"
+     ],
+     "relief": [
+      "vallee",
+      "coteaux"
+     ],
+     "soils": [
+      "alluvions",
+      "granite"
+     ],
+     "grapes": [
+      [
+       "carmenère",
+       "n"
+      ],
+      [
+       "syrah",
+       "n"
+      ],
+      [
+       "cabernet sauvignon",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "irrigation"
+     ],
+     "chai": [],
+     "style": "rouges puissants, fruits noirs mûrs ; carmenère poivre noir",
+     "atlas": "chili-general",
+     "doute": "sols hors atlas (connaissance générale)",
+     "top": false
+    },
+    {
+     "group": "Chili",
+     "name": "Vallée centrale — Curicó · Maule",
+     "status": "DO · sous-régions",
+     "star": false,
+     "climate": "med",
+     "climate_label": "méditerranéen chaud",
+     "mods": [],
+     "relief": [
+      "vallee",
+      "plaine"
+     ],
+     "soils": [
+      "alluvions",
+      "granite"
+     ],
+     "grapes": [
+      [
+       "carignan",
+       "n"
+      ],
+      [
+       "cabernet sauvignon",
+       "n"
+      ],
+      [
+       "sauvignon blanc",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "gobelet non irrigué"
+     ],
+     "chai": [],
+     "style": "Curicó : polyvalent, volumes ; Maule : carignan vieilles vignes",
+     "atlas": "chili-general",
+     "doute": "sols hors atlas (connaissance générale) ; cépages de Curicó (polyvalent) hors atlas",
+     "top": false
+    },
+    {
+     "group": "Chili",
+     "name": "Sud — Itata · Bío-Bío · Malleco",
+     "status": "DO · sous-régions",
+     "star": false,
+     "climate": "med",
+     "climate_label": "méditerranéen frais",
+     "mods": [
+      "pluie"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "granite"
+     ],
+     "grapes": [
+      [
+       "cinsault",
+       "n"
+      ],
+      [
+       "muscat",
+       "b"
+      ],
+      [
+       "chardonnay",
+       "b"
+      ],
+      [
+       "pinot noir",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "Itata : cinsault, muscat ; Malleco : chardonnay, pinot noir frais",
+     "atlas": "chili-general",
+     "doute": "sols hors atlas (connaissance générale)",
+     "top": false
+    },
+    {
+     "group": "Argentine",
+     "name": "Salta (Cafayate)",
+     "status": "IG · province (Cafayate : IG)",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental désertique",
+     "mods": [
+      "alt",
+      "diurne",
+      "sec"
+     ],
+     "relief": [
+      "vallee",
+      "montagne"
+     ],
+     "soils": [
+      "sable",
+      "alluvions"
+     ],
+     "grapes": [
+      [
+       "torrontés",
+       "b"
+      ],
+      [
+       "malbec",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "1 700-3 000 m",
+      "irrigation"
+     ],
+     "chai": [],
+     "style": "torrontés aromatique : rose, pêche, fort en alcool, légère amertume",
+     "atlas": "argentine-general",
+     "doute": "",
+     "top": false
+    },
+    {
+     "group": "Argentine",
+     "name": "San Juan · La Rioja",
+     "status": "IG · provinces",
+     "star": false,
+     "climate": "cont",
+     "climate_label": "continental chaud",
+     "mods": [
+      "sec"
+     ],
+     "relief": [
+      "vallee"
+     ],
+     "soils": [
+      "sable",
+      "alluvions"
+     ],
+     "grapes": [
+      [
+       "syrah",
+       "n"
+      ],
+      [
+       "torrontés riojano",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "irrigation"
+     ],
+     "chai": [],
+     "style": "San Juan : syrah, volumes ; La Rioja : torrontés riojano",
+     "atlas": "argentine-general",
+     "doute": "relief et sols : ceux de la vue d'ensemble Argentine",
+     "top": false
+    },
+    {
+     "group": "Argentine",
+     "name": "Mendoza — Luján de Cuyo · Maipú",
+     "status": "DOC + IG (Maipú : IG · département)",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental désertique",
+     "mods": [
+      "alt",
+      "diurne",
+      "sec"
+     ],
+     "relief": [
+      "plateau"
+     ],
+     "soils": [
+      "alluvions",
+      "sable"
+     ],
+     "grapes": [
+      [
+       "malbec",
+       "n"
+      ],
+      [
+       "cabernet sauvignon",
+       "n"
+      ],
+      [
+       "bonarda",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "goutte-à-goutte",
+      "filets anti-grêle"
+     ],
+     "chai": [
+      "élevage en fût"
+     ],
+     "style": "malbec violacé intense, mûre, prune bleue, violette, tannins moyens(+)",
+     "atlas": "argentine-general",
+     "doute": "relief « plateau » (piémont 800-1 100 m) : code le plus proche",
+     "top": true
+    },
+    {
+     "group": "Argentine",
+     "name": "Mendoza — Valle de Uco",
+     "status": "IG · région",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental frais",
+     "mods": [
+      "alt",
+      "diurne",
+      "sec"
+     ],
+     "relief": [
+      "vallee",
+      "montagne"
+     ],
+     "soils": [
+      "alluvions",
+      "sable"
+     ],
+     "grapes": [
+      [
+       "malbec",
+       "n"
+      ],
+      [
+       "chardonnay",
+       "b"
+      ],
+      [
+       "pinot noir",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "900-1 500 m",
+      "filets anti-grêle"
+     ],
+     "chai": [],
+     "style": "malbec plus floral (violette), acidité plus élevée ; chardonnay, pinot noir",
+     "atlas": "argentine-general",
+     "doute": "",
+     "top": true
+    },
+    {
+     "group": "Argentine",
+     "name": "Patagonie (Neuquén · Río Negro)",
+     "status": "IG · provinces",
+     "star": false,
+     "climate": "cont",
+     "climate_label": "continental frais",
+     "mods": [
+      "vent",
+      "sec"
+     ],
+     "relief": [
+      "vallee"
+     ],
+     "soils": [
+      "alluvions"
+     ],
+     "grapes": [
+      [
+       "pinot noir",
+       "n"
+      ],
+      [
+       "malbec",
+       "n"
+      ],
+      [
+       "merlot",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "irrigation"
+     ],
+     "chai": [],
+     "style": "basse altitude, frais : pinot noir, malbec élégant, merlot",
+     "atlas": "argentine-general",
+     "doute": "Neuquén et Río Negro absents de l'atlas (cités dans la consigne) ; sols hors atlas (connaissance générale)",
+     "top": false
+    }
+   ]
+  },
+  {
+   "id": "f26",
+   "title": "Terroirs — Afrique du Sud, Australie, Nouvelle-Zélande",
+   "rows": [
+    {
+     "group": "Afrique du Sud",
+     "name": "Stellenbosch · Paarl",
+     "status": "WO · districts",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen chaud",
+     "mods": [
+      "mer",
+      "vent"
+     ],
+     "relief": [
+      "coteaux",
+      "montagne"
+     ],
+     "soils": [
+      "granite",
+      "sable",
+      "gres"
+     ],
+     "grapes": [
+      [
+       "cabernet sauvignon",
+       "n"
+      ],
+      [
+       "pinotage",
+       "n"
+      ],
+      [
+       "chenin blanc",
+       "b"
+      ],
+      [
+       "shiraz",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "Stellenbosch : cabernet, assemblages bordelais ; Paarl : shiraz, chenin",
+     "atlas": "afrique-du-sud-general",
+     "doute": "Paarl plus chaud, à l'intérieur ; vent = brises de False Bay et vent du sud-est",
+     "top": true
+    },
+    {
+     "group": "Afrique du Sud",
+     "name": "Swartland",
+     "status": "WO · district",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen chaud",
+     "mods": [
+      "sec"
+     ],
+     "relief": [
+      "coteaux",
+      "plaine"
+     ],
+     "soils": [
+      "granite",
+      "schiste"
+     ],
+     "grapes": [
+      [
+       "chenin blanc",
+       "b"
+      ],
+      [
+       "grenache",
+       "n"
+      ],
+      [
+       "syrah",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "gobelet non irrigué",
+      "vieilles vignes"
+     ],
+     "chai": [
+      "faible intervention"
+     ],
+     "style": "assemblages de style rhodanien ; chenin vieilles vignes concentré",
+     "atlas": "afrique-du-sud-general",
+     "doute": "",
+     "top": false
+    },
+    {
+     "group": "Afrique du Sud",
+     "name": "Constantia · Durbanville",
+     "status": "WO · wards",
+     "star": false,
+     "climate": "med",
+     "climate_label": "méditerranéen frais",
+     "mods": [
+      "mer",
+      "vent"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "granite"
+     ],
+     "grapes": [
+      [
+       "sauvignon blanc",
+       "b"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "sauvignon blanc acidité élevée, agrumes, herbe coupée",
+     "atlas": "afrique-du-sud-general",
+     "doute": "sols hors atlas (connaissance générale)",
+     "top": false
+    },
+    {
+     "group": "Afrique du Sud",
+     "name": "Cape South Coast — Elgin · Walker Bay (Hemel-en-Aarde) · Elim",
+     "status": "WO · districts (Elim : ward)",
+     "star": true,
+     "climate": "oce",
+     "climate_label": "océanique frais",
+     "mods": [
+      "mer",
+      "alt",
+      "vent"
+     ],
+     "relief": [
+      "plateau",
+      "coteaux"
+     ],
+     "soils": [
+      "schiste",
+      "gres"
+     ],
+     "grapes": [
+      [
+       "pinot noir",
+       "n"
+      ],
+      [
+       "chardonnay",
+       "b"
+      ],
+      [
+       "sauvignon blanc",
+       "b"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "pinot noir, chardonnay de style bourguignon ; sauvignon blanc",
+     "atlas": "afrique-du-sud-general",
+     "doute": "sols hors atlas (connaissance générale) ; Elgin : altitude ; Elim : vent du cap des Aiguilles",
+     "top": false
+    },
+    {
+     "group": "Afrique du Sud",
+     "name": "Breede River — Robertson · Worcester",
+     "status": "WO · districts",
+     "star": false,
+     "climate": "med",
+     "climate_label": "méditerranéen chaud",
+     "mods": [
+      "sec",
+      "fleuve"
+     ],
+     "relief": [
+      "vallee"
+     ],
+     "soils": [
+      "calcaire",
+      "alluvions"
+     ],
+     "grapes": [
+      [
+       "chardonnay",
+       "b"
+      ],
+      [
+       "shiraz",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "irrigation"
+     ],
+     "chai": [
+      "méthode traditionnelle"
+     ],
+     "style": "Robertson : chardonnay, mousseux (MCC) ; Worcester : volumes, eaux-de-vie",
+     "atlas": "afrique-du-sud-general",
+     "doute": "",
+     "top": false
+    },
+    {
+     "group": "Australie",
+     "name": "Barossa Valley",
+     "status": "GI · région",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen chaud",
+     "mods": [
+      "sec"
+     ],
+     "relief": [
+      "vallee",
+      "plaine"
+     ],
+     "soils": [
+      "argile",
+      "sable"
+     ],
+     "grapes": [
+      [
+       "shiraz",
+       "n"
+      ],
+      [
+       "grenache",
+       "n"
+      ],
+      [
+       "mourvèdre",
+       "n"
+      ],
+      [
+       "cabernet sauvignon",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "vieilles vignes franches",
+      "irrigation"
+     ],
+     "chai": [
+      "chêne américain"
+     ],
+     "style": "shiraz puissant, fort en alcool, fruits noirs cuits, réglisse, chocolat",
+     "atlas": "barossa",
+     "doute": "sols hors atlas (connaissance générale) ; climat « chaud et sec » codé méditerranéen",
+     "top": true
+    },
+    {
+     "group": "Australie",
+     "name": "Eden Valley · Clare Valley",
+     "status": "GI · régions",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental",
+     "mods": [
+      "alt",
+      "diurne",
+      "vent"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "schiste",
+      "terra-rossa"
+     ],
+     "grapes": [
+      [
+       "riesling",
+       "b"
+      ],
+      [
+       "shiraz",
+       "n"
+      ],
+      [
+       "cabernet sauvignon",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "capsule à vis"
+     ],
+     "style": "riesling sec, citron vert, acidité élevée → pain grillé, kérosène",
+     "atlas": "eden-clare",
+     "doute": "sols hors atlas (connaissance générale) ; Eden 380-550 m, Clare 400-500 m + brises d'après-midi",
+     "top": true
+    },
+    {
+     "group": "Australie",
+     "name": "Adelaide Hills",
+     "status": "GI · région",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen frais",
+     "mods": [
+      "alt"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "schiste"
+     ],
+     "grapes": [
+      [
+       "sauvignon blanc",
+       "b"
+      ],
+      [
+       "chardonnay",
+       "b"
+      ],
+      [
+       "pinot noir",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "400-600 m"
+     ],
+     "chai": [
+      "méthode traditionnelle"
+     ],
+     "style": "sauvignon blanc, chardonnay fin, acidité élevée ; pinot noir, mousseux",
+     "atlas": "mclaren-vale",
+     "doute": "sols hors atlas (connaissance générale)",
+     "top": false
+    },
+    {
+     "group": "Australie",
+     "name": "McLaren Vale",
+     "status": "GI · région",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen chaud",
+     "mods": [
+      "mer"
+     ],
+     "relief": [
+      "coteaux",
+      "plaine"
+     ],
+     "soils": [
+      "sable",
+      "argile"
+     ],
+     "grapes": [
+      [
+       "shiraz",
+       "n"
+      ],
+      [
+       "grenache",
+       "n"
+      ],
+      [
+       "cabernet sauvignon",
+       "n"
+      ],
+      [
+       "fiano",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "vieilles vignes"
+     ],
+     "chai": [],
+     "style": "shiraz plus souple que Barossa, chocolat, figue ; grenache",
+     "atlas": "mclaren-vale",
+     "doute": "sols hors atlas (connaissance générale) ; aussi tempranillo",
+     "top": false
+    },
+    {
+     "group": "Australie",
+     "name": "Coonawarra",
+     "status": "GI · région",
+     "star": true,
+     "climate": "oce",
+     "climate_label": "océanique frais",
+     "mods": [
+      "mer",
+      "courant",
+      "pluie"
+     ],
+     "relief": [
+      "plaine"
+     ],
+     "soils": [
+      "terra-rossa",
+      "calcaire"
+     ],
+     "grapes": [
+      [
+       "cabernet sauvignon",
+       "n"
+      ],
+      [
+       "shiraz",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "gel de printemps"
+     ],
+     "chai": [],
+     "style": "cabernet cassis, menthe, eucalyptus, tannins moyens(+) ; garde",
+     "atlas": "coonawarra",
+     "doute": "badge de la carte : « GI · régions » (avec Riverland)",
+     "top": true
+    },
+    {
+     "group": "Australie",
+     "name": "Riverland · Murray Darling · Riverina",
+     "status": "GI · régions",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental chaud",
+     "mods": [
+      "sec",
+      "fleuve"
+     ],
+     "relief": [
+      "plaine"
+     ],
+     "soils": [
+      "fertile",
+      "sable"
+     ],
+     "grapes": [
+      [
+       "shiraz",
+       "n"
+      ],
+      [
+       "chardonnay",
+       "b"
+      ],
+      [
+       "sémillon",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "irrigation",
+      "vendange mécanique"
+     ],
+     "chai": [],
+     "style": "volumes, vins de marque ; Riverina : sémillon botrytisé liquoreux",
+     "atlas": "coonawarra",
+     "doute": "type de climat non nommé dans l'atlas (« très chaud, irrigué ») : continental supposé ; ★ = Riverina seule ; cépages et sols hors atlas",
+     "top": false
+    },
+    {
+     "group": "Australie",
+     "name": "Victoria — Yarra · Mornington · Geelong",
+     "status": "GI · régions",
+     "star": true,
+     "climate": "oce",
+     "climate_label": "océanique frais",
+     "mods": [
+      "mer",
+      "alt",
+      "vent"
+     ],
+     "relief": [
+      "vallee",
+      "coteaux"
+     ],
+     "soils": [
+      "argile",
+      "volcanique"
+     ],
+     "grapes": [
+      [
+       "chardonnay",
+       "b"
+      ],
+      [
+       "pinot noir",
+       "n"
+      ],
+      [
+       "shiraz",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "vendange précoce"
+     ],
+     "chai": [
+      "FML partielle",
+      "bois neuf limité"
+     ],
+     "style": "chardonnay moderne, silex ; pinot noir, mousseux ; shiraz de climat frais",
+     "atlas": "victoria",
+     "doute": "sols hors atlas (connaissance générale) ; ★ = Yarra Valley",
+     "top": false
+    },
+    {
+     "group": "Australie",
+     "name": "Victoria — Heathcote · Goulburn Valley",
+     "status": "GI · régions",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental chaud",
+     "mods": [],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "terra-rossa"
+     ],
+     "grapes": [
+      [
+       "shiraz",
+       "n"
+      ],
+      [
+       "marsanne",
+       "b"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "Heathcote : shiraz corps puissant ; Goulburn : marsanne, shiraz",
+     "atlas": "victoria",
+     "doute": "sols rouges cambriens (Heathcote) : pas de code exact, terra-rossa le plus proche ; type de climat supposé ; ★ = Heathcote",
+     "top": false
+    },
+    {
+     "group": "Australie",
+     "name": "Victoria — Rutherglen",
+     "status": "GI · région",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental chaud",
+     "mods": [
+      "sec"
+     ],
+     "relief": [
+      "plaine"
+     ],
+     "soils": [
+      "argile"
+     ],
+     "grapes": [
+      [
+       "muscat",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "passerillage sur souche"
+     ],
+     "chai": [
+      "muté, solera",
+      "hangars très chauds"
+     ],
+     "style": "Muscat de Rutherglen : doux, oxydatif, noix, caramel, figue, café",
+     "atlas": "victoria",
+     "doute": "cépage = muscat à petits grains rouges (peau rose) ; sols et relief hors atlas",
+     "top": false
+    },
+    {
+     "group": "Australie",
+     "name": "Nouvelle-Galles du Sud — Hunter Valley",
+     "status": "GI · zone et région",
+     "star": true,
+     "climate": "med",
+     "climate_label": "subtropical humide",
+     "mods": [
+      "pluie"
+     ],
+     "relief": [
+      "vallee"
+     ],
+     "soils": [
+      "sable",
+      "argile"
+     ],
+     "grapes": [
+      [
+       "sémillon",
+       "b"
+      ],
+      [
+       "shiraz",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "vendange précoce"
+     ],
+     "chai": [
+      "inox, sans FML"
+     ],
+     "style": "sémillon léger, citron, acidité élevée → pain grillé, miel ; garde",
+     "atlas": "nsw",
+     "doute": "climat subtropical humide (pas de code) : med comme la carte ; sols hors atlas (connaissance générale)",
+     "top": true
+    },
+    {
+     "group": "Australie",
+     "name": "Australie-Occ. — Margaret River",
+     "status": "GI · région",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen régulier",
+     "mods": [
+      "mer",
+      "vent"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "gres",
+      "granite"
+     ],
+     "grapes": [
+      [
+       "cabernet sauvignon",
+       "n"
+      ],
+      [
+       "chardonnay",
+       "b"
+      ],
+      [
+       "sémillon",
+       "b"
+      ],
+      [
+       "sauvignon blanc",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "filets anti-oiseaux"
+     ],
+     "chai": [
+      "fût neuf"
+     ],
+     "style": "cabernet élégant, bordelais ; chardonnay boisé ; sémillon-sauvignon",
+     "atlas": "western-australia",
+     "doute": "sols hors atlas (connaissance générale)",
+     "top": true
+    },
+    {
+     "group": "Australie",
+     "name": "Australie-Occ. — Great Southern",
+     "status": "GI · région",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen frais",
+     "mods": [
+      "mer"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "granite"
+     ],
+     "grapes": [
+      [
+       "riesling",
+       "b"
+      ],
+      [
+       "shiraz",
+       "n"
+      ],
+      [
+       "cabernet sauvignon",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "riesling ; shiraz au poivre noir ; cabernet",
+     "atlas": "western-australia",
+     "doute": "sols hors atlas (connaissance générale) ; climat : « plus frais » que Margaret River",
+     "top": false
+    },
+    {
+     "group": "Australie",
+     "name": "Tasmanie",
+     "status": "GI · État",
+     "star": false,
+     "climate": "oce",
+     "climate_label": "océanique frais",
+     "mods": [
+      "mer"
+     ],
+     "relief": [
+      "ile"
+     ],
+     "soils": [
+      "volcanique"
+     ],
+     "grapes": [
+      [
+       "chardonnay",
+       "b"
+      ],
+      [
+       "pinot noir",
+       "n"
+      ],
+      [
+       "riesling",
+       "b"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "méthode traditionnelle"
+     ],
+     "style": "mousseux parmi les meilleurs du pays ; pinot noir, riesling",
+     "atlas": "tasmanie",
+     "doute": "sols hors atlas (connaissance générale)",
+     "top": false
+    },
+    {
+     "group": "Nouvelle-Zélande",
+     "name": "Île du Nord — Hawke's Bay (Gimblett Gravels) · Gisborne",
+     "status": "GI",
+     "star": true,
+     "climate": "oce",
+     "climate_label": "océanique chaud",
+     "mods": [
+      "ombre",
+      "pluie"
+     ],
+     "relief": [
+      "plaine",
+      "terrasses"
+     ],
+     "soils": [
+      "graves",
+      "alluvions"
+     ],
+     "grapes": [
+      [
+       "merlot",
+       "n"
+      ],
+      [
+       "cabernet sauvignon",
+       "n"
+      ],
+      [
+       "syrah",
+       "n"
+      ],
+      [
+       "chardonnay",
+       "b"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "Hawke's Bay : merlot, cabernet, syrah poivrée ; Gisborne : chardonnay",
+     "atlas": "nz-autres",
+     "doute": "badge exact Hawke's Bay : « GI (Gimblett Gravels : marque collective) » ; pluie = Gisborne humide",
+     "top": true
+    },
+    {
+     "group": "Nouvelle-Zélande",
+     "name": "Île du Nord — Wairarapa · Martinborough",
+     "status": "GI (Martinborough : GI incluse)",
+     "star": true,
+     "climate": "oce",
+     "climate_label": "océanique frais",
+     "mods": [
+      "vent",
+      "sec"
+     ],
+     "relief": [
+      "terrasses"
+     ],
+     "soils": [
+      "graves"
+     ],
+     "grapes": [
+      [
+       "pinot noir",
+       "n"
+      ],
+      [
+       "sauvignon blanc",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "rendements faibles"
+     ],
+     "chai": [],
+     "style": "pinot noir concentré ; sauvignon blanc",
+     "atlas": "nz-autres",
+     "doute": "",
+     "top": false
+    },
+    {
+     "group": "Nouvelle-Zélande",
+     "name": "Île du Sud — Marlborough",
+     "status": "GI",
+     "star": true,
+     "climate": "oce",
+     "climate_label": "océanique ensoleillé",
+     "mods": [
+      "ombre",
+      "diurne",
+      "sec"
+     ],
+     "relief": [
+      "vallee",
+      "plaine"
+     ],
+     "soils": [
+      "graves",
+      "alluvions",
+      "argile"
+     ],
+     "grapes": [
+      [
+       "sauvignon blanc",
+       "b"
+      ],
+      [
+       "pinot noir",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "vendange mécanique, nuit"
+     ],
+     "chai": [
+      "inox basse température",
+      "levures aromatiques"
+     ],
+     "style": "arômes prononcés, acidité élevée, groseille à maquereau, passion",
+     "atlas": "marlborough",
+     "doute": "",
+     "top": true
+    },
+    {
+     "group": "Nouvelle-Zélande",
+     "name": "Île du Sud — Nelson",
+     "status": "GI",
+     "star": false,
+     "climate": "oce",
+     "climate_label": "océanique frais",
+     "mods": [
+      "pluie"
+     ],
+     "relief": [
+      "coteaux",
+      "plaine"
+     ],
+     "soils": [
+      "argile",
+      "alluvions"
+     ],
+     "grapes": [
+      [
+       "sauvignon blanc",
+       "b"
+      ],
+      [
+       "pinot noir",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "sauvignon blanc, cépages aromatiques, pinot noir",
+     "atlas": "nz-autres",
+     "doute": "sols hors atlas (connaissance générale)",
+     "top": false
+    },
+    {
+     "group": "Nouvelle-Zélande",
+     "name": "Île du Sud — Canterbury",
+     "status": "GI",
+     "star": false,
+     "climate": "oce",
+     "climate_label": "océanique frais",
+     "mods": [
+      "sec",
+      "vent"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "calcaire",
+      "graves"
+     ],
+     "grapes": [
+      [
+       "riesling",
+       "b"
+      ],
+      [
+       "pinot noir",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "riesling, pinot noir : acidité élevée",
+     "atlas": "nz-autres",
+     "doute": "sols hors atlas (connaissance générale) ; vent = nor'wester chaud",
+     "top": false
+    },
+    {
+     "group": "Nouvelle-Zélande",
+     "name": "Île du Sud — Central Otago",
+     "status": "GI",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental",
+     "mods": [
+      "alt",
+      "diurne",
+      "sec"
+     ],
+     "relief": [
+      "vallee",
+      "pentes"
+     ],
+     "soils": [
+      "loess",
+      "graves",
+      "schiste"
+     ],
+     "grapes": [
+      [
+       "pinot noir",
+       "n"
+      ],
+      [
+       "pinot gris",
+       "b"
+      ],
+      [
+       "riesling",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "protection gel",
+      "irrigation"
+     ],
+     "chai": [],
+     "style": "arômes prononcés, rubis intense, fruits rouges et noirs, acidité élevée",
+     "atlas": "central-otago",
+     "doute": "",
+     "top": true
+    }
+   ]
+  }
+ ]
+}

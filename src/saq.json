@@ -1,0 +1,2659 @@
+{
+ "questions": [
+  {
+   "id": "q01",
+   "title": "Rhône méridional : rosés, semi-carbonique, assemblage",
+   "themes": [
+    "fr",
+    "vini"
+   ],
+   "freq": 1,
+   "source": "Sujet type WSET (exemple officiel, 2017), reformulé",
+   "intro": "Le Rhône méridional produit surtout des vins rouges et rosés, le plus souvent issus d'assemblages de plusieurs cépages.",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Nommez et décrivez deux méthodes d'élaboration des vins rosés utilisées dans le Rhône méridional.",
+     "pts": 7,
+     "a": [
+      "Méthode 1 : <b>pressurage direct</b>.",
+      "Raisins noirs foulés puis pressés aussitôt : le jus prend un peu de couleur au contact des peaux pendant le pressurage.",
+      "Pressurage doux : presser trop fort extrairait trop de tannins et d'amertume.",
+      "Le jus fermente sans les peaux, à basse température (inox) → rosé pâle, arômes de fruits frais.",
+      "Méthode 2 : <b>macération courte</b>.",
+      "Raisins noirs foulés : les peaux macèrent dans le jus de quelques heures à 2-3 jours.",
+      "La durée de macération règle la couleur et les tannins extraits : plus elle est longue, plus le rosé est foncé et corsé (Tavel).",
+      "La macération peut se prolonger jusqu'au début de la fermentation.",
+      "Le jus est écoulé quand la couleur voulue est atteinte, puis il finit de fermenter sans les peaux, au frais."
+     ],
+     "alt": "",
+     "tip": "1 point pour nommer chaque méthode, le reste pour la décrire. Le mélange de vin rouge et de vin blanc est interdit pour un rosé AOC du Rhône."
+    },
+    {
+     "n": "2 a",
+     "q": "Une grande partie du Côtes du Rhône rouge est élaborée en macération semi-carbonique. Quels critères comptent dans le choix des raisins pour cette méthode ?",
+     "pts": 2,
+     "a": [
+      "Grappes entières et intactes : vendange manuelle, sans égrappage ni foulage.",
+      "Raisins bien mûrs, pour avoir assez de sucre et d'arômes de fruit.",
+      "Raisins sains, sans pourriture : les baies entières doivent fermenter de l'intérieur."
+     ],
+     "alt": "",
+     "tip": ""
+    },
+    {
+     "n": "2 b",
+     "q": "Décrivez le procédé de la macération semi-carbonique.",
+     "pts": 4,
+     "a": [
+      "Les grappes entières sont déposées dans une cuve.",
+      "Au fond, le poids des grappes écrase les baies, qui libèrent leur jus.",
+      "Ce jus fermente grâce aux levures indigènes et dégage du CO₂.",
+      "Le CO₂ remplit la cuve et chasse l'oxygène autour des baies restées intactes.",
+      "Dans ces baies, fermentation intracellulaire, sans levures : un peu d'alcool, arômes de fruits rouges, couleur extraite de la peau.",
+      "Puis pressurage : le jus finit sa fermentation sans les peaux jusqu'au sec."
+     ],
+     "alt": "",
+     "tip": ""
+    },
+    {
+     "n": "3",
+     "q": "Décrivez le style typique d'un Côtes du Rhône rouge jeune et bon marché, élaboré en macération semi-carbonique, sous les rubriques : arômes, douceur, tannins, corps, aptitude au vieillissement.",
+     "pts": 6,
+     "a": [
+      "Arômes : simples, fraise.",
+      "Arômes : framboise.",
+      "Arômes : cerise rouge, kirsch.",
+      "Arômes de la macération carbonique : banane.",
+      "Arômes de la macération carbonique : bonbon anglais.",
+      "Arômes : cannelle.",
+      "Douceur : sec.",
+      "Tannins : faibles à moyens(–).",
+      "Corps : moyen(–) à moyen.",
+      "Aptitude : à boire, ne gagnerait pas à vieillir davantage."
+     ],
+     "alt": "",
+     "tip": "Arômes : 3 points au plus, un par descripteur précis (fraise, banane…) ; « fruité » ne rapporte rien. « Léger » pour les tannins ne suit pas la grille SAT."
+    },
+    {
+     "n": "4",
+     "q": "Les rouges du Rhône méridional sont souvent des assemblages. Donnez les raisons stylistiques et pratiques qui poussent un producteur à assembler.",
+     "pts": 6,
+     "a": [
+      "Style : équilibre et complexité, chaque cépage apporte ce qui manque aux autres.",
+      "grenache : fruits rouges mûrs, corps, fort en alcool, mais couleur peu intense et vin qui s'oxyde facilement.",
+      "syrah : couleur, tannins, fruits noirs, structure pour la garde.",
+      "mourvèdre : couleur, tannins, fruits noirs, notes de gibier.",
+      "Style : un vin constant d'une année à l'autre (style maison), en ajustant les proportions.",
+      "Pratique : les règles d'AOC autorisent de nombreux cépages (13 à Châteauneuf-du-Pape) : tradition locale.",
+      "Pratique : vignobles plantés de cépages variés → le producteur utilise toute sa récolte.",
+      "Pratique : assurance contre le millésime : cépages précoces ou tardifs, plus ou moins sensibles à la sécheresse."
+     ],
+     "alt": "Accepté : cinsault (fruits rouges, souplesse, utile pour les rosés), carignan (couleur, acidité).",
+     "tip": "Les deux familles sont demandées : style seul ou pratique seul plafonne la note. L'apport des cépages vaut 2 points au plus."
+    }
+   ]
+  },
+  {
+   "id": "q02",
+   "title": "Italie et Alsace : deux visages du pinot gris",
+   "themes": [
+    "fr",
+    "vini",
+    "serv"
+   ],
+   "freq": 1,
+   "source": "Sujet type WSET (exemple officiel, 2017), reformulé",
+   "intro": "Le pinot gris (pinot grigio en Italie) est planté dans le monde entier et donne des styles très différents.",
+   "labels": [
+    {
+     "cap": "Vin A",
+     "l1": "Pinot Grigio",
+     "l2": [
+      "delle Venezie DOC"
+     ],
+     "l3": [
+      "Italie",
+      "12 % vol"
+     ]
+    },
+    {
+     "cap": "Vin B",
+     "l1": "Pinot Gris",
+     "l2": [
+      "Alsace",
+      "Vendanges Tardives"
+     ],
+     "l3": [
+      "France",
+      "13,5 % vol"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Décrivez les deux vins des étiquettes sous les rubriques : douceur et corps, arômes, qualité attendue.",
+     "pts": 10,
+     "a": [
+      "Vin A : sec.",
+      "Vin A : corps léger.",
+      "Vin B : du sec au doux selon le producteur, le plus souvent demi-sec à doux (raisins surmûris).",
+      "Vin B : corps puissant (raisins très mûrs, 13,5 % vol.).",
+      "Vin A : intensité légère, neutre, simple.",
+      "Vin A : agrumes (citron).",
+      "Vin A : fruits verts (pomme, poire).",
+      "Vin B : fruits à noyau (pêche, abricot).",
+      "Vin B : fruits exotiques (mangue, ananas).",
+      "Vin B : fruits séchés (abricot sec, figue sèche).",
+      "Vin B : miel, gingembre ; fumée.",
+      "Qualité : vin A acceptable à bon (vin de volume).",
+      "Qualité : vin B très bon à excellent."
+     ],
+     "alt": "",
+     "tip": "Douceur et corps : 4 points au plus ; arômes : 4 ; qualité : 2. Il faut décrire les deux vins. Pomme et poire = une seule idée (fruits verts)."
+    },
+    {
+     "n": "2",
+     "q": "Décrivez les principaux facteurs naturels de l'Alsace et expliquez comment ils contribuent au style du vin B.",
+     "pts": 7,
+     "a": [
+      "Climat continental, latitude fraîche (48° N) → maturation lente, acidité conservée, qui équilibre le sucre.",
+      "Les Vosges arrêtent les vents d'ouest chargés de pluie : ombre pluviométrique.",
+      "→ étés ensoleillés et secs : sucre élevé dans le raisin, vin fort en alcool, corps puissant.",
+      "Automnes longs et secs (Colmar, l'une des villes les plus sèches de France).",
+      "→ vendange tardive possible : surmaturation, passerillage, parfois botrytis → sucre résiduel, fruits séchés, miel.",
+      "Meilleurs sites sur les coteaux des Vosges (200-400 m), exposés est et sud-est.",
+      "→ soleil du matin, ensoleillement maximal : maturité élevée, arômes intenses de fruits à noyau.",
+      "Sols variés et bien drainés sur les coteaux → rendements plus faibles, raisins concentrés."
+     ],
+     "alt": "",
+     "tip": "Nommer le facteur ne suffit pas : reliez-le à la maturité (sucre, acidité), puis au style du vin B (Vendanges Tardives)."
+    },
+    {
+     "n": "3",
+     "q": "Les grands fûts anciens utilisés en Alsace marquent peu les arômes du vin. Expliquez pourquoi.",
+     "pts": 3,
+     "a": [
+      "Le bois ancien a déjà cédé ses arômes (vanille, pain grillé) : il est neutre.",
+      "Grand volume : peu de surface de bois au contact du vin par rapport à la quantité de vin.",
+      "Une épaisse couche de tartre tapisse l'intérieur du fût et isole le vin du bois."
+     ],
+     "alt": "",
+     "tip": "On demande pourquoi le bois marque peu : dire que les arômes du cépage dominent décrit le résultat, pas la cause."
+    },
+    {
+     "n": "4",
+     "q": "Le vin B est bouché avec un bouchon de liège naturel. Quelles conditions recommandez-vous pour le garder longtemps ?",
+     "pts": 5,
+     "a": [
+      "Température fraîche et constante, idéalement entre 10 et 15 °C.",
+      "Pas d'écarts de température (chaleur, gel) : ils font travailler le bouchon et abîment le vin.",
+      "Pas de long séjour au réfrigérateur : le bouchon durcit et perd son élasticité.",
+      "Bouteille couchée : le liège reste au contact du vin, humide, et ne sèche pas.",
+      "À l'abri de la lumière forte, naturelle ou artificielle.",
+      "Sans vibrations.",
+      "Loin des odeurs fortes."
+     ],
+     "alt": "",
+     "tip": "Une condition = un point : « au frais » ne suffit pas, précisez « constante ». Couchée doit être justifiée (bouchon humide)."
+    }
+   ]
+  },
+  {
+   "id": "q03",
+   "title": "Nouveau Monde : pinot noir, sémillon du Hunter, chardonnay",
+   "themes": [
+    "nm",
+    "viti",
+    "vini"
+   ],
+   "freq": 1,
+   "source": "Sujet type WSET (exemple officiel, 2017), reformulé",
+   "intro": "",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Le pinot noir réussit surtout en climat frais à modéré. Pourquoi ?",
+     "pts": 2,
+     "a": [
+      "Cépage précoce : il arrive à maturité même dans une saison fraîche et courte.",
+      "En climat chaud, il mûrit trop vite : arômes de fruits cuits, confiturés, peu d'acidité, vin sans finesse.",
+      "En climat frais, maturation lente : fruits rouges frais, acidité élevée, arômes délicats."
+     ],
+     "alt": "",
+     "tip": ""
+    },
+    {
+     "n": "2",
+     "q": "Le pinot noir réussit à Los Carneros (Californie) et à Central Otago (Nouvelle-Zélande). Pour chaque région, identifiez deux facteurs naturels qui modèrent le climat et expliquez comment.",
+     "pts": 12,
+     "a": [
+      "Los Carneros : <b>brouillard</b> venu de la baie de San Pablo.",
+      "Il couvre les vignes le matin et masque le soleil → le vignoble se réchauffe lentement.",
+      "→ maturation lente du pinot noir : acidité conservée, arômes de fruits rouges frais.",
+      "Los Carneros : <b>brises fraîches</b> venues de la baie l'après-midi.",
+      "Elles abaissent la température aux heures les plus chaudes de la journée.",
+      "→ Carneros reste bien plus frais que le nord de la vallée de Napa : maturation plus lente.",
+      "Central Otago : <b>grande amplitude thermique diurne</b>.",
+      "Nuits fraîches après des journées chaudes et ensoleillées → maturation ralentie, acidité élevée, arômes intenses.",
+      "Central Otago : <b>altitude</b> des vignobles.",
+      "Plus haut = plus frais, le jour comme la nuit → saison plus longue malgré des étés chauds.",
+      "Central Otago : <b>latitude</b> très au sud (~45° S), la plus méridionale de Nouvelle-Zélande.",
+      "Loin de l'équateur : températures plus fraîches et longues journées d'été → maturation lente et complète."
+     ],
+     "alt": "Accepté pour Los Carneros : proximité de la baie de San Pablo, masse d'eau qui adoucit les températures.",
+     "tip": "Par région : 2 points pour nommer les facteurs, 4 pour les expliquer. Nommer sans expliquer plafonne à 4/12."
+    },
+    {
+     "n": "3",
+     "q": "Le sémillon de la Hunter Valley a un style très particulier. Identifiez une influence humaine à la vigne et une au chai qui y contribuent, et expliquez comment.",
+     "pts": 6,
+     "a": [
+      "Vigne : <b>vendange précoce</b>.",
+      "→ acidité élevée conservée : vin vif, rafraîchissant, apte à une longue garde.",
+      "→ peu de sucre : alcool faible (environ 10-11 % vol.), corps léger, arômes neutres de citron.",
+      "Vendanger tôt évite aussi les pluies et les maladies de fin de saison (climat subtropical humide).",
+      "Chai : <b>fermentation et stockage en cuve inerte (inox)</b>, sans bois ni FML.",
+      "→ peu d'oxygène : fruit neutre et acidité gardés, pas de vanille ni de beurre, pas d'oxydation.",
+      "Chai : <b>long vieillissement en bouteille</b>.",
+      "→ après 5 à 10 ans : pain grillé, miel, noisette, sans avoir vu de fût."
+     ],
+     "alt": "",
+     "tip": "2 points au plus pour nommer les deux influences, 4 pour les expliquer. « Sans bois » seul ne suffit pas : dites ce que cela garde dans le vin."
+    },
+    {
+     "n": "4",
+     "q": "Expliquez pourquoi le producteur d'un chardonnay de qualité excellente de Russian River Valley AVA peut choisir de faire la FML.",
+     "pts": 5,
+     "a": [
+      "Le brouillard matinal garde au chardonnay une acidité élevée : la FML l'adoucit.",
+      "FML : l'acide malique (vert, pomme verte) devient acide lactique, plus doux → acidité plus faible, meilleur équilibre.",
+      "Elle apporte des arômes de beurre.",
+      "Elle donne une texture plus ronde, crémeuse.",
+      "Elle stabilise le vin : pas de FML qui repart en bouteille.",
+      "Le chardonnay, assez neutre, accepte bien ces arômes → plus de complexité, qualité plus élevée.",
+      "FML partielle possible : le producteur dose le beurre et la rondeur tout en gardant de la fraîcheur."
+     ],
+     "alt": "",
+     "tip": "Définir la FML ne suffit pas : reliez chaque effet (acidité, beurre, texture, stabilité) à la qualité du vin."
+    }
+   ]
+  },
+  {
+   "id": "q04",
+   "title": "Effervescents traditionnels et muscats mutés",
+   "themes": [
+    "eff",
+    "doux",
+    "serv"
+   ],
+   "freq": 1,
+   "source": "Sujet type WSET (exemple officiel, 2017), reformulé",
+   "intro": "",
+   "labels": [
+    {
+     "cap": "Vin A",
+     "l1": "Muscat de Beaumes-de-Venise",
+     "l2": [
+      "Appellation d'origine contrôlée"
+     ],
+     "l3": [
+      "France",
+      "15 % vol"
+     ]
+    },
+    {
+     "cap": "Vin B",
+     "l1": "Rutherglen Muscat",
+     "l2": [
+      "Victoria"
+     ],
+     "l3": [
+      "Australie",
+      "17,5 % vol"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "n": "1 a",
+     "q": "Expliquez pourquoi un producteur d'effervescents de méthode traditionnelle a besoin de raisins relativement peu sucrés.",
+     "pts": 2,
+     "a": [
+      "Il vise un vin de base vers 10-11 % vol. seulement.",
+      "La prise de mousse en bouteille ajoute environ 1,2 à 1,3 % vol. → le vin fini ne doit pas être trop fort en alcool.",
+      "Raisins peu mûrs = acidité élevée, indispensable à la fraîcheur d'un effervescent.",
+      "Arômes de fruit discrets, qui laissent la place aux arômes d'autolyse."
+     ],
+     "alt": "",
+     "tip": ""
+    },
+    {
+     "n": "1 b",
+     "q": "Nommez et décrivez le processus qui donne aux effervescents de méthode traditionnelle leurs arômes de pain et de biscuit.",
+     "pts": 3,
+     "a": [
+      "<b>Autolyse</b> des levures.",
+      "Après la prise de mousse, les levures meurent et forment un dépôt de lies dans la bouteille.",
+      "Les cellules mortes se décomposent et libèrent des composés dans le vin → brioche, biscuit, pain grillé.",
+      "Plus l'élevage sur lies est long, plus ces arômes sont marqués (Champagne non millésimé : au moins 12 mois sur lies)."
+     ],
+     "alt": "",
+     "tip": ""
+    },
+    {
+     "n": "1 c",
+     "q": "Le Prosecco est élaboré en méthode cuve close. Décrivez cette méthode et expliquez pourquoi elle convient au glera.",
+     "pts": 5,
+     "a": [
+      "Un vin de base sec est mis en grande cuve.",
+      "On ajoute sucre et levures dans une cuve fermée, résistante à la pression : 2ᵉ fermentation en cuve.",
+      "La cuve étant close, le CO₂ reste dissous dans le vin.",
+      "Le vin est filtré pour retirer les levures, dosé, puis mis en bouteille sous pression.",
+      "Méthode rapide et bon marché, peu de contact avec les lies → peu d'autolyse.",
+      "Le glera a des arômes primaires délicats (pomme, poire, fleurs) : la cuve close les garde frais, sans autolyse.",
+      "Le Prosecco se boit jeune : il n'a pas besoin d'un long élevage sur lies, ce qui garde un prix bas."
+     ],
+     "alt": "",
+     "tip": "Pensez aux deux moitiés : la méthode (décrire) et le lien avec le glera (expliquer)."
+    },
+    {
+     "n": "2",
+     "q": "Les deux vins des étiquettes sont des vins mutés de muscat. Décrivez comment chacun est élaboré.",
+     "pts": 10,
+     "a": [
+      "Vin A : muscat blanc à petits grains vendangé mûr, non passerillé.",
+      "Vin A : raisins foulés, courte macération sur les peaux pour extraire les arômes.",
+      "Vin A : fermentation à basse température, en cuve inerte.",
+      "Vin A : mutage pendant la fermentation (alcool neutre vers 96 % vol.) → elle s'arrête, le sucre reste.",
+      "Vin A : stockage court en cuve inerte, sans oxygène, mise en bouteille jeune → raisin, fleurs, pêche, couleur or.",
+      "Vin B : muscat à petits grains rouges laissé sur souche jusqu'au passerillage (climat chaud) → sucre très concentré.",
+      "Vin B : courte fermentation sur les peaux.",
+      "Vin B : mutage très tôt, vers 2 % vol. d'alcool → beaucoup de sucre résiduel.",
+      "Vin B : long élevage oxydatif en fûts anciens, souvent de grande taille, en solera.",
+      "Vin B : fûts gardés dans des hangars très chauds → oxydation rapide : brun, raisins secs, figue, caramel, café.",
+      "Vin B : assemblage de vins d'âges différents avant la mise en bouteille."
+     ],
+     "alt": "",
+     "tip": "5 points au plus par vin : ne décrire qu'un seul vin plafonne à 5/10."
+    },
+    {
+     "n": "3",
+     "q": "Le porto vintage vieillit en bouteille et doit être décanté. Décrivez comment ouvrir et décanter un porto vintage arrivé à maturité.",
+     "pts": 5,
+     "a": [
+      "La veille, mettre la bouteille debout environ 24 h : le dépôt tombe au fond.",
+      "Ou la sortir du casier à l'horizontale et la poser dans un panier à décanter, sans remuer le dépôt.",
+      "Retirer le haut de la capsule.",
+      "Essuyer le col et le goulot de la bouteille.",
+      "Retirer le bouchon très doucement : vieux, il est souvent fragile.",
+      "Verser lentement, sans à-coup, dans une carafe propre, avec une lumière sous le col de la bouteille.",
+      "S'arrêter dès que le dépôt arrive dans le col."
+     ],
+     "alt": "",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "q05",
+   "title": "Le chardonnay : climat, vignoble, chai et service",
+   "themes": [
+    "nm",
+    "vini",
+    "serv"
+   ],
+   "freq": 1,
+   "source": "Sujet type WSET (exemple publié dans la spécification officielle du niveau 3), reformulé",
+   "intro": "",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1 a",
+     "q": "Le chardonnay pousse en climat frais comme en climat chaud. Citez une région fraîche et une région chaude d'Australie où il est cultivé, et décrivez l'effet du climat sur ses arômes fruités.",
+     "pts": 6,
+     "a": [
+      "Région fraîche : Yarra Valley.",
+      "Climat frais, maturation lente : fruits verts (pomme verte, poire).",
+      "Et agrumes (citron, pamplemousse), avec une acidité élevée.",
+      "Région chaude : Riverland.",
+      "Climat chaud, maturation rapide : fruits à noyau (pêche).",
+      "Et fruits exotiques (ananas, mangue, banane), avec moins d'acidité."
+     ],
+     "alt": "Régions fraîches acceptées : Adelaide Hills, Mornington Peninsula, Tasmanie. Régions chaudes : Murray Darling, Riverina.",
+     "tip": "Pomme et poire ne valent qu'une idée (fruits verts) : donnez deux familles de fruits par climat."
+    },
+    {
+     "n": "1 b",
+     "q": "Le palissage vertical (rameaux relevés entre des fils) est très utilisé pour le chardonnay en climat frais. Expliquez pourquoi un viticulteur choisit ce système.",
+     "pts": 4,
+     "a": [
+      "Feuilles bien étalées et exposées au soleil → photosynthèse maximale, meilleure maturité en climat frais.",
+      "Zone des grappes dégagée : plus de soleil et de chaleur sur les raisins → plus de sucre, arômes plus mûrs.",
+      "L'air circule dans le feuillage et sèche les grappes après la pluie → moins de maladies (pourriture).",
+      "Rangs réguliers, grappes à la même hauteur : traitements et vendange plus faciles, mécanisables.",
+      "Canopée régulière, facile à rogner et à effeuiller → le viticulteur règle l'exposition des grappes."
+     ],
+     "alt": "",
+     "tip": ""
+    },
+    {
+     "n": "2 a",
+     "q": "Certains chardonnays ont une texture ronde et des arômes prononcés de beurre, de pain grillé et de vanille. Identifiez et décrivez deux techniques de vinification ou d'élevage qui donnent ce style, et expliquez ce que chacune apporte.",
+     "pts": 10,
+     "a": [
+      "Technique 1 : <b>FML</b> (fermentation malolactique), après la fermentation alcoolique.",
+      "Des bactéries lactiques transforment l'acide malique (vert, pomme verte) en acide lactique, plus doux.",
+      "Elle peut être complète (style riche) ou partielle (style plus frais).",
+      "→ acidité plus faible : texture plus ronde, plus souple.",
+      "→ arômes de beurre, typiques de ce style.",
+      "Technique 2 : <b>fermentation et élevage en barriques de chêne neuf</b>.",
+      "Le fût neuf, chauffé à l'intérieur lors de sa fabrication, cède ses composés aromatiques au vin.",
+      "→ vanille (chêne neuf), pain grillé et fumée (chauffe du fût).",
+      "→ un peu d'oxygène passe à travers le bois : texture plus ronde, arômes plus complexes (noisette).",
+      "Fermenter en fût plutôt qu'y élever seulement → arômes de bois mieux fondus dans le vin.",
+      "Plus la barrique est neuve et petite, et l'élevage long, plus l'effet du bois est marqué."
+     ],
+     "alt": "Accepté comme technique : élevage sur lies avec bâtonnage (lies remuées) → corps plus ample, texture crémeuse, brioche, biscuit.",
+     "tip": "« Fût » seul ne suffit pas : neuf, chauffé, petit. Reliez chaque technique à un arôme précis (beurre, vanille, pain grillé)."
+    },
+    {
+     "n": "2 b",
+     "q": "Un client vous demande un chardonnay français haut de gamme de ce style. Que recommandez-vous, et à quelle température le servez-vous ?",
+     "pts": 2,
+     "a": [
+      "Un blanc de la Côte de Beaune, par exemple un Meursault.",
+      "Servi entre 10 et 13 °C (blanc corsé et boisé)."
+     ],
+     "alt": "Accepté : Puligny-Montrachet, Chassagne-Montrachet, Corton-Charlemagne.",
+     "tip": "Un Chablis (inox, bois neuf rare) ne correspond pas à ce style ; servi trop froid, le vin perd ses arômes."
+    },
+    {
+     "n": "2 c",
+     "q": "La bouteille n'a pas été finie et vous voulez garder le reste plus de quelques jours. Nommez une méthode adaptée et décrivez brièvement son principe.",
+     "pts": 3,
+     "a": [
+      "Méthode : <b>pompe à vide</b> ou <b>gaz inerte</b>.",
+      "Pompe à vide : elle retire l'air de la bouteille → moins d'oxygène au contact du vin.",
+      "Gaz inerte : une couche de gaz plus lourd que l'air recouvre le vin → l'oxygène ne l'atteint plus.",
+      "→ oxydation ralentie : le vin garde ses arômes de fruit ; reboucher et garder au réfrigérateur."
+     ],
+     "alt": "",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "q06",
+   "title": "Moselle : les meilleurs sites et le riesling liquoreux",
+   "themes": [
+    "eu",
+    "viti",
+    "doux"
+   ],
+   "freq": 1,
+   "source": "Sujet type WSET (exemple d'examen du guide de l'étudiant), reformulé",
+   "intro": "La Moselle a un climat frais : le gel et, certaines années, le manque de chaleur menacent la maturité. Les meilleurs vins viennent pourtant de sites bien précis.",
+   "labels": [
+    {
+     "cap": "",
+     "l1": "Riesling",
+     "l2": [
+      "Trockenbeerenauslese",
+      "Mosel"
+     ],
+     "l3": [
+      "2015",
+      "6,5 % vol"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Identifiez deux caractéristiques communes aux meilleurs sites de la Moselle et expliquez comment chacune aide la vigne à mûrir.",
+     "pts": 10,
+     "a": [
+      "Caractéristique 1 : <b>coteaux très raides exposés au sud ou au sud-ouest</b>.",
+      "Les rayons du soleil frappent la pente presque à angle droit → plus de lumière et de chaleur reçues.",
+      "→ maturité du riesling possible malgré la latitude nord (50° N) : sucre plus élevé, arômes plus intenses.",
+      "L'air froid s'écoule vers le bas de la pente → moins de risque de gel.",
+      "La pente draine l'eau, sols pauvres → rendements faibles, raisins concentrés.",
+      "Caractéristique 2 : <b>proximité de la rivière</b> (coteaux au bord de la Moselle).",
+      "La rivière réfléchit la lumière du soleil vers les vignes → plus de chaleur pour mûrir.",
+      "La masse d'eau adoucit les températures → protège du gel au printemps et à l'automne.",
+      "→ saison plus longue : raisins mûrs avec une acidité élevée conservée.",
+      "Caractéristique possible : <b>sols d'ardoise</b>.",
+      "L'ardoise retient la chaleur le jour et la restitue la nuit, et draine très bien → meilleure maturité."
+     ],
+     "alt": "",
+     "tip": "Deux caractéristiques seulement sont notées. Chaque caractéristique doit être reliée à la maturité : chaleur, gel, sucre, acidité."
+    },
+    {
+     "n": "2 a",
+     "q": "Décrivez la douceur, l'acidité et les arômes attendus du vin de l'étiquette.",
+     "pts": 5,
+     "a": [
+      "Douceur : liquoreux, très riche en sucre résiduel.",
+      "Acidité : élevée, elle équilibre le sucre.",
+      "Arômes : fruits à noyau (pêche, abricot).",
+      "Arômes : fruits séchés et confits (abricot sec, marmelade).",
+      "Arômes de botrytis : miel, gingembre.",
+      "Arômes : fruits exotiques (mangue, ananas).",
+      "Avec l'âge (vin de 2015) : pain grillé, kérosène."
+     ],
+     "alt": "",
+     "tip": "Trois rubriques, toutes à couvrir. Arômes : un point par famille (pêche et abricot = fruits à noyau). Pas d'arômes de bois dans ce vin."
+    },
+    {
+     "n": "2 b",
+     "q": "Décrivez les conditions nécessaires au développement de la pourriture noble.",
+     "pts": 5,
+     "a": [
+      "Des raisins sains et mûrs au départ (sur raisins abîmés : pourriture grise).",
+      "Un cépage sensible au botrytis, comme le riesling.",
+      "Matinées humides et brumeuses (près d'une rivière) : le champignon Botrytis cinerea se développe.",
+      "Puis après-midi secs et ensoleillés : ils freinent le champignon et évitent la pourriture grise.",
+      "Cette alternance doit durer plusieurs semaines en automne.",
+      "Pas de longue pluie : trop d'humidité donne la pourriture grise."
+     ],
+     "alt": "",
+     "tip": ""
+    },
+    {
+     "n": "2 c",
+     "q": "Expliquez ce que la pourriture noble apporte au style de ce vin.",
+     "pts": 5,
+     "a": [
+      "Le champignon perce la peau : l'eau s'évapore, la baie se ratatine.",
+      "Sucre très concentré → vin liquoreux.",
+      "Moût si sucré que les levures peinent : la fermentation s'arrête tôt → alcool faible (6,5 % vol.).",
+      "Acidité concentrée elle aussi → acidité élevée, équilibre et longue garde.",
+      "Arômes propres au botrytis : miel, gingembre, abricot sec, marmelade.",
+      "Texture plus riche, plus onctueuse."
+     ],
+     "alt": "",
+     "tip": "Reliez chaque effet du champignon au vin (douceur, alcool, acidité, arômes). Le prix ou la rareté ne décrivent pas le style."
+    }
+   ]
+  },
+  {
+   "id": "q07",
+   "title": "Xérès, Champagne et Asti : sol, méthode et douceur",
+   "themes": [
+    "eu",
+    "eff",
+    "serv"
+   ],
+   "freq": 1,
+   "source": "Sujet type WSET (exemple d'examen du guide de l'étudiant), reformulé",
+   "intro": "",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Décrivez le sol d'albariza de Jerez et expliquez pourquoi il convient si bien à la vigne dans ce climat chaud et sec.",
+     "pts": 6,
+     "a": [
+      "Sol blanc, très crayeux (riche en calcaire).",
+      "Très poreux : il absorbe et stocke les pluies d'hiver.",
+      "Il restitue cette eau à la vigne pendant l'été chaud et sec → la vigne tient sans irrigation.",
+      "En séchant, sa surface forme une croûte qui limite l'évaporation.",
+      "Moins fertile que les barros (argile) et les arenas (sable) → rendements plus faibles, raisins de meilleure qualité.",
+      "→ palomino sain et régulier, vin de base neutre : les meilleurs vignobles de Jerez sont sur albariza."
+     ],
+     "alt": "Accepté : sa couleur blanche réfléchit la lumière du soleil.",
+     "tip": "« Garde l'eau » ne vaut qu'un point : expliquez quand (pluies d'hiver), comment (porosité, croûte) et pourquoi (été sec)."
+    },
+    {
+     "n": "2 a",
+     "q": "Champagne : décrivez la méthode d'élaboration et expliquez comment le producteur maîtrise la douceur du vin fini.",
+     "pts": 7,
+     "a": [
+      "Vin de base sec, assemblé (crus, cépages, vins de réserve).",
+      "Tirage : ajout de sucre et de levures, bouteille fermée par une capsule.",
+      "Prise de mousse en bouteille : 2ᵉ fermentation, le CO₂ reste dissous, le vin redevient sec.",
+      "Élevage sur lies (autolyse) : au moins 12 mois sur lies pour le non millésimé.",
+      "Remuage (pupitres ou gyropalettes) : le dépôt descend dans le col.",
+      "Dégorgement : le dépôt est expulsé de la bouteille.",
+      "Douceur : réglée par le dosage, la liqueur d'expédition (vin + sucre) ajoutée après le dégorgement.",
+      "Plus la liqueur est sucrée, plus le vin est doux : Brut Nature 0-3 g/L, Brut moins de 12 g/L, Doux plus de 50 g/L."
+     ],
+     "alt": "",
+     "tip": "La douceur ne vient pas de la prise de mousse (le sucre du tirage fermente entièrement) mais du dosage."
+    },
+    {
+     "n": "2 b",
+     "q": "Asti DOCG : décrivez la méthode d'élaboration et expliquez comment le producteur maîtrise la douceur du vin fini.",
+     "pts": 7,
+     "a": [
+      "moscato bianco (muscat blanc à petits grains) ; le moût est gardé au froid jusqu'à la fermentation.",
+      "Une seule fermentation, en cuve close résistante à la pression (méthode Asti).",
+      "Au début, le CO₂ s'échappe ; puis la cuve est fermée pour garder le CO₂ dans le vin.",
+      "Fermentation arrêtée vers 7 % vol. par refroidissement.",
+      "Filtration : les levures sont retirées, la fermentation ne peut pas repartir.",
+      "Mise en bouteille sous pression, rapide, pour garder le fruit frais.",
+      "Douceur : le sucre du moût non fermenté reste dans le vin → doux, raisin, pêche, fleurs, sans liqueur d'expédition.",
+      "Plus la fermentation est arrêtée tôt, plus le vin est doux et faible en alcool."
+     ],
+     "alt": "",
+     "tip": "Ne pas confondre avec le Champagne : pas de 2ᵉ fermentation ni de dosage, la douceur vient du moût."
+    },
+    {
+     "n": "3",
+     "q": "Expliquez pourquoi l'ouverture d'un vin effervescent peut être dangereuse et décrivez les étapes qui limitent ce risque.",
+     "pts": 5,
+     "a": [
+      "La pression dans la bouteille est élevée : le bouchon peut partir très vite et blesser (les yeux surtout).",
+      "Bien refroidir la bouteille avant : le CO₂ reste mieux dissous, la pression baisse.",
+      "Ne pas agiter la bouteille.",
+      "Retirer la capsule, desserrer le muselet sans l'enlever, en gardant la main sur le bouchon.",
+      "Incliner la bouteille à 30-45°, dirigée loin des personnes.",
+      "Tenir le bouchon et tourner la bouteille, pas le bouchon : le gaz sort doucement, un léger soupir."
+     ],
+     "alt": "",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "q08",
+   "title": "Xérès : flor, solera et styles",
+   "themes": [
+    "eu",
+    "doux"
+   ],
+   "freq": 2,
+   "source": "Thème récurrent des banques d'entraînement WSET 3 (non officielles)",
+   "intro": "",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Décrivez les conditions nécessaires au développement de la flor et son effet sur le vin.",
+     "pts": 6,
+     "a": [
+      "Vin muté à 15-15,5 % vol. au plus : vers 17 % vol., la flor meurt.",
+      "Fûts pas tout à fait pleins : la flor se forme à la surface du vin, au contact de l'air.",
+      "Bodegas fraîches et humides (Sanlúcar, au bord de la mer : flor plus épaisse).",
+      "La flor se nourrit d'alcool et de glycérol ; les apports réguliers de vin plus jeune l'entretiennent.",
+      "Effet : le voile protège le vin de l'oxygène → couleur pâle, jaune citron.",
+      "La flor consomme le glycérol → corps léger, sensation très sèche en bouche.",
+      "Elle donne des arômes de pâte à pain, d'amande, de pomme."
+     ],
+     "alt": "",
+     "tip": ""
+    },
+    {
+     "n": "2",
+     "q": "Décrivez le système de solera et expliquez son rôle.",
+     "pts": 6,
+     "a": [
+      "Des rangées de fûts d'âges différents : la solera (la plus vieille), puis les criaderas, de plus en plus jeunes.",
+      "On soutire une partie du vin de la solera pour la mise en bouteille, jamais tout.",
+      "On la complète avec le vin de la criadera suivante, et ainsi de suite jusqu'à la plus jeune.",
+      "La plus jeune criadera reçoit le vin nouveau, venu de la sobretabla.",
+      "Rôle : style constant d'une année à l'autre, sans millésime, grâce au mélange de nombreuses années.",
+      "Le vin jeune prend vite le caractère du vin plus vieux auquel il est mêlé.",
+      "Pour les finos, le vin plus jeune apporte les nutriments qui entretiennent la flor."
+     ],
+     "alt": "",
+     "tip": ""
+    },
+    {
+     "n": "3",
+     "q": "Comparez un fino et un oloroso : vinification (mutage, degré d'alcool) et style.",
+     "pts": 8,
+     "a": [
+      "Vin de base : fino = vins les plus fins et légers ; oloroso = vins plus structurés.",
+      "Mutage : fino à 15-15,5 % vol. ; oloroso à 17 % vol.",
+      "Flor : elle vit sur le fino ; à 17 % vol. elle ne peut pas se former sur l'oloroso.",
+      "Élevage : fino biologique, sous voile, à l'abri de l'oxygène ; oloroso oxydatif, au contact de l'air.",
+      "Alcool final : fino vers 15 % vol. ; oloroso plus fort en alcool (17 % et plus, l'eau s'évapore en fût).",
+      "Couleur : fino jaune citron pâle ; oloroso brun.",
+      "Corps : fino léger ; oloroso puissant.",
+      "Douceur : les deux sont secs.",
+      "Arômes : fino amande, pâte à pain, pomme ; oloroso noix, caramel, toffee.",
+      "Service : fino bien frais, à boire vite après ouverture ; oloroso plus stable une fois ouvert."
+     ],
+     "alt": "",
+     "tip": "« Comparez » : chaque point doit couvrir les deux vins. Décrire les vins l'un après l'autre sans les mettre en regard fait perdre des points."
+    },
+    {
+     "n": "4",
+     "q": "Décrivez comment est élaboré un amontillado et le style qui en résulte.",
+     "pts": 5,
+     "a": [
+      "Vin de base classé pour devenir fino, muté à 15-15,5 % vol.",
+      "D'abord un élevage biologique sous flor, comme un fino.",
+      "Puis la flor meurt, ou le vin est remuté à 17 % vol. pour la supprimer.",
+      "Ensuite, élevage oxydatif : sans voile protecteur, le vin s'oxyde lentement en fût.",
+      "Style : sec, ambré, amande (de la flor) et noisette, noix (de l'oxydation).",
+      "Plus de corps et d'alcool qu'un fino, moins qu'un oloroso."
+     ],
+     "alt": "",
+     "tip": "Les deux élevages sont attendus, dans l'ordre : biologique puis oxydatif. Reliez chaque arôme à son élevage."
+    }
+   ]
+  },
+  {
+   "id": "q09",
+   "title": "Porto : mutage, extraction, vintage et tawny",
+   "themes": [
+    "eu",
+    "doux",
+    "serv"
+   ],
+   "freq": 2,
+   "source": "Thème récurrent des banques d'entraînement WSET 3 (non officielles)",
+   "intro": "",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Expliquez comment la fermentation et le mutage donnent un porto doux et fort en alcool.",
+     "pts": 6,
+     "a": [
+      "Fermentation très courte : 2 à 3 jours seulement.",
+      "Mutage quand le moût atteint environ 6-8 % vol. d'alcool.",
+      "On ajoute une eau-de-vie de vin à environ 77 % vol.",
+      "L'alcool ajouté tue les levures → la fermentation s'arrête.",
+      "Le sucre non fermenté reste dans le vin → porto doux.",
+      "Vin final à 19-22 % vol. → fort en alcool.",
+      "Le moment du mutage règle la douceur : plus il est précoce, plus le vin est doux."
+     ],
+     "alt": "",
+     "tip": ""
+    },
+    {
+     "n": "2",
+     "q": "Expliquez comment le producteur extrait assez de couleur et de tannins malgré une fermentation aussi courte.",
+     "pts": 4,
+     "a": [
+      "Fermentation à température assez élevée, peaux brassées sans cesse → extraction rapide.",
+      "Foulage au pied traditionnel, dans des lagares (cuves basses en pierre).",
+      "Lagares à pistons plongeurs : ils imitent le foulage au pied, sans main-d'œuvre.",
+      "Cuves d'autovinification : la pression du CO₂ fait remonter le moût, qui arrose le chapeau de marc.",
+      "Cépages à peau épaisse et colorée (touriga nacional, touriga franca) → couleur et tannins."
+     ],
+     "alt": "",
+     "tip": "Nommer « lagares » vaut 1 point ; dites aussi ce que fait chaque méthode (brasser, presser, arroser le chapeau)."
+    },
+    {
+     "n": "3",
+     "q": "Comparez un porto vintage et un tawny 20 ans : élevage et style.",
+     "pts": 10,
+     "a": [
+      "Origine : vintage = meilleurs lots d'une seule grande année, millésime déclaré ; tawny = assemblage de nombreuses années.",
+      "Élevage du vintage : réductif, 2-3 ans en grands contenants, peu d'oxygène → fruit et couleur gardés.",
+      "Le vintage est mis en bouteille sans filtration, puis vieillit des décennies en bouteille.",
+      "Élevage du tawny : oxydatif, en petits fûts (pipas d'environ 550-650 L), pendant de longues années.",
+      "« 20 ans » = âge moyen de l'assemblage, pas un âge exact ; le tawny est prêt à boire à la mise en bouteille.",
+      "Couleur : vintage rubis intense ; tawny tuilé à brun.",
+      "Arômes : vintage jeune, fruits noirs, cassis, chocolat ; tawny noix, caramel, café, fruits séchés.",
+      "Tannins : puissants dans le vintage (ils s'assouplissent avec les années) ; souples, fondus dans le tawny.",
+      "Évolution : le vintage forme un dépôt et gagne des arômes tertiaires en bouteille ; le tawny n'évolue plus.",
+      "Points communs : tous deux doux et forts en alcool (19-22 % vol.)."
+     ],
+     "alt": "",
+     "tip": "« Comparez » : mettez les deux vins en regard pour chaque point (élevage, couleur, arômes, tannins, évolution)."
+    },
+    {
+     "n": "4",
+     "q": "Expliquez lequel des deux vins doit être décanté avant le service, puis comment conserver chacun une fois ouvert.",
+     "pts": 5,
+     "a": [
+      "Le vintage : non filtré, il forme un dépôt épais en bouteille → il faut le décanter.",
+      "Le tawny, filtré et mûri en fût, n'a pas de dépôt : inutile de le décanter.",
+      "Vintage ouvert : à boire en un ou deux jours, il perd vite son fruit au contact de l'air.",
+      "Tawny ouvert : déjà oxydé pendant l'élevage, il se garde plusieurs semaines rebouché.",
+      "Reboucher et garder au frais ; pompe à vide ou gaz inerte possibles."
+     ],
+     "alt": "",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "title": "Chablis : gel de printemps et niveaux de qualité",
+   "themes": [
+    "fr",
+    "viti"
+   ],
+   "freq": 2,
+   "source": "Thème récurrent des banques d'entraînement WSET 3 (non officielles)",
+   "intro": "",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Expliquez pourquoi le vignoble de Chablis est exposé au gel de printemps.",
+     "pts": 3,
+     "a": [
+      "Climat continental frais, au nord de la Bourgogne, plus près de la Champagne que de Beaune.",
+      "Loin de la mer, rien n'adoucit les températures : des nuits de gel restent possibles en avril-mai.",
+      "Le chardonnay débourre tôt : les jeunes bourgeons sortent quand le gel menace encore.",
+      "Par nuit claire et sans vent, l'air froid descend et s'accumule au fond de la vallée du Serein."
+     ],
+     "alt": "",
+     "tip": ""
+    },
+    {
+     "n": "2",
+     "q": "Décrivez deux méthodes de protection contre le gel et expliquez comment elles fonctionnent.",
+     "pts": 8,
+     "a": [
+      "Méthode : <b>aspersion d'eau</b> sur les vignes pendant la nuit de gel.",
+      "L'eau gèle sur les bourgeons ; en gelant, elle libère un peu de chaleur.",
+      "La glace maintient le bourgeon autour de 0 °C : il ne descend pas plus bas et survit.",
+      "Il faut asperger sans arrêt jusqu'au dégel : beaucoup d'eau, installation coûteuse.",
+      "Méthode : <b>bougies ou chaufferettes</b> posées entre les rangs.",
+      "Elles réchauffent l'air autour des vignes → la température reste au-dessus du seuil de gel.",
+      "À allumer toute la nuit, sur toute la parcelle : coûteux en combustible et en main-d'œuvre.",
+      "Méthode : <b>éoliennes</b> (grandes hélices).",
+      "Elles brassent l'air : l'air plus chaud situé au-dessus redescend vers les vignes et chasse l'air froid du sol.",
+      "Efficaces seulement par nuit claire et sans vent, quand l'air plus chaud est au-dessus de l'air froid."
+     ],
+     "alt": "Accepté : câbles chauffants le long du fil de palissage (chaleur directe au niveau des bourgeons).",
+     "tip": "Deux méthodes seulement, chacune nommée, décrite et expliquée (environ 4 points chacune). Une liste de méthodes sans explication rapporte peu."
+    },
+    {
+     "n": "3",
+     "q": "Expliquez les facteurs naturels qui distinguent les sites des Chablis Grand Cru et Premier Cru de ceux du Chablis.",
+     "pts": 8,
+     "a": [
+      "Grands Crus : un seul coteau, sur la rive droite du Serein, au-dessus de la ville de Chablis.",
+      "Exposé sud-ouest : soleil de l'après-midi, le plus chaud → meilleure maturité dans ce climat frais.",
+      "Pente marquée : rayons plus directs → plus de chaleur reçue, sucre plus élevé, arômes plus concentrés.",
+      "La pente draine l'eau → vigueur modérée, rendements plus faibles, raisins concentrés.",
+      "L'air froid s'écoule vers le bas → moins de gel que sur les terrains plats ou en fond de vallée.",
+      "Premiers Crus : coteaux bien exposés sur les deux rives, avec les mêmes avantages, moins marqués.",
+      "Chablis : sites moins bien exposés ou plus plats, plus frais → maturité moindre, vins plus légers.",
+      "→ les crus donnent des vins plus concentrés, au corps plus ample, aptes à une plus longue garde."
+     ],
+     "alt": "",
+     "tip": "« Meilleur terroir » ne rapporte rien : facteur → raisin → vin. Le sol kimméridgien est commun aux trois niveaux : il ne les distingue pas."
+    },
+    {
+     "n": "4",
+     "q": "Comparez le style d'un Chablis Grand Cru et celui d'un Chablis, ainsi que les choix faits au chai pour chacun.",
+     "pts": 6,
+     "a": [
+      "Corps et concentration : Chablis léger ; Grand Cru plus concentré, corps moyen à moyen(+).",
+      "Intensité : Chablis légère à moyenne ; Grand Cru prononcée.",
+      "Points communs : tous deux secs, acidité élevée.",
+      "Arômes : Chablis pomme verte, citron, pierres mouillées ; Grand Cru plus intense, avec l'âge noisette, champignon.",
+      "Garde : Chablis à boire jeune ; Grand Cru peut être bu maintenant, mais bon potentiel de garde.",
+      "Chai : Chablis en inox, FML généralement faite, mise en bouteille assez tôt → fruit pur et frais.",
+      "Chai : Grand Cru parfois fermenté ou élevé en fûts usagés, bois neuf rare → texture, complexité.",
+      "Qualité : Chablis bon ; Grand Cru très bon à excellent, plus cher (rendements plus faibles)."
+     ],
+     "alt": "",
+     "tip": "« Comparez » : chaque point (corps, arômes, garde, chai) doit couvrir les deux vins."
+    }
+   ]
+  },
+  {
+   "id": "q11",
+   "title": "Bordeaux : rive gauche et rive droite",
+   "themes": [
+    "fr",
+    "viti"
+   ],
+   "freq": 2,
+   "source": "Récurrent dans les sujets d'entraînement WSET 3 (plusieurs banques de questions)",
+   "intro": "Bordeaux produit surtout des rouges d'assemblage, dont le style change d'une rive à l'autre de la Gironde.",
+   "labels": [
+    {
+     "cap": "Vin A",
+     "l1": "Pauillac",
+     "l2": [
+      "Appellation Pauillac Contrôlée",
+      "Mis en bouteille au château"
+     ],
+     "l3": [
+      "2019",
+      "13,5 % vol"
+     ]
+    },
+    {
+     "cap": "Vin B",
+     "l1": "Saint-Émilion Grand Cru",
+     "l2": [
+      "Appellation Saint-Émilion Grand Cru Contrôlée"
+     ],
+     "l3": [
+      "2019",
+      "14 % vol"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Comparez les sols et les cépages dominants de la rive gauche et de la rive droite, et expliquez le lien entre les deux.",
+     "pts": 8,
+     "a": [
+      "Rive gauche (Médoc, Graves) : sols de graves, galets et graviers, chauds et drainants.",
+      "Les graves emmagasinent la chaleur et la rendent la nuit → maturité possible pour un cépage tardif.",
+      "Donc cabernet sauvignon dominant : tardif, peau épaisse, il ne mûrit bien que sur ces sols chauds.",
+      "Rive droite (Saint-Émilion, Pomerol) : argiles et calcaires, plus frais et plus humides.",
+      "Ces sols se réchauffent lentement et retiennent l'eau → mieux adaptés à un cépage précoce.",
+      "Donc merlot dominant : précoce, il mûrit sur sols frais et se récolte avant les pluies d'automne.",
+      "cabernet franc en complément sur la rive droite, surtout à Saint-Émilion : fraîcheur, framboise.",
+      "Sur argile, le cabernet sauvignon mûrirait mal : tannins durs, notes végétales (poivron vert).",
+      "Nuance : Saint-Estèphe, plus argileux, a plus de merlot que Pauillac."
+     ],
+     "alt": "",
+     "tip": "Citer les cépages sans relier sol → maturité → cépage ne rapporte que la moitié des points. Les deux rives sont attendues."
+    },
+    {
+     "n": "2",
+     "q": "Expliquez comment le climat océanique et l'estuaire de la Gironde influencent la viticulture à Bordeaux, et pourquoi la qualité varie d'un millésime à l'autre.",
+     "pts": 6,
+     "a": [
+      "Climat océanique modéré (Gulf Stream) : hivers doux, saison assez longue pour mûrir des cépages tardifs.",
+      "La forêt des Landes coupe une partie des vents de l'Atlantique et abrite le vignoble.",
+      "La Gironde adoucit les températures près des rives → moins de gel ; les meilleures croupes de graves la bordent.",
+      "Pluie à la floraison → coulure et millerandage : récolte plus petite.",
+      "Humidité → mildiou et pourriture grise : traitements, effeuillage et tri nécessaires.",
+      "Pluie aux vendanges → dilution et pourriture, surtout pour le cabernet sauvignon, récolté tard.",
+      "Donc forte variation entre millésimes : année chaude et sèche → vins mûrs, concentrés ; année pluvieuse → vins plus légers."
+     ],
+     "alt": "Gel de printemps : bourgeons détruits, volume réduit.",
+     "tip": "« Climat froid » est faux : Bordeaux est océanique modéré. L'estuaire est demandé : dire son effet (moins de gel, meilleures croupes)."
+    },
+    {
+     "n": "3",
+     "q": "Décrivez le style typique des vins A et B, jeunes et de qualité, sous les rubriques : arômes, tannins, corps, aptitude au vieillissement.",
+     "pts": 6,
+     "a": [
+      "Vin A, arômes de fruit : cassis, mûre (cabernet sauvignon).",
+      "Vin A, arômes du chêne neuf : cèdre, vanille, pain grillé.",
+      "Vin A, tannins : puissants, encore fermes.",
+      "Vin A, corps : moyen(+) à puissant.",
+      "Vin A, vieillissement : trop jeune ; très long potentiel de garde (tabac, sous-bois avec l'âge).",
+      "Vin B, arômes de fruit : prune rouge, mûre (merlot), framboise (cabernet franc).",
+      "Vin B, arômes du chêne : vanille, pain grillé ; parfois chocolat.",
+      "Vin B, tannins : moyens(+), plus souples que ceux du vin A.",
+      "Vin B, corps : puissant, fort en alcool (merlot très mûr).",
+      "Vin B, vieillissement : peut être bu maintenant, mais bon potentiel de garde."
+     ],
+     "alt": "Accepter l'acidité (A : moyenne(+) à élevée ; B : moyenne) et : vin A plus austère jeune, vin B plus rond et accessible plus tôt.",
+     "tip": "« Fruits noirs » ou « boisé » ne rapportent rien : il faut cassis, prune rouge, vanille. Décrire les deux vins, sinon 3 points au plus."
+    },
+    {
+     "n": "4",
+     "q": "Citez les raisons stylistiques et pratiques pour lesquelles un producteur bordelais assemble plusieurs cépages.",
+     "pts": 5,
+     "a": [
+      "Stylistique : le merlot apporte corps, fruit (prune rouge) et souplesse des tannins.",
+      "Stylistique : le cabernet sauvignon apporte tannins, acidité, cassis et aptitude à la garde.",
+      "Stylistique : le cabernet franc apporte fraîcheur et arômes (framboise, notes herbacées).",
+      "Stylistique : équilibre et plus de complexité qu'avec un seul cépage.",
+      "Stylistique : constance du style du château d'une année à l'autre.",
+      "Pratique : assurance contre le climat ; le merlot précoce est rentré avant les pluies d'automne qui menacent le cabernet sauvignon.",
+      "Pratique : les règles des AOC autorisent plusieurs cépages ; tradition historique.",
+      "Pratique : utiliser tous les cépages plantés sur le domaine, chacun sur les sols qui lui conviennent."
+     ],
+     "alt": "",
+     "tip": "Les deux rubriques sont attendues. « Pour équilibrer », sans dire ce qu'apporte chaque cépage, vaut 1 point au plus."
+    }
+   ]
+  },
+  {
+   "id": "q12",
+   "title": "Liquoreux botrytisés : Sauternes et Tokaji Aszú",
+   "themes": [
+    "fr",
+    "eu",
+    "doux"
+   ],
+   "freq": 2,
+   "source": "Récurrent dans les sujets d'entraînement WSET 3 (plusieurs banques de questions)",
+   "intro": "Le Sauternes et le Tokaji Aszú sont deux grands vins doux issus de raisins atteints de pourriture noble.",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Expliquez comment les conditions naturelles de Sauternes favorisent la pourriture noble, et ce que celle-ci change dans le raisin.",
+     "pts": 6,
+     "a": [
+      "Le Ciron, aux eaux plus fraîches, rejoint la Garonne, plus chaude → brumes matinales en automne.",
+      "Humidité du matin → les spores de <i>Botrytis cinerea</i> germent sur les baies.",
+      "Après-midi ensoleillés et secs → la brume se lève, le champignon ne tourne pas en pourriture grise.",
+      "Les raisins doivent être sains et pleinement mûrs quand le champignon s'installe, sinon pourriture grise.",
+      "Le champignon perce la peau → l'eau s'évapore, sucres et acidité se concentrent.",
+      "Un automne long et sec laisse le botrytis progresser baie par baie, sur plusieurs semaines.",
+      "Le botrytis crée aussi des arômes nouveaux dans le raisin : abricot, marmelade, miel, gingembre."
+     ],
+     "alt": "",
+     "tip": "« Brume » ou « botrytis » sans l'alternance matin humide / après-midi sec ne rapporte qu'un point."
+    },
+    {
+     "n": "2",
+     "q": "Expliquez le rôle du sémillon et du sauvignon blanc dans un Sauternes.",
+     "pts": 4,
+     "a": [
+      "sémillon dominant : peau fine → très sensible au botrytis.",
+      "sémillon : apporte le corps et une texture riche, onctueuse.",
+      "sauvignon blanc : acidité élevée qui équilibre la douceur et apporte de la fraîcheur.",
+      "sauvignon blanc : arômes primaires intenses (agrumes) qui ajoutent de la complexité."
+     ],
+     "alt": "",
+     "tip": "Donner les deux cépages sans dire ce que chacun apporte (botrytis, corps, acidité) ne rapporte presque rien."
+    },
+    {
+     "n": "3",
+     "q": "Expliquez les conséquences de la pourriture noble au vignoble et au chai, et leur effet sur le prix d'un Sauternes.",
+     "pts": 7,
+     "a": [
+      "Le botrytis touche les baies de façon irrégulière → tries successives à la main, grappe par grappe ou baie par baie.",
+      "Plusieurs passages sur des semaines : main-d'œuvre qualifiée et coûteuse.",
+      "Baies desséchées, très peu de jus → rendements très faibles.",
+      "Risque : la pluie d'automne tourne en pourriture grise ; certaines années, peu ou pas de grand vin.",
+      "Moûts très sucrés → fermentation lente et difficile ; elle s'arrête seule ou est arrêtée, avec beaucoup de sucre résiduel.",
+      "Élevage long en fût, souvent neuf, avant la mise en vente : coût du bois et stock immobilisé.",
+      "Donc peu de bouteilles, coûts et risques élevés → prix élevés."
+     ],
+     "alt": "",
+     "tip": "Le prix doit être relié aux coûts (main-d'œuvre, rendements, risque) : « c'est rare » seul vaut 1 point."
+    },
+    {
+     "n": "4",
+     "q": "Décrivez l'élaboration d'un Tokaji Aszú, du vignoble à la mise en vente.",
+     "pts": 8,
+     "a": [
+      "Brumes matinales des rivières Bodrog et Tisza, automnes longs et chauds → botrytis.",
+      "furmint dominant : acidité élevée, très sensible au botrytis ; hárslevelű pour le parfum.",
+      "Baies aszú (botrytisées) cueillies une à une, en plusieurs passages.",
+      "Les raisins non botrytisés sont vendangés à part pour produire un moût ou un vin de base.",
+      "Les baies aszú sont réduites en pâte.",
+      "Pâte mise à macérer 12 à 60 heures dans le moût ou le vin de base → extraction du sucre et des arômes ; puis pressurage.",
+      "Fermentation lente, à cause de la teneur en sucre très élevée.",
+      "Élevage d'au moins 18 mois en fût.",
+      "Au moins 120 g/L de sucre résiduel (autrefois exprimé en puttonyos)."
+     ],
+     "alt": "",
+     "tip": "Confondre avec l'Eszencia (jus qui s'écoule seul des baies) ou oublier la macération dans un moût ou un vin de base."
+    }
+   ]
+  },
+  {
+   "id": "q13",
+   "title": "Rhône septentrional et Rhône méridional",
+   "themes": [
+    "fr",
+    "viti"
+   ],
+   "freq": 2,
+   "source": "Récurrent dans les sujets d'entraînement WSET 3 (plusieurs banques de questions)",
+   "intro": "Le Rhône septentrional (de Vienne à Valence) et le Rhône méridional (de Montélimar à Avignon) donnent des vins très différents.",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Comparez le climat, le relief et les cépages du Rhône septentrional et du Rhône méridional.",
+     "pts": 8,
+     "a": [
+      "Nord : climat semi-continental, étés chauds, hivers froids, plus de pluie qu'au sud.",
+      "Sud : climat méditerranéen, étés chauds et secs, hivers doux, sécheresse.",
+      "Nord : vallée étroite, coteaux très raides en terrasses, exposés sud et sud-est, surtout sur granite.",
+      "Nord : ces pentes captent le maximum de soleil → indispensables pour mûrir la syrah.",
+      "Sud : vallée large, relief plat à vallonné ; galets roulés qui rendent la nuit la chaleur du jour.",
+      "Sud : les Dentelles de Montmirail apportent de l'altitude (Gigondas) → nuits plus fraîches.",
+      "Nord : syrah seul cépage rouge ; blancs de viognier, marsanne, roussanne.",
+      "Sud : grenache dominant, qui supporte chaleur et sécheresse, assemblé avec syrah, mourvèdre, cinsault.",
+      "Nord : vins d'un seul cépage, petits volumes ; sud : vins d'assemblage, environ 95 % de la production."
+     ],
+     "alt": "",
+     "tip": "Décrire une partie puis l'autre sans les mettre en regard coûte des points : comparer climat, relief et cépages un par un."
+    },
+    {
+     "n": "2",
+     "q": "Expliquez pourquoi la vigne est souvent conduite en gobelet dans le Rhône méridional, et le rôle du mistral dans la vallée.",
+     "pts": 6,
+     "a": [
+      "Gobelet : vigne basse et trapue, sans fil → elle résiste au mistral.",
+      "Le feuillage en couronne ombrage les grappes → pas de brûlure sous le soleil méditerranéen.",
+      "Vigne peu vigoureuse, aux besoins en eau limités → adaptée à la sécheresse ; rendements faibles, raisins concentrés.",
+      "Mistral : vent froid et sec venu du nord.",
+      "Il sèche le vignoble après la pluie → moins de maladies (mildiou, pourriture grise).",
+      "Il peut casser les rameaux : au nord, chaque vigne est attachée à un échalas.",
+      "À Cornas, l'amphithéâtre abrité du mistral est plus chaud → syrah plus mûre, tannins puissants."
+     ],
+     "alt": "",
+     "tip": "Nommer le gobelet ou le mistral vaut 1 point ; les autres points vont à l'effet sur la vigne ou le raisin."
+    },
+    {
+     "n": "3",
+     "q": "Décrivez le style d'un Côte-Rôtie rouge jeune et d'un Châteauneuf-du-Pape rouge jeune, de qualité, sous les rubriques : arômes, tannins, corps, aptitude au vieillissement.",
+     "pts": 6,
+     "a": [
+      "Côte-Rôtie, arômes de fruit : mûre, prune bleue.",
+      "Côte-Rôtie, autres arômes : violette, poivre noir ; notes florales si un peu de viognier.",
+      "Côte-Rôtie, tannins : moyens(+), fins.",
+      "Côte-Rôtie, corps : moyen(+) ; plus élégant qu'un Hermitage.",
+      "Côte-Rôtie, vieillissement : peut être bu maintenant, mais bon potentiel de garde (viande, fumée avec l'âge).",
+      "Châteauneuf-du-Pape, arômes de fruit : fraise et framboise mûres, voire cuites.",
+      "Châteauneuf-du-Pape, autres arômes : poivre blanc, réglisse, herbes séchées.",
+      "Châteauneuf-du-Pape, tannins : moyens à moyens(+).",
+      "Châteauneuf-du-Pape, corps : puissant, fort en alcool (grenache très mûr).",
+      "Châteauneuf-du-Pape, vieillissement : peut être bu maintenant, mais bon potentiel de garde."
+     ],
+     "alt": "Accepter la couleur : Côte-Rôtie rubis intense ; Châteauneuf-du-Pape rubis moins intense (grenache).",
+     "tip": "Décrire les deux vins, sinon 3 points au plus. « Fruits rouges » seul ne rapporte rien : il faut fraise, mûre, poivre noir."
+    },
+    {
+     "n": "4",
+     "q": "Condrieu : identifiez le cépage, décrivez le style du vin et recommandez comment le servir.",
+     "pts": 5,
+     "a": [
+      "Cépage : viognier (100 %), sur granite.",
+      "Sec, corps puissant, fort en alcool.",
+      "Acidité faible.",
+      "Intensité prononcée : abricot, pêche, chèvrefeuille ; parfois des notes de chêne.",
+      "À boire plutôt jeune, sur le fruit.",
+      "Servir légèrement frais, 10-13 °C : plus froid, ses arômes et sa texture se fermeraient.",
+      "Avec des plats riches de même poids (volaille à la crème) ; éviter les plats très pimentés, qui accentuent l'alcool."
+     ],
+     "alt": "",
+     "tip": "Un Condrieu servi très froid comme un blanc léger (6-8 °C) perd le point de service."
+    }
+   ]
+  },
+  {
+   "id": "q14",
+   "title": "Loire : chenin blanc et Muscadet",
+   "themes": [
+    "fr",
+    "vini"
+   ],
+   "freq": 2,
+   "source": "Récurrent dans les sujets d'entraînement WSET 3 (plusieurs banques de questions)",
+   "intro": "Le chenin blanc domine l'Anjou-Saumur et la Touraine ; le melon blanc donne le Muscadet du Pays nantais.",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Expliquez pourquoi le chenin blanc peut donner tous les styles, du sec au liquoreux, ainsi que des mousseux.",
+     "pts": 6,
+     "a": [
+      "Acidité naturelle élevée → vins secs vifs, et équilibre la douceur des moelleux et des liquoreux.",
+      "Climat frais et variable : la maturité change chaque année, et le producteur adapte le style.",
+      "Années fraîches : raisins peu mûrs, très acides → vins de base pour les mousseux (Vouvray, Saumur).",
+      "Années chaudes : raisins plus mûrs → demi-secs et moelleux.",
+      "Sensible au botrytis : les brumes d'automne des vallées (Layon) permettent des liquoreux.",
+      "Passerillage possible sur souche quand l'automne est sec → sucre concentré.",
+      "Tries successives : chaque passage cueille les raisins au niveau de maturité du style visé."
+     ],
+     "alt": "",
+     "tip": "Lister les styles sans les relier à l'acidité, au millésime ou au botrytis ne rapporte presque rien."
+    },
+    {
+     "n": "2",
+     "q": "Comparez un Vouvray, un Savennières et un Coteaux du Layon : situation et sols, élaboration, style.",
+     "pts": 9,
+     "a": [
+      "Les trois : 100 % chenin blanc, acidité élevée, longue garde.",
+      "Vouvray : Touraine, rive nord de la Loire, sols de tuffeau et d'argile à silex.",
+      "Vouvray : style décidé selon l'année : sec, demi-sec, moelleux, ou mousseux les années fraîches.",
+      "Vouvray : pomme, coing ; miel dans les moelleux et avec l'âge.",
+      "Savennières : Anjou, coteaux de schistes exposés sud au-dessus de la Loire.",
+      "Savennières : raisins mûrs fermentés jusqu'au sec.",
+      "Savennières : sec, acidité élevée, corps moyen(+), très longue garde.",
+      "Coteaux du Layon : Anjou, vallée du Layon dont les brumes favorisent le botrytis.",
+      "Coteaux du Layon : botrytis et passerillage, tries successives à la main.",
+      "Coteaux du Layon : moelleux à liquoreux, abricot, miel ; acidité élevée qui équilibre le sucre."
+     ],
+     "alt": "",
+     "tip": "Comparer : donner la même rubrique pour chacun des trois vins, pas trois descriptions sans lien."
+    },
+    {
+     "n": "3",
+     "q": "Décrivez l'élaboration d'un Muscadet sur lie et expliquez l'effet de cet élevage sur le style.",
+     "pts": 6,
+     "a": [
+      "melon blanc, cépage précoce et neutre, vendangé pour garder une acidité élevée.",
+      "Fermentation en cuve, sans arômes de bois : on garde la fraîcheur du fruit.",
+      "Le vin reste sur ses lies fines tout l'hiver, sans soutirage.",
+      "Mise en bouteille directement depuis la cuve, au printemps ou dans l'année qui suit la récolte.",
+      "Effet : texture plus ronde, un peu plus de corps.",
+      "Effet : notes de levure (pâte à pain) qui enrichissent un cépage neutre.",
+      "Effet : léger perlant (CO₂ dissous) → sensation de fraîcheur.",
+      "Les lies protègent le vin de l'oxydation → fruit frais gardé (citron, pomme)."
+     ],
+     "alt": "",
+     "tip": "Confondre lies fines et bâtonnage en fût, ou oublier la mise en bouteille sans soutirage."
+    },
+    {
+     "n": "4",
+     "q": "Expliquez pourquoi la plupart des Muscadets se boivent jeunes, et recommandez un accord mets-vins en le justifiant.",
+     "pts": 4,
+     "a": [
+      "Cépage neutre, intensité légère, corps léger : peu de matière pour évoluer en bouteille.",
+      "Son intérêt est la fraîcheur du fruit primaire (citron, pomme), qui s'estompe avec le temps.",
+      "Accord : huîtres et fruits de mer au citron ; un plat acide demande un vin à l'acidité au moins égale.",
+      "Corps léger, intensité légère : il ne domine pas un plat délicat (poisson grillé).",
+      "Huîtres salées : le sel atténue l'acidité perçue et donne plus de rondeur au vin."
+     ],
+     "alt": "Accepter : les meilleurs Muscadets (longs élevages sur lies, crus communaux) peuvent évoluer quelques années.",
+     "tip": "Un accord sans justification (acidité, corps) ne rapporte qu'un point."
+    }
+   ]
+  },
+  {
+   "id": "q15",
+   "title": "Vénétie : Valpolicella, Ripasso, Amarone",
+   "themes": [
+    "eu",
+    "vini"
+   ],
+   "freq": 2,
+   "source": "Récurrent dans les sujets d'entraînement WSET 3 (plusieurs banques de questions)",
+   "intro": "Autour de Vérone, les collines de Valpolicella et de Soave donnent des styles très différents à partir de cépages locaux.",
+   "labels": [
+    {
+     "cap": "Vin A",
+     "l1": "Amarone della Valpolicella",
+     "l2": [
+      "Classico",
+      "Denominazione di Origine Controllata e Garantita"
+     ],
+     "l3": [
+      "2018",
+      "15,5 % vol"
+     ]
+    },
+    {
+     "cap": "Vin B",
+     "l1": "Recioto della Valpolicella",
+     "l2": [
+      "Classico",
+      "Denominazione di Origine Controllata e Garantita"
+     ],
+     "l3": [
+      "2019",
+      "12,5 % vol"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Décrivez l'appassimento et expliquez son effet sur le raisin.",
+     "pts": 6,
+     "a": [
+      "Vendange manuelle de grappes saines et intactes, triées, pour éviter la pourriture pendant le séchage.",
+      "Grappes posées en caisses ou sur claies dans des greniers aérés (fruttai).",
+      "Séchage pendant 3 à 4 mois ; la ventilation limite la pourriture grise.",
+      "Les baies perdent une grande partie de leur eau → sucres concentrés.",
+      "Arômes et tannins concentrés aussi → vin plus intense et plus structuré.",
+      "Nouveaux arômes de fruits séchés et cuits : raisins secs, cerise noire cuite.",
+      "Moins de jus par kilo de raisin → coût élevé."
+     ],
+     "alt": "",
+     "tip": "Décrire le séchage sans dire ce qu'il change dans le raisin (sucre, arômes, tannins) plafonne à 3 points."
+    },
+    {
+     "n": "2",
+     "q": "Comparez l'élaboration et le style du vin A et du vin B.",
+     "pts": 5,
+     "a": [
+      "Les deux : raisins séchés par appassimento, surtout de corvina, collines de Valpolicella.",
+      "Vin A : moût très sucré fermenté lentement jusqu'au sec → vin sec.",
+      "Vin B : fermentation arrêtée avant la fin → rouge doux, sucre résiduel élevé.",
+      "Vin A : fort en alcool (15-16 % vol.), corps puissant ; vin B : alcool plus faible.",
+      "Arômes communs : cerise noire cuite, raisins secs, chocolat.",
+      "Les deux : souvent élevés en fût, bon potentiel de garde."
+     ],
+     "alt": "",
+     "tip": "La différence clé est la douceur : sec contre doux. Ne parler que d'un vin perd la moitié des points."
+    },
+    {
+     "n": "3",
+     "q": "Décrivez l'élaboration d'un Valpolicella Ripasso et comparez son style à celui d'un Valpolicella simple.",
+     "pts": 6,
+     "a": [
+      "Base : Valpolicella (corvina) fermenté de façon classique, jusqu'au sec.",
+      "Il est « repassé » sur les marcs (peaux) d'Amarone, qui contiennent encore du sucre.",
+      "Une refermentation se produit.",
+      "Elle extrait couleur, tannins et arômes des peaux séchées.",
+      "Valpolicella : corps léger, acidité élevée, cerise rouge, à boire jeune.",
+      "Ripasso : plus de corps, d'alcool et de tannins ; cerise noire, notes de raisins secs.",
+      "Style et prix intermédiaires entre le Valpolicella et l'Amarone."
+     ],
+     "alt": "",
+     "tip": "Dire seulement « repassé sur les marcs » sans préciser qu'ils viennent de l'Amarone et contiennent du sucre ne rapporte qu'un point."
+    },
+    {
+     "n": "4",
+     "q": "Décrivez les facteurs naturels de la zone Soave Classico et expliquez le style de ses vins.",
+     "pts": 8,
+     "a": [
+      "Climat semi-continental, étés chauds → maturité complète du garganega, cépage tardif.",
+      "Classico : collines de la zone historique, alors que le reste du Soave est en plaine fertile.",
+      "Sols volcaniques et calcaires, pauvres → vigueur et rendements limités.",
+      "Pentes bien exposées et drainées → raisins mûrs et concentrés.",
+      "garganega (parfois avec trebbiano), souvent en pergola veronese, dont le feuillage ombrage les grappes.",
+      "Style : sec, corps moyen.",
+      "Acidité moyenne à moyenne(+), gardée grâce aux collines et à l'ombre du feuillage.",
+      "Arômes : poire, amande, citron.",
+      "Plus concentré qu'un Soave de plaine, léger et simple ; qualité bonne à très bonne."
+     ],
+     "alt": "",
+     "tip": "Les facteurs seuls plafonnent à 3 points : expliquer leur effet sur le raisin, puis sur le vin."
+    }
+   ]
+  },
+  {
+   "id": "q16",
+   "title": "Piémont et Toscane : nebbiolo et sangiovese",
+   "themes": [
+    "eu",
+    "vini"
+   ],
+   "freq": 2,
+   "source": "Récurrent dans les sujets d'entraînement WSET 3 (plusieurs banques de questions)",
+   "intro": "Le Piémont et la Toscane reposent sur deux grands cépages rouges autochtones : le nebbiolo et le sangiovese.",
+   "labels": [
+    {
+     "cap": "Vin A",
+     "l1": "Chianti Classico",
+     "l2": [
+      "Denominazione di Origine Controllata e Garantita"
+     ],
+     "l3": [
+      "2021",
+      "13,5 % vol"
+     ]
+    },
+    {
+     "cap": "Vin B",
+     "l1": "Brunello di Montalcino",
+     "l2": [
+      "Denominazione di Origine Controllata e Garantita"
+     ],
+     "l3": [
+      "2018",
+      "14,5 % vol"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Décrivez les caractéristiques du nebbiolo et expliquez pourquoi il occupe les meilleurs sites de Barolo.",
+     "pts": 7,
+     "a": [
+      "Débourre tôt → sensible au gel de printemps.",
+      "Mûrit très tard → cycle de végétation très long.",
+      "Il lui faut les coteaux exposés sud, les plus ensoleillés et les plus chauds, pour mûrir avant l'automne.",
+      "Les coteaux sont drainés et moins gélifs que les fonds de vallée, où l'air froid s'accumule.",
+      "Ailleurs, il garderait des tannins durs et une acidité trop marquée.",
+      "Couleur pâle, grenat qui tuile vite ; tannins puissants.",
+      "Acidité élevée, fort en alcool.",
+      "Arômes : rose, cerise rouge, goudron, réglisse ; très longue garde."
+     ],
+     "alt": "",
+     "tip": "Dire « il a besoin de soleil » sans parler du cycle long (débourrement tôt, maturité tard) ne suffit pas."
+    },
+    {
+     "n": "2",
+     "q": "Comparez le Barolo et le Barbaresco.",
+     "pts": 4,
+     "a": [
+      "Les deux : 100 % nebbiolo, collines des Langhe, marnes calcaires, DOCG.",
+      "Barbaresco : plus près du Tanaro, plus bas et un peu plus chaud → le nebbiolo mûrit plus tôt.",
+      "Barbaresco : tannins un peu moins puissants, accessible plus tôt ; Barolo plus puissant, garde plus longue.",
+      "Élevage minimum : Barolo 38 mois dont 18 en bois ; Barbaresco 26 mois dont 9 en bois.",
+      "Barolo : vins plus parfumés à l'ouest, plus puissants et structurés à l'est, selon les sols."
+     ],
+     "alt": "",
+     "tip": ""
+    },
+    {
+     "n": "3",
+     "q": "Comparez le vin A et le vin B : facteurs naturels, règles de production et style.",
+     "pts": 9,
+     "a": [
+      "Les deux : sangiovese, climat méditerranéen chaud, collines de Toscane.",
+      "Vin A : collines entre Florence et Sienne, jusqu'à 500-600 m → nuits fraîches, maturation plus lente.",
+      "Vin A : sols de galestro (schiste argileux) et d'alberese (calcaire).",
+      "Vin B : Montalcino, plus au sud, plus chaud et plus sec ; le mont Amiata l'abrite des orages → raisins plus mûrs.",
+      "Vin A : sangiovese ≥ 80 %, cépages blancs interdits ; peut compléter avec d'autres rouges (cabernet sauvignon, merlot).",
+      "Vin A : élevage court possible (Riserva : au moins 24 mois).",
+      "Vin B : 100 % sangiovese ; mise en vente 5 ans après la récolte, dont 2 en bois (Riserva 6 ans).",
+      "Vin A : acidité élevée, tannins moyens(+), corps moyen.",
+      "Vin A : cerise rouge, prune rouge, herbes séchées.",
+      "Vin B : corps puissant, tannins puissants, fruit plus mûr, notes d'évolution (cuir, sous-bois).",
+      "Vin A : peut être bu maintenant, mais bon potentiel de garde ; vin B : garde plus longue, prix plus élevé."
+     ],
+     "alt": "",
+     "tip": "Les trois rubriques et les deux vins sont attendus : point par point, pas deux descriptions séparées."
+    },
+    {
+     "n": "4",
+     "q": "Expliquez le rôle du chêne et les différences entre les approches traditionnelle et moderne, pour le Barolo et les grands rouges toscans.",
+     "pts": 5,
+     "a": [
+      "Traditionnel : longues macérations → beaucoup de tannins extraits.",
+      "Traditionnel : grands fûts anciens → pas d'arômes de bois ; oxygénation lente qui assouplit les tannins.",
+      "Résultat : vins austères jeunes, fruit et arômes du cépage, très longue garde.",
+      "Moderne : macérations courtes, cuves rotatives → tannins plus souples, plus de fruit.",
+      "Moderne : barriques françaises, souvent neuves → vanille, pain grillé ; vins accessibles plus tôt.",
+      "Toscane : même choix entre grands fûts anciens et barriques (Bolgheri et IGT Toscana en barriques).",
+      "Dans les deux cas, l'élevage assouplit les tannins puissants du nebbiolo et du sangiovese."
+     ],
+     "alt": "",
+     "tip": "Nommer « grand fût » ou « barrique » ne suffit pas : dire l'effet sur les tannins, les arômes et l'âge auquel le vin se boit."
+    }
+   ]
+  },
+  {
+   "id": "q17",
+   "title": "Rioja et Ribera del Duero",
+   "themes": [
+    "eu",
+    "vini"
+   ],
+   "freq": 2,
+   "source": "Récurrent dans les sujets d'entraînement WSET 3 (plusieurs banques de questions)",
+   "intro": "La Rioja et Ribera del Duero produisent les rouges de tempranillo les plus réputés d'Espagne.",
+   "labels": [
+    {
+     "cap": "Vin A",
+     "l1": "Rioja",
+     "l2": [
+      "Reserva",
+      "Denominación de Origen Calificada"
+     ],
+     "l3": [
+      "2017",
+      "13,5 % vol"
+     ]
+    },
+    {
+     "cap": "Vin B",
+     "l1": "Ribera del Duero",
+     "l2": [
+      "Denominación de Origen",
+      "Tempranillo"
+     ],
+     "l3": [
+      "2021",
+      "14,5 % vol"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Décrivez les mentions de vieillissement des rouges de la Rioja et le style de chacune.",
+     "pts": 8,
+     "a": [
+      "Joven : peu ou pas d'élevage en fût, vendu jeune.",
+      "Style Joven : fraise, cerise rouge, tannins moyens ; à boire jeune.",
+      "Crianza : 2 ans d'élevage, dont au moins 1 an en fût.",
+      "Style Crianza : fruit rouge et notes de chêne (vanille, noix de coco) ; à boire dans les années qui suivent.",
+      "Reserva : 3 ans d'élevage, dont au moins 1 an en fût.",
+      "Style Reserva : fruit plus évolué, premières notes tertiaires (cuir, tabac), plus de complexité.",
+      "Gran Reserva : 5 ans d'élevage, dont au moins 2 ans en fût ; seulement dans les meilleures années.",
+      "Style Gran Reserva : grenat à tuilé, cuir, champignon, figue, pruneau, tannins fondus ; prêt à boire à la vente.",
+      "Ces durées sont des minimums : le reste de l'élevage se fait en bouteille, avant la mise en vente."
+     ],
+     "alt": "",
+     "tip": "Donner les mentions sans leurs durées ou sans le style qui en résulte ne rapporte que la moitié des points."
+    },
+    {
+     "n": "2",
+     "q": "Comparez l'influence du chêne américain et du chêne français sur un rouge de la Rioja.",
+     "pts": 4,
+     "a": [
+      "Chêne américain : arômes marqués de vanille, noix de coco, aneth.",
+      "Chêne américain : signature du style traditionnel, avec de longs élevages.",
+      "Chêne français : plus discret, vanille, pain grillé, clou de girofle ; laisse plus de place au fruit.",
+      "Chêne français : choisi par les producteurs modernes, avec des élevages plus courts.",
+      "Dans les deux cas : fût neuf → plus d'arômes de bois ; fût usagé → surtout une oxygénation lente."
+     ],
+     "alt": "",
+     "tip": ""
+    },
+    {
+     "n": "3",
+     "q": "Expliquez pourquoi le climat de Ribera del Duero permet de produire des rouges de garde.",
+     "pts": 6,
+     "a": [
+      "Plateau de la Meseta, 750 à 850 m d'altitude : climat continental extrême.",
+      "Étés chauds et ensoleillés → pleine maturité, peaux épaisses.",
+      "→ couleur intense, tannins puissants, fruits noirs mûrs.",
+      "Nuits très fraîches → grande amplitude thermique diurne → acidité préservée.",
+      "Climat sec → peu de maladies, raisins sains vendangés à pleine maturité.",
+      "Tannins puissants, acidité et concentration donnent la structure d'un long élevage en fût puis en bouteille."
+     ],
+     "alt": "Accepter : gel de printemps et d'automne, qui réduit certaines années la récolte.",
+     "tip": "L'altitude seule vaut 1 point : il faut la relier aux nuits fraîches, puis à l'acidité, puis à la garde."
+    },
+    {
+     "n": "4",
+     "q": "Comparez le vin A, de style traditionnel, et le vin B, de style moderne : cépages et origine, élaboration, style.",
+     "pts": 7,
+     "a": [
+      "Cépages : A assemble tempranillo, garnacha, graciano, mazuelo ; B, tempranillo ≥ 75 %, parfois cabernet sauvignon.",
+      "Climat : A plus modéré, abrité par la Sierra de Cantabria ; B continental extrême, en altitude.",
+      "Élevage : A long, en barriques de chêne américain ; B plus court, en chêne français.",
+      "Couleur : A grenat, déjà évolué ; B rubis intense.",
+      "Arômes de A : vanille, noix de coco, aneth ; cuir, figue, tabac.",
+      "Arômes de B : mûre, prune bleue ; vanille, pain grillé.",
+      "Structure : A corps moyen, tannins moyens fondus ; B corps puissant, tannins puissants.",
+      "Garde : A prêt à boire à la vente ; B peut être bu maintenant, mais bon potentiel de garde."
+     ],
+     "alt": "",
+     "tip": "Chaque point doit opposer A et B. « Plus fruité » sans fruit précis ne rapporte rien."
+    }
+   ]
+  },
+  {
+   "id": "q18",
+   "title": "Marlborough : le sauvignon blanc",
+   "themes": [
+    "nm",
+    "viti",
+    "serv"
+   ],
+   "freq": 2,
+   "source": "Récurrent dans les sujets d'entraînement WSET 3 (plusieurs banques de questions)",
+   "intro": "Le sauvignon blanc de Marlborough a fait la réputation de la Nouvelle-Zélande.",
+   "labels": [
+    {
+     "cap": "",
+     "l1": "Sauvignon Blanc",
+     "l2": [
+      "Marlborough",
+      "New Zealand"
+     ],
+     "l3": [
+      "2024",
+      "13 % vol"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Expliquez les facteurs naturels qui donnent au sauvignon blanc de Marlborough son acidité élevée et ses arômes intenses.",
+     "pts": 8,
+     "a": [
+      "Climat océanique frais : la mer est proche, la saison de végétation reste fraîche.",
+      "Saison longue et fraîche → maturation lente : l'acidité reste élevée.",
+      "Nuits fraîches → grande amplitude thermique diurne → arômes et acidité préservés.",
+      "Fort ensoleillement, UV intenses → raisins mûrs, arômes d'intensité prononcée.",
+      "Ombre pluviométrique des montagnes : climat sec → peu de maladies, la vendange attend la maturité voulue.",
+      "Climat frais → pyrazines préservées : herbe coupée, poivron vert.",
+      "Maturation lente et ensoleillée → fruit plus mûr : fruit de la passion, agrumes.",
+      "Sols variés (graviers et limons alluviaux drainants, argiles au sud) → raisins de maturité différente selon la parcelle."
+     ],
+     "alt": "",
+     "tip": "Les facteurs seuls plafonnent à 3 points ; le reste va à l'explication sur le raisin puis sur le vin."
+    },
+    {
+     "n": "2",
+     "q": "Expliquez les choix faits à la vendange et au chai pour préserver les arômes de ce vin.",
+     "pts": 6,
+     "a": [
+      "Vendange mécanique, souvent de nuit → raisins frais, cueillis vite au bon moment.",
+      "Transport rapide au chai → moins d'oxydation des baies abîmées.",
+      "Protection contre l'oxygène (gaz inerte, SO₂) → arômes primaires fragiles préservés.",
+      "Fermentation en inox à basse température → composés aromatiques gardés, fruité intense.",
+      "Levures aromatiques sélectionnées → arômes de fruit de la passion renforcés.",
+      "Pas de FML ni de chêne → acidité élevée et fruit pur.",
+      "Mise en bouteille jeune, sous capsule à vis → fraîcheur gardée."
+     ],
+     "alt": "",
+     "tip": ""
+    },
+    {
+     "n": "3",
+     "q": "Décrivez le vin ci-dessus sous les rubriques : intensité aromatique, arômes, douceur, acidité, corps, aptitude au vieillissement.",
+     "pts": 6,
+     "a": [
+      "Intensité aromatique : prononcée.",
+      "Arômes : herbe coupée, poivron vert.",
+      "Arômes : groseille à maquereau, fruit de la passion.",
+      "Arômes : pamplemousse, citron vert.",
+      "Douceur : sec.",
+      "Acidité : élevée.",
+      "Corps : moyen(–) à moyen.",
+      "Vieillissement : à boire maintenant, ne convient pas au vieillissement."
+     ],
+     "alt": "",
+     "tip": "Arômes : 1 point par famille précise (végétal, fruits exotiques, agrumes), 3 au plus ; « fruité » ne compte pas."
+    },
+    {
+     "n": "4",
+     "q": "Un client vous demande comment servir ce vin et avec quel plat l'associer. Recommandez une température et un accord, en justifiant.",
+     "pts": 5,
+     "a": [
+      "Servir frais, 7-10 °C.",
+      "Plus froid, les arômes se fermeraient ; plus chaud, le vin paraîtrait moins vif.",
+      "Capsule à vis : aucun risque de goût de bouchon ; pas de carafe, vin à servir jeune.",
+      "Accord : fromage de chèvre frais, salade à la vinaigrette, poisson au citron.",
+      "Un plat acide demande un vin à l'acidité au moins égale, sinon le vin paraît plat.",
+      "Corps moyen(–) à moyen : il convient à des plats légers sans les dominer.",
+      "Éviter les desserts sucrés : le vin paraîtrait plus acide et plus maigre."
+     ],
+     "alt": "",
+     "tip": "Un accord sans justification (acidité, corps) ne rapporte qu'un point."
+    }
+   ]
+  },
+  {
+   "id": "q19",
+   "title": "Argentine : Mendoza et Salta",
+   "themes": [
+    "nm",
+    "viti"
+   ],
+   "freq": 2,
+   "source": "Récurrent dans les sujets d'entraînement WSET 3 (plusieurs banques de questions)",
+   "intro": "L'Argentine produit l'essentiel de ses vins au pied est des Andes, dans un climat continental très sec.",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Expliquez pourquoi l'altitude est essentielle à la qualité des vins de Mendoza.",
+     "pts": 6,
+     "a": [
+      "Mendoza est à une latitude chaude : en plaine, le climat serait trop chaud pour des vins frais.",
+      "La température baisse d'environ 0,6 °C par 100 m → climat plus frais en altitude.",
+      "Nuits fraîches → grande amplitude thermique diurne → acidité et arômes préservés.",
+      "Fort rayonnement UV → peaux plus épaisses → plus de couleur et de tannins.",
+      "Air sec et très ensoleillé → maturité complète, sucres élevés, vins forts en alcool.",
+      "Luján de Cuyo (800-1 100 m) puis Valle de Uco (900 à plus de 1 500 m) : plus on monte, plus les vins sont frais.",
+      "Est de Mendoza, plus bas et plus chaud : vins de volume, plus simples."
+     ],
+     "alt": "",
+     "tip": "L'altitude seule vaut 1 point : la relier à la fraîcheur des nuits, aux UV, puis au style du vin."
+    },
+    {
+     "n": "2",
+     "q": "Identifiez deux risques ou contraintes climatiques à Mendoza et expliquez comment les viticulteurs y répondent.",
+     "pts": 6,
+     "a": [
+      "Grêle (orages d'été).",
+      "→ baies et rameaux abîmés, pertes de récolte, risque de pourriture.",
+      "Réponse : filets anti-grêle au-dessus des rangs.",
+      "Sécheresse : climat très sec, à l'ombre pluviométrique des Andes.",
+      "→ trop peu de pluie pour faire vivre la vigne.",
+      "Réponse : irrigation à l'eau de fonte des Andes, autrefois par inondation, aujourd'hui au goutte-à-goutte, mieux dosé.",
+      "Vent chaud et sec au printemps → floraison perturbée, récolte plus petite."
+     ],
+     "alt": "Accepter aussi : gel de printemps dans les sites les plus hauts (Valle de Uco) → choix des parcelles, lutte contre le gel.",
+     "tip": "Nommer les risques vaut 2 points au plus ; les autres vont aux conséquences et aux réponses."
+    },
+    {
+     "n": "3",
+     "q": "Comparez le style d'un malbec de Valle de Uco et d'un malbec de Luján de Cuyo, et expliquez les différences.",
+     "pts": 6,
+     "a": [
+      "Les deux : couleur violacée intense, mûre, prune bleue, violette ; souvent élevés en fût.",
+      "Valle de Uco : 900 à plus de 1 500 m, plus frais → maturation plus lente.",
+      "Valle de Uco : acidité plus élevée, malbec plus floral (violette), fruit plus frais (cerise noire, mûre).",
+      "Luján de Cuyo : 800-1 100 m, plus chaud → fruit plus mûr (prune bleue, mûre).",
+      "Luján de Cuyo : corps puissant, tannins moyens(+) mûrs, fort en alcool.",
+      "Luján de Cuyo : zone historique, vieilles vignes de malbec → concentration.",
+      "Les deux, pour les meilleurs : peuvent être bus maintenant, mais bon potentiel de garde."
+     ],
+     "alt": "",
+     "tip": ""
+    },
+    {
+     "n": "4",
+     "q": "Salta : décrivez les conditions de culture de la vigne et expliquez le style du torrontés qui en résulte.",
+     "pts": 7,
+     "a": [
+      "Vignes parmi les plus hautes du monde, de 1 700 à plus de 3 000 m (Cafayate).",
+      "Nuits très fraîches → grande amplitude thermique diurne → arômes préservés.",
+      "Soleil et UV très intenses : conduite en treille haute (parral), dont le feuillage ombrage les grappes.",
+      "Le parral peut porter de gros rendements ; pour la qualité, on les limite ou on palisse.",
+      "Irrigation indispensable, au goutte-à-goutte, avec l'eau des Andes.",
+      "Style : sec, intensité prononcée : rose, pêche, raisin.",
+      "Fort en alcool : le soleil intense donne beaucoup de sucre.",
+      "Acidité moyenne, parfois une légère amertume en finale ; à boire jeune.",
+      "Fermentation en inox à basse température pour garder les arômes primaires."
+     ],
+     "alt": "",
+     "tip": "Décrire l'altitude sans la relier aux nuits fraîches (arômes) et au soleil (alcool) plafonne à 3 points."
+    }
+   ]
+  },
+  {
+   "id": "q20",
+   "title": "Chili : Casablanca, Maipo, Colchagua",
+   "themes": [
+    "nm",
+    "viti"
+   ],
+   "freq": 2,
+   "source": "Récurrent dans les sujets d'entraînement WSET 3 (plusieurs banques de questions)",
+   "intro": "Le Chili s'étire sur 1 300 km entre les Andes et le Pacifique : les écarts entre la côte et l'intérieur comptent plus que la latitude.",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Expliquez comment le courant de Humboldt et les brouillards rafraîchissent Casablanca et San Antonio, et l'effet sur les vins.",
+     "pts": 8,
+     "a": [
+      "Courant de Humboldt : courant marin froid qui longe la côte du Pacifique.",
+      "Il refroidit l'air au-dessus de l'océan → brouillards le matin, brises fraîches l'après-midi.",
+      "Ces vallées sont proches de la mer (San Antonio plus encore) : l'air frais y pénètre facilement.",
+      "Le brouillard masque le soleil le matin → températures plus basses.",
+      "Les brises limitent la chaleur de l'après-midi → maturation lente.",
+      "Climat frais malgré une latitude chaude → acidité élevée préservée.",
+      "Arômes frais et primaires : sauvignon blanc aux agrumes et à l'herbe coupée.",
+      "Cépages de climat frais adaptés : sauvignon blanc, chardonnay, pinot noir.",
+      "chardonnay et pinot noir : fruit frais (agrumes, fruits rouges), acidité élevée, style plus léger qu'en vallée centrale."
+     ],
+     "alt": "Accepter : mention Costa sur l'étiquette pour ces vignobles côtiers frais.",
+     "tip": "Courant et brouillard valent 2 points au plus ; le reste va à la chaîne fraîcheur → raisin → vin."
+    },
+    {
+     "n": "2",
+     "q": "Maipo : expliquez les facteurs qui font la réputation de ses cabernets sauvignons.",
+     "pts": 6,
+     "a": [
+      "Vallée autour de Santiago, au pied des Andes.",
+      "Climat méditerranéen chaud, sec et ensoleillé → pleine maturité d'un cépage tardif comme le cabernet sauvignon.",
+      "L'air froid des Andes descend la nuit → nuits fraîches, amplitude thermique → acidité et arômes préservés.",
+      "Climat sec → peu de maladies, raisins sains.",
+      "Irrigation à l'eau de fonte des Andes → rendements réguliers et maîtrisés.",
+      "Style : cabernet sauvignon élégant, cassis, menthe, tannins mûrs.",
+      "Vignobles historiques proches de la capitale : réputation ancienne, grands domaines."
+     ],
+     "alt": "",
+     "tip": ""
+    },
+    {
+     "n": "3",
+     "q": "carmenère : expliquez les difficultés pour l'amener à maturité et décrivez son style.",
+     "pts": 6,
+     "a": [
+      "Mûrit très tard → il lui faut des sites chauds (Colchagua, Cachapoal) et un automne long et sec.",
+      "Peu mûr : poivron vert, herbe coupée (pyrazines), tannins durs.",
+      "Réponses : effeuillage pour exposer les grappes, rendements maîtrisés → maturité plus complète.",
+      "Années pluvieuses (El Niño) → maladies, pourriture avant la fin de la maturité.",
+      "Bien mûr : couleur intense, fruits noirs (mûre, prune bleue), poivre noir.",
+      "Tannins moyens et mûrs ; corps moyen(+) à puissant."
+     ],
+     "alt": "Accepter : même bien mûr, une légère note herbacée reste typique du carmenère.",
+     "tip": ""
+    },
+    {
+     "n": "4",
+     "q": "Expliquez pourquoi les vignes chiliennes peuvent être franches de pied et irriguées, et l'effet sur la viticulture.",
+     "pts": 5,
+     "a": [
+      "Pays isolé par le désert d'Atacama, les Andes, le Pacifique et les glaces du sud → le phylloxéra n'est jamais arrivé.",
+      "Donc vignes franches de pied : pas de coût de greffage, vieilles vignes conservées.",
+      "Climat méditerranéen sec en été : la pluie manque, mais l'eau de fonte des Andes est disponible.",
+      "Irrigation par canaux ou goutte-à-goutte → rendements réguliers, stress hydrique contrôlé.",
+      "Climat sec et irrigation → raisins sains, gros volumes à bon prix possibles.",
+      "Limites : sécheresse récente, eau rare (Casablanca) ; à Maule, vieilles vignes en gobelet non irriguées."
+     ],
+     "alt": "",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "q21",
+   "title": "Australie : Barossa, Eden, Clare, Coonawarra, Yarra",
+   "themes": [
+    "nm",
+    "viti"
+   ],
+   "freq": 2,
+   "source": "Récurrent dans les sujets d'entraînement WSET 3 (plusieurs banques de questions)",
+   "intro": "Les mêmes cépages donnent en Australie des vins très différents selon la région. Les vins A et B sont deux rouges du même cépage.",
+   "labels": [
+    {
+     "cap": "Vin A",
+     "l1": "Shiraz",
+     "l2": [
+      "Barossa Valley"
+     ],
+     "l3": [
+      "2020",
+      "15 % vol"
+     ]
+    },
+    {
+     "cap": "Vin B",
+     "l1": "Syrah",
+     "l2": [
+      "Yarra Valley"
+     ],
+     "l3": [
+      "2021",
+      "13 % vol"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Expliquez en quoi le climat de chaque région est à l'origine des différences de style entre les vins A et B.",
+     "pts": 8,
+     "a": [
+      "<b>Vin A</b> : Barossa Valley, climat chaud et sec → maturation rapide, raisins très riches en sucre.",
+      "→ vin A fort en alcool (15 %), corps puissant.",
+      "→ vin A : fruits noirs cuits, confiture, réglisse, chocolat.",
+      "→ vin A : peaux très mûres → tannins moyens(+), mûrs et souples.",
+      "→ vin A : acidité naturelle plus faible (souvent corrigée par acidification).",
+      "<b>Vin B</b> : Yarra Valley, près de Melbourne, climat frais, vignes à des altitudes variées → maturation lente.",
+      "→ vin B moins fort en alcool (13 %), corps moyen.",
+      "→ vin B : acidité moyenne(+), gardée par la fraîcheur.",
+      "→ vin B : fruits noirs frais (mûre, cassis), poivre noir, violette : style proche du Rhône septentrional."
+     ],
+     "tip": "Décrire un seul des deux vins : la moitié des points au mieux. Comparer point par point (alcool, corps, acidité, fruits), chaque fois relié au climat.",
+     "alt": "Le nom « syrah » de l'étiquette B annonce souvent un style de climat frais : accepté s'il est relié au climat. Le chêne américain du vin A ne vient pas du climat : 0 point."
+    },
+    {
+     "n": "2",
+     "q": "Les rieslings secs de l'Eden Valley et de la Clare Valley ont une acidité élevée. Expliquez pourquoi, puis décrivez leur style jeune et leur évolution en bouteille.",
+     "pts": 6,
+     "a": [
+      "riesling : cépage à acidité naturellement élevée, qu'il garde bien en mûrissant.",
+      "Altitude (Eden 380-550 m, Clare 400-500 m) → nuits fraîches malgré la chaleur de l'Australie-Méridionale.",
+      "Clare : journées chaudes, nuits fraîches, brises de l'après-midi → amplitude thermique diurne : acidité et arômes gardés.",
+      "Chai : inox, fermentation à basse température, sans FML ni bois → acidité intacte, fruit pur.",
+      "Jeune : sec, corps léger à moyen, citron vert, pomme verte, fleurs.",
+      "Après 5 ans ou plus en bouteille : pain grillé, miel, kérosène.",
+      "Acidité élevée et capsule à vis (très peu d'oxygène) → fraîcheur gardée, longue garde."
+     ],
+     "tip": "Ces rieslings ne voient pas le bois : le pain grillé vient du vieillissement en bouteille. Ne pas oublier la partie « évolution »."
+    },
+    {
+     "n": "3",
+     "q": "Coonawarra : décrivez la terra rossa et le climat, puis expliquez leur effet sur le cabernet sauvignon.",
+     "pts": 6,
+     "a": [
+      "Terra rossa : étroite bande (~15 km × 2 km) d'argile rouge posée sur du calcaire.",
+      "Climat frais, influencé par le Southern Ocean et ses courants froids ; terrain plat.",
+      "Sol drainant → vigueur modérée, petites baies → fruit concentré.",
+      "Nappe d'eau accessible sous le calcaire → la vigne ne souffre pas de sécheresse : maturation régulière.",
+      "Climat frais → maturation lente du cabernet sauvignon (tardif) : acidité moyenne(+) gardée.",
+      "→ fruit frais, sans goût confit : cassis, menthe, eucalyptus.",
+      "Saison longue → peaux bien mûres : tannins moyens(+), structure de vin de garde.",
+      "Gel de printemps (terrain plat) et pluie aux vendanges → millésimes plus variables qu'en Barossa."
+     ],
+     "tip": "Barème : 2 points maximum pour décrire sol et climat, 4 pour leurs effets. « Sol rouge » sans drainage ni eau = 0."
+    },
+    {
+     "n": "4",
+     "q": "Expliquez le rôle des vieilles vignes de la Barossa Valley dans la qualité et le prix de ses meilleurs shiraz.",
+     "pts": 5,
+     "a": [
+      "L'Australie-Méridionale n'a jamais eu de phylloxéra (quarantaine stricte) → vignes franches de pied, parmi les plus vieilles au monde.",
+      "Vieilles vignes : vigueur faible, rendements naturellement bas → raisins concentrés.",
+      "Racines profondes → accès à l'eau du sous-sol : meilleure résistance à la chaleur et à la sécheresse, maturation régulière.",
+      "→ vin d'intensité prononcée, fruits noirs concentrés, corps puissant, finale longue.",
+      "Complexité et structure → vins de garde, de qualité très bonne à excellente.",
+      "Faibles volumes, mention « vieilles vignes » mise en avant → prix élevés."
+     ],
+     "tip": "Le phylloxéra explique seulement pourquoi ces vieilles vignes existent : les points viennent de la chaîne rendement bas → concentration → qualité, prix."
+    }
+   ]
+  },
+  {
+   "id": "q22",
+   "title": "Bourgogne : la Côte d'Or, du coteau au chai",
+   "themes": [
+    "fr",
+    "viti",
+    "vini"
+   ],
+   "freq": 3,
+   "source": "",
+   "intro": "",
+   "labels": [
+    {
+     "cap": "Vin A",
+     "l1": "Bourgogne",
+     "l2": [
+      "Pinot noir"
+     ],
+     "l3": [
+      "2022",
+      "12,5 % vol"
+     ]
+    },
+    {
+     "cap": "Vin B",
+     "l1": "Chambertin",
+     "l2": [
+      "Grand Cru"
+     ],
+     "l3": [
+      "2015",
+      "13,5 % vol"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Expliquez la hiérarchie des appellations de la Côte d'Or et son lien avec la position des vignes sur le coteau. Appuyez-vous sur les vins A et B.",
+     "pts": 6,
+     "a": [
+      "Hiérarchie : régionale (vin A, Bourgogne) → Villages → Premier Cru → Grand Cru (vin B, nom du climat seul).",
+      "Grands et Premiers Crus à mi-pente, exposés est et sud-est → soleil du matin, meilleure maturité.",
+      "Mi-pente : sol mince et calcaire, bon drainage → vigueur faible, raisins concentrés.",
+      "Bas de pente et plaine : sol plus argileux et fertile, l'air froid s'y accumule (gel) → vins de village ou régionaux.",
+      "Haut de pente : plus frais, plus venté, sol très mince → maturité plus difficile.",
+      "Plus le niveau monte, plus le rendement autorisé baisse → concentration, complexité, garde, prix plus élevé.",
+      "Vin B : intensité prononcée, fruits rouges et noirs, puis sous-bois, gibier ; longue garde, prix élevé.",
+      "Vin A : intensité légère à moyenne, fruits rouges simples (cerise rouge, framboise) ; à boire jeune."
+     ],
+     "tip": "Lister les niveaux sans les relier à la pente : 1 ou 2 points seulement."
+    },
+    {
+     "n": "2",
+     "q": "Côte d'Or : expliquez comment le gel de printemps, la grêle et la pluie aux vendanges peuvent affecter la quantité et la qualité de la récolte.",
+     "pts": 6,
+     "a": [
+      "<b>Gel de printemps</b> (climat continental) : les jeunes bourgeons sont détruits…",
+      "… → récolte réduite ou perdue, peu de vin et prix en hausse.",
+      "<b>Grêle</b> (orages d'été) : baies blessées, feuilles déchirées → perte de volume…",
+      "… et baies abîmées qui pourrissent → tri sévère nécessaire, sinon goûts de moisi.",
+      "<b>Pluie aux vendanges</b> : les baies gonflent d'eau → jus dilué, vin moins concentré et moins coloré.",
+      "… et pourriture grise sur le pinot noir à peau fine → tri, perte de volume et de qualité.",
+      "Ces accidents rendent les millésimes très variables en qualité comme en quantité."
+     ],
+     "alt": "Accepter aussi : pluie à la floraison (coulure, millerandage → petite récolte) ; grêle qui blesse le bois et réduit la récolte suivante.",
+     "tip": "2 points par risque : un pour la quantité, un pour la qualité ou le prix."
+    },
+    {
+     "n": "3",
+     "q": "Expliquez comment chacun de ces choix de vinification influence le style d'un pinot noir de la Côte d'Or : vendange entière, macération à froid, pigeage, fût neuf.",
+     "pts": 8,
+     "a": [
+      "<b>Vendange entière</b> : les rafles, si elles sont mûres, apportent tannins et structure → vin plus ferme, meilleure garde.",
+      "… une partie des baies reste intacte → fruit rouge plus vif, notes florales ; des rafles vertes donneraient un goût herbacé.",
+      "<b>Macération à froid</b> avant fermentation : la couleur et les arômes passent dans le jus…",
+      "… sans tannins durs (pas encore d'alcool) → couleur plus intense pour un cépage à peau fine, cerise rouge, framboise.",
+      "<b>Pigeage</b> : on enfonce le chapeau de peaux dans le jus, souvent à la main en petites cuves…",
+      "… → extraction douce et réglable : couleur et tannins fins, sans dureté, adaptés à la peau fine du pinot noir.",
+      "<b>Fût neuf</b> (pièces de 228 L) : vanille, pain grillé, clou de girofle ; l'oxygénation lente assouplit les tannins.",
+      "… part de fût neuf plus grande pour les Grands Crus, plus concentrés ; trop de bois masquerait le fruit délicat."
+     ],
+     "tip": "Nommer la technique sans son effet sur la couleur, les tannins ou les arômes ne rapporte rien."
+    },
+    {
+     "n": "4",
+     "q": "Comparez le style des vins de la Côte de Nuits et de la Côte de Beaune.",
+     "pts": 5,
+     "a": [
+      "Côte de Nuits : bande étroite au nord, presque uniquement du pinot noir, la plupart des Grands Crus rouges.",
+      "→ rouges plus structurés : corps moyen(+), tannins moyens(+), fruits rouges et noirs (Gevrey-Chambertin).",
+      "→ grande garde : sous-bois, champignon, gibier avec l'âge.",
+      "Côte de Beaune : plus large, pentes plus douces ; grands blancs de chardonnay (Meursault, Puligny-Montrachet).",
+      "Blancs : fermentation en fût, FML, bâtonnage → corps puissant, beurre, noisette, pain grillé.",
+      "Rouges de Côte de Beaune en général plus souples et plus légers (Volnay : corps léger à moyen, fraise, violette).",
+      "Exceptions : Pommard, sols plus argileux → tannins plus puissants ; Corton, seul Grand Cru rouge de la Côte de Beaune."
+     ],
+     "tip": "« Comparez » : un point par différence, les deux Côtes nommées ; décrire une seule Côte plafonne la note."
+    }
+   ]
+  },
+  {
+   "id": "q23",
+   "title": "Allemagne et Autriche : Prädikat, Pfalz, Wachau, Burgenland",
+   "themes": [
+    "eu",
+    "viti"
+   ],
+   "freq": 3,
+   "source": "",
+   "intro": "",
+   "labels": [
+    {
+     "cap": "Vin A",
+     "l1": "Riesling",
+     "l2": [
+      "Kabinett",
+      "Mosel"
+     ],
+     "l3": [
+      "2022",
+      "8,5 % vol"
+     ]
+    },
+    {
+     "cap": "Vin B",
+     "l1": "Riesling",
+     "l2": [
+      "Spätlese trocken",
+      "Pfalz"
+     ],
+     "l3": [
+      "2021",
+      "13 % vol"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Expliquez le système des Prädikat et ce qu'il indique, ou n'indique pas, sur le style du vin. Appuyez-vous sur les vins A et B.",
+     "pts": 7,
+     "a": [
+      "Prädikatswein : la catégorie la plus haute ; chaptalisation interdite.",
+      "Classement selon la maturité des raisins à la vendange (densité du moût), pas selon le goût du vin.",
+      "Ordre : Kabinett → Spätlese → Auslese → Beerenauslese → Trockenbeerenauslese ; Eiswein à part (raisins gelés).",
+      "Plus le Prädikat monte, plus les raisins sont mûrs → plus de sucre, donc vin plus fort en alcool ou plus doux, plus concentré.",
+      "BA et TBA : baies surmûries, en général botrytisées, triées une à une → toujours très doux, rares et chers.",
+      "Kabinett et Spätlese peuvent être secs ou doux : le Prädikat ne dit pas le niveau de sucre ; « trocken » = sec.",
+      "Vin A : Kabinett, raisins les moins mûrs, fermentation arrêtée → alcool faible (8,5 %), demi-sec, corps léger.",
+      "Vin B : raisins plus mûrs (Spätlese) fermentés jusqu'au sec → 13 %, sec, corps moyen(+)."
+     ],
+     "tip": "Croire qu'un Spätlese est forcément doux : c'est l'erreur la plus fréquente.",
+     "alt": "Le sucre du vin A peut aussi venir d'un ajout de moût non fermenté (réserve douce) : accepté."
+    },
+    {
+     "n": "2",
+     "q": "Expliquez pourquoi un riesling sec du Palatinat rhénan (Pfalz) est plus ample qu'un riesling de la Moselle.",
+     "pts": 5,
+     "a": [
+      "Palatinat rhénan : prolongement nord de l'Alsace, à l'abri de la Haardt (suite des Vosges) → ombre pluviométrique.",
+      "→ climat plus chaud, plus sec et plus ensoleillé : raisins plus mûrs et plus sucrés.",
+      "→ fermenté jusqu'au sec : plus d'alcool, corps moyen(+) à puissant.",
+      "→ fruits plus mûrs (pêche) et acidité un peu moins tranchante : vin plus rond.",
+      "Moselle : 50° N, climat frais, à la limite de la maturité → moins de sucre, alcool faible, corps léger.",
+      "En Moselle, un peu de sucre résiduel équilibre souvent l'acidité élevée ; les secs y restent légers et tendus."
+     ]
+    },
+    {
+     "n": "3",
+     "q": "Wachau : décrivez les facteurs naturels et expliquez leur effet sur le style du grüner veltliner.",
+     "pts": 8,
+     "a": [
+      "Terrasses raides au-dessus du Danube → bonne exposition au soleil, maturité malgré le climat continental.",
+      "Le fleuve adoucit les températures et renvoie la lumière sur les coteaux.",
+      "Climat continental, pluies faibles (irrigation parfois nécessaire).",
+      "La nuit, air frais descendu de la forêt de Bohême ; le jour, air chaud pannonien venu de l'est…",
+      "… → grande amplitude thermique diurne : sucre mûr le jour, acidité et arômes gardés la nuit.",
+      "Loess en bas de pente : sol profond qui garde l'eau → convient au grüner veltliner (gneiss et granite en haut pour le riesling).",
+      "Style : sec, acidité élevée, poivre blanc, pomme verte, citron.",
+      "Sites les plus chauds → raisins plus mûrs : corps puissant, pêche, longue garde."
+     ],
+     "tip": "Barème indicatif : 3 points maximum pour les facteurs cités, le reste pour leurs effets et le style.",
+     "alt": "Le chai (inox ou grands fûts neutres) n'est pas un facteur naturel : 0 point, sauf comme précision du style."
+    },
+    {
+     "n": "4",
+     "q": "Burgenland : expliquez comment le climat et le lac de Neusiedl influencent les vins de la région, en particulier le blaufränkisch.",
+     "pts": 5,
+     "a": [
+      "À l'est, frontière hongroise : climat pannonien, étés plus chauds que dans la Basse-Autriche.",
+      "→ les cépages rouges mûrissent bien : c'est la grande région des rouges (blaufränkisch, zweigelt).",
+      "→ blaufränkisch bien mûr : couleur intense, tannins moyens(+) mûrs, cerise noire, poivre noir.",
+      "Le cépage garde une acidité élevée → vins frais, aptes à la garde, souvent élevés en fût.",
+      "Lac de Neusiedl, vaste et peu profond : il adoucit les températures et prolonge l'automne.",
+      "Brumes matinales d'automne au bord du lac → humidité favorable au botrytis…",
+      "… → liquoreux botrytisés (Beerenauslese, Trockenbeerenauslese de welschriesling) autour du lac."
+     ],
+     "tip": "Décrire le blaufränkisch sans le relier à la chaleur pannonienne : points de style seulement, pas d'explication."
+    }
+   ]
+  },
+  {
+   "id": "q24",
+   "title": "Rías Baixas, Vinho Verde, Priorat et Douro",
+   "themes": [
+    "eu",
+    "viti"
+   ],
+   "freq": 3,
+   "source": "",
+   "intro": "",
+   "labels": [
+    {
+     "cap": "Vin A",
+     "l1": "Albariño",
+     "l2": [
+      "Rías Baixas"
+     ],
+     "l3": [
+      "2023",
+      "12,5 % vol"
+     ]
+    },
+    {
+     "cap": "Vin B",
+     "l1": "Vinho Verde",
+     "l2": [
+      "Loureiro"
+     ],
+     "l3": [
+      "2023",
+      "10 % vol"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Rías Baixas : expliquez comment le climat et la conduite de la vigne en pergola permettent de produire le vin A, puis décrivez son style.",
+     "pts": 8,
+     "a": [
+      "Côte atlantique de Galice : climat océanique frais et humide, pluies abondantes.",
+      "→ forte pression des maladies (mildiou, pourriture grise).",
+      "Pergolas hautes (parrales) sur piliers de granite : grappes loin du sol humide…",
+      "… l'air circule sous les grappes, qui sèchent vite → raisins sains.",
+      "albariño, peau épaisse → résiste à la pourriture dans ce climat humide.",
+      "Climat frais → maturation lente : acidité élevée conservée, arômes frais.",
+      "Style : sec, acidité élevée, corps léger à moyen, alcool moyen.",
+      "Arômes : pêche, pamplemousse, fleurs, intensité moyenne(+) ; à boire jeune."
+     ],
+     "tip": "Dire « pergola » sans expliquer l'aération des grappes : pas de point d'explication.",
+     "alt": "Un point pour le chai s'il est relié au style : inox, basse température → arômes primaires ; élevage sur lies → texture."
+    },
+    {
+     "n": "2",
+     "q": "Décrivez le style du vin B et expliquez pourquoi il a ce style.",
+     "pts": 5,
+     "a": [
+      "Minho : climat océanique doux, nuageux et très pluvieux (plus de 1 200 mm) → raisins peu sucrés.",
+      "→ alcool faible (10 %), corps léger.",
+      "→ acidité élevée, citron, pomme ; le loureiro ajoute des notes florales.",
+      "Vignes traditionnellement conduites très haut pour aérer les grappes → raisins sains malgré la pluie.",
+      "Chai : inox, basse température → fruit frais ; souvent un peu de CO₂ ajouté (léger perlant).",
+      "Un peu de sucre résiduel équilibre l'acidité ; à boire jeune."
+     ],
+     "alt": "Accepter aussi : vendange précoce pour garder l'acidité. Un Vinho Verde d'alvarinho aurait plus de corps et d'alcool."
+    },
+    {
+     "n": "3",
+     "q": "Priorat : expliquez comment les sols de llicorella, les pentes et les vieilles vignes déterminent le style et le prix des vins.",
+     "pts": 7,
+     "a": [
+      "Llicorella : schiste ardoisé très pauvre et drainant → vigne peu vigoureuse, racines profondes.",
+      "→ rendements très faibles, petites baies concentrées.",
+      "Pentes et terrasses très raides : bonne exposition et drainage, mais travail entièrement manuel → coûts élevés.",
+      "Vieilles vignes de garnacha et de cariñena → rendements encore plus bas, concentration, complexité.",
+      "Climat méditerranéen chaud et sec, l'altitude rafraîchit les nuits → maturité complète, un peu d'acidité gardée.",
+      "Style : intensité prononcée, fort en alcool, corps puissant, tannins puissants, fruits noirs, réglisse.",
+      "Élevage en chêne français neuf → vanille, pain grillé ; vins de garde.",
+      "Petits volumes, coûts élevés et réputation → prix élevés."
+     ]
+    },
+    {
+     "n": "4",
+     "q": "Douro : nommez deux cépages utilisés pour les vins rouges tranquilles et décrivez le style de ces vins.",
+     "pts": 5,
+     "a": [
+      "touriga nacional.",
+      "touriga franca (le cépage le plus planté).",
+      "Rouges secs, couleur intense.",
+      "Corps puissant, souvent fort en alcool.",
+      "Tannins puissants.",
+      "Fruits noirs (mûre, prune bleue), violette.",
+      "Souvent élevés en fût → vanille, pain grillé ; bonne aptitude à la garde."
+     ],
+     "tip": "Barème : 2 points maximum pour les cépages, 3 pour le style, un descripteur précis par point.",
+     "alt": "Cépages acceptés aussi : tinta roriz (tempranillo), tinta barroca, tinto cão. Le climat n'est pas demandé (« décrivez ») : 0 point."
+    }
+   ]
+  },
+  {
+   "id": "q25",
+   "title": "États-Unis : Napa, Oregon, Washington, Finger Lakes",
+   "themes": [
+    "nm",
+    "viti"
+   ],
+   "freq": 3,
+   "source": "",
+   "intro": "",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Napa Valley : expliquez l'influence du brouillard et de la baie, puis comparez un cabernet sauvignon du fond de la vallée et un cabernet de montagne.",
+     "pts": 9,
+     "a": [
+      "Le courant froid de Californie refroidit l'air côtier : un brouillard se forme et entre par la baie de San Pablo.",
+      "→ le sud de la vallée (Carneros) est plus frais, le nord plus chaud.",
+      "Brouillard matinal : il cache le soleil et rafraîchit les matinées → maturation plus lente, acidité gardée.",
+      "Après-midi chauds et ensoleillés → le cabernet sauvignon, cépage tardif, mûrit complètement.",
+      "<b>Fond de vallée</b> et benches (Oakville, Rutherford) : alluvions et cônes de déjection drainants, sous le brouillard.",
+      "→ cabernet au corps puissant, fort en alcool, fruits noirs très mûrs, tannins puissants mais mûrs.",
+      "<b>Montagne</b> (Howell Mountain, Mount Veeder) : au-dessus du brouillard → plus de soleil le jour, nuits plus fraîches.",
+      "Sols pauvres → petits rendements, petites baies → tannins plus puissants, plus fermes, acidité un peu plus élevée.",
+      "→ cabernet de montagne plus austère jeune, plus concentré : il demande une plus longue garde."
+     ],
+     "tip": "Pour « comparez », écrire les deux vins point par point (sol, maturité, tannins)."
+    },
+    {
+     "n": "2",
+     "q": "Willamette Valley : expliquez pourquoi le climat convient au pinot noir et décrivez le style obtenu.",
+     "pts": 5,
+     "a": [
+      "Climat océanique tempéré, frais à modéré ; abri relatif de la chaîne côtière.",
+      "Fraîcheur → maturation lente du pinot noir, cépage précoce à peau fine : pas de goût confit.",
+      "→ arômes délicats de fruits rouges et acidité élevée préservés.",
+      "Étés secs et ensoleillés, pluies surtout en hiver → raisins mûrs et sains.",
+      "Pluie possible aux vendanges → pourriture, millésimes variables.",
+      "Style : corps léger à moyen, acidité élevée, tannins faibles à moyens, cerise rouge, framboise.",
+      "Plus proche de la Bourgogne que de la Californie ; sous-bois avec l'âge."
+     ]
+    },
+    {
+     "n": "3",
+     "q": "Washington (Columbia Valley) : expliquez l'effet de l'ombre pluviométrique, de l'irrigation et des hivers sur la culture de la vigne et sur les vins.",
+     "pts": 7,
+     "a": [
+      "La chaîne des Cascades, à l'ouest, arrête les pluies → moins de 200 mm par an : climat continental semi-désertique.",
+      "→ peu de maladies, raisins sains.",
+      "Irrigation indispensable (fleuve Columbia) → le vigneron règle l'eau, donc le rendement et la concentration.",
+      "46° N : très longues journées d'été, chaleur → fruit mûr.",
+      "Grande amplitude thermique diurne → acidité moyenne(+) gardée.",
+      "Hivers très froids : le gel peut tuer les ceps → pertes, choix soigneux des sites.",
+      "Contre le gel d'hiver : buttage (terre remontée au pied du cep) et pentes où l'air froid s'écoule.",
+      "Style : cabernet sauvignon, merlot, syrah au fruit mûr et à l'acidité moyenne(+), entre Napa et Bordeaux."
+     ],
+     "alt": "Accepter aussi : sols sableux et loess où le phylloxéra s'installe mal → beaucoup de vignes franches de pied."
+    },
+    {
+     "n": "4",
+     "q": "Finger Lakes : expliquez comment les lacs permettent de produire du riesling.",
+     "pts": 4,
+     "a": [
+      "Climat continental frais, hivers très froids.",
+      "Lacs glaciaires très profonds, qui ne gèlent pas → ils adoucissent les froids extrêmes : ceps moins abîmés.",
+      "Au printemps, l'eau encore froide garde l'air frais → débourrement retardé, après les gelées.",
+      "En automne, la chaleur stockée l'été est rendue → gel retardé, saison de maturation allongée.",
+      "riesling : bois résistant au froid, mûrit en saison fraîche → acidité élevée ; vins secs à doux, vins de glace."
+     ],
+     "alt": "Accepter aussi : vignes sur les pentes qui descendent vers les lacs → l'air froid s'écoule vers l'eau."
+    }
+   ]
+  },
+  {
+   "id": "q26",
+   "title": "Afrique du Sud et Nouvelle-Zélande : du Cap à Hawke's Bay",
+   "themes": [
+    "nm",
+    "viti"
+   ],
+   "freq": 3,
+   "source": "",
+   "intro": "",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Stellenbosch : identifiez les influences qui rafraîchissent le vignoble et expliquez leur effet sur les vins.",
+     "pts": 6,
+     "a": [
+      "Courant froid de Benguela et proximité de deux océans.",
+      "Brises de False Bay l'après-midi → températures abaissées, maturation plus longue.",
+      "Coteaux en altitude au pied des montagnes → nuits plus fraîches, expositions variées.",
+      "Vent fort et sec du sud-est en été → vignes rafraîchies, feuillage séché, peu de maladies.",
+      "→ les cépages tardifs mûrissent complètement sans surmaturité ; acidité gardée.",
+      "→ cabernet sauvignon et assemblages bordelais : fruits noirs, tannins mûrs, acidité moyenne(+)."
+     ],
+     "tip": "Barème : 2 points maximum pour nommer les influences, 4 pour leurs effets."
+    },
+    {
+     "n": "2",
+     "q": "Swartland : expliquez comment les vieilles vignes en gobelet, cultivées sans irrigation, influencent le style du chenin blanc et de la syrah.",
+     "pts": 6,
+     "a": [
+      "Climat chaud et sec : sans irrigation, la vigne manque d'eau.",
+      "Vieilles vignes : racines profondes qui trouvent l'eau du sous-sol, vigueur faible.",
+      "Gobelet : petite souche au feuillage réduit, qui perd peu d'eau ; les feuilles ombragent les grappes.",
+      "→ rendements très faibles, petites baies → concentration.",
+      "chenin blanc : intensité prononcée, corps moyen(+), acidité gardée, pomme mûre, coing.",
+      "syrah, souvent assemblée au grenache (style rhodanien) : fruits noirs mûrs, poivre noir, corps puissant.",
+      "→ concentration et complexité : qualité très bonne, prix plus élevés que le chenin irrigué de volume."
+     ],
+     "alt": "Accepter aussi le style « faible intervention » des jeunes vignerons du Swartland, s'il est relié au fruit et au site."
+    },
+    {
+     "n": "3",
+     "q": "Expliquez pourquoi Walker Bay (Hemel-en-Aarde) et Elgin conviennent au pinot noir et au chardonnay.",
+     "pts": 5,
+     "a": [
+      "Walker Bay : Cape South Coast, climat océanique frais, influence directe de l'océan.",
+      "Elgin : en altitude, frais (région de vergers de pommes).",
+      "Elgin : proche de l'océan, nuages et brises → saison longue et fraîche.",
+      "→ maturation lente de ces deux cépages précoces : pas de surmaturité.",
+      "→ acidité élevée et arômes délicats gardés (fruits rouges pour le pinot noir, agrumes pour le chardonnay).",
+      "Style bourguignon : pinot noir corps léger à moyen, tannins fins ; chardonnay souvent fermenté en fût."
+     ]
+    },
+    {
+     "n": "4",
+     "q": "Hawke's Bay : expliquez comment le climat et les Gimblett Gravels permettent de produire des assemblages bordelais et des syrahs, et décrivez leur style.",
+     "pts": 8,
+     "a": [
+      "Île du Nord : l'une des régions les plus chaudes et ensoleillées de Nouvelle-Zélande.",
+      "Protégée par les montagnes à l'ouest → moins de pluie, plus de soleil.",
+      "Gimblett Gravels : anciens graviers de la rivière Ngaruroro, chauds et drainants…",
+      "… la chaleur stockée le jour aide les cépages tardifs (cabernet sauvignon) à mûrir.",
+      "Sols pauvres et drainants → vigueur faible, petits rendements, concentration.",
+      "Climat océanique → maturation plus lente qu'en Australie : acidité moyenne(+) à élevée, fruit frais.",
+      "Pluie d'automne possible → le merlot, plus précoce, domine souvent l'assemblage.",
+      "Assemblages bordelais : cassis, prune rouge, tannins moyens(+), élevage en fût → style proche de Bordeaux.",
+      "syrah : poivre noir, mûre, violette, corps moyen → style Rhône septentrional plutôt que Barossa."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q27",
+   "title": "Pays d'Oc, Provence, Bandol et Santorin",
+   "themes": [
+    "fr",
+    "eu",
+    "viti"
+   ],
+   "freq": 3,
+   "source": "",
+   "intro": "",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Expliquez pourquoi l'IGP Pays d'Oc produit de gros volumes de vins de cépage.",
+     "pts": 6,
+     "a": [
+      "Climat méditerranéen chaud, sec et ensoleillé → maturité facile et régulière chaque année.",
+      "Climat sec et venté (Tramontane) → peu de maladies, rendements fiables.",
+      "Plaine alluviale fertile, irrigation → rendements élevés.",
+      "Vendange mécanique, grandes caves → coûts de production bas.",
+      "Règles d'IGP plus souples qu'en AOC : cépages internationaux (merlot, cabernet sauvignon, chardonnay), rendements plus hauts.",
+      "Nom du cépage sur l'étiquette → vins faciles à comprendre et à vendre, face au Nouveau Monde.",
+      "Zone immense (tout le Languedoc-Roussillon) → assemblage de lots de toute la région : volumes et style réguliers."
+     ],
+     "tip": "Penser aux trois familles : climat (rendements réguliers), coûts (vigne et chai), règles d'IGP et marché."
+    },
+    {
+     "n": "2",
+     "q": "Provence : décrivez l'élaboration d'un rosé pâle, son style, et comment le servir.",
+     "pts": 6,
+     "a": [
+      "Vendange de nuit ou raisins refroidis → fraîcheur, pas d'oxydation, peu d'extraction.",
+      "Pressurage direct (ou macération très courte) de grenache, cinsault, syrah → très peu de couleur.",
+      "Fermentation en inox à basse température, protection contre l'oxydation → arômes primaires fruités.",
+      "Style : couleur saumon pâle, sec, corps léger, acidité moyenne(+).",
+      "Arômes : fraise, groseille, agrumes, herbe coupée ; à boire jeune.",
+      "Service : frais, 7-10 °C, dans un verre à vin blanc qui garde la fraîcheur et concentre les arômes."
+     ],
+     "tip": "Ne pas oublier le service. « Frais » sans température ni verre ne rapporte rien."
+    },
+    {
+     "n": "3",
+     "q": "Bandol : expliquez pourquoi le mourvèdre y réussit et décrivez le style du vin rouge.",
+     "pts": 5,
+     "a": [
+      "mourvèdre : cépage tardif qui a besoin de beaucoup de chaleur pour mûrir.",
+      "Terrasses (restanques) en amphithéâtre face à la mer → soleil et chaleur : maturité complète.",
+      "Brise marine → fraîcheur, acidité gardée, raisins sains.",
+      "Peau épaisse du mourvèdre bien mûr → couleur intense, tannins puissants.",
+      "Au moins 50 % de mourvèdre, au moins 18 mois en bois, souvent en grands fûts anciens → tannins assouplis.",
+      "Style : corps puissant, fruits noirs, puis gibier, cuir avec l'âge ; longue garde."
+     ]
+    },
+    {
+     "n": "4",
+     "q": "Santorin : expliquez comment le vent, la sécheresse et la conduite en corbeille (kouloura) influencent l'assyrtiko et le style du vin.",
+     "pts": 8,
+     "a": [
+      "Île volcanique au climat méditerranéen : chaude, presque sans pluie en été.",
+      "La vigne vit de la rosée et de l'humidité marine nocturne → peu d'eau : rendements très faibles, concentration.",
+      "Vents violents : ils cassent les rameaux, arrachent les feuilles et dessèchent la vigne…",
+      "… d'où la kouloura : sarments tressés en panier au ras du sol.",
+      "→ raisins abrités du vent et du soleil brûlant au centre du panier ; humidité gardée près du sol.",
+      "assyrtiko : il garde une acidité élevée malgré la chaleur.",
+      "Style : sec, acidité élevée, moyen à fort en alcool, corps moyen à puissant.",
+      "Arômes : citron, pierres mouillées, intensité prononcée ; parfois élevé en fût ; bonne garde."
+     ],
+     "alt": "Accepter aussi : cendres et ponce sans argile → pas de phylloxéra, vignes franches très anciennes, rendements encore plus bas."
+    }
+   ]
+  },
+  {
+   "id": "q28",
+   "title": "Facteurs naturels et conduite de la vigne",
+   "themes": [
+    "viti"
+   ],
+   "freq": 3,
+   "source": "",
+   "intro": "",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Expliquez comment la latitude, l'altitude, la pente et l'exposition modifient la maturité du raisin. Donnez un exemple pour chacune.",
+     "pts": 8,
+     "a": [
+      "<b>Latitude</b> : plus on s'éloigne de l'équateur, plus il fait frais → maturation lente, acidité élevée (Mosel, 50° N).",
+      "… mais les journées d'été sont plus longues → plus d'heures de soleil pour mûrir (Central Otago, 45° S).",
+      "<b>Altitude</b> : environ −0,6 °C par 100 m, nuits plus fraîches → acidité et arômes gardés en climat chaud (Mendoza).",
+      "… UV plus intenses → peaux plus épaisses : couleur et tannins (malbec de Mendoza, 800-1 500 m).",
+      "<b>Pente</b> : rayons du soleil plus perpendiculaires → plus de chaleur captée, maturité en climat frais (Mosel).",
+      "… l'eau et l'air froid s'écoulent → moins de gel, sol plus pauvre → concentration (mi-pente de la Côte d'Or).",
+      "<b>Exposition</b> : face au sud ou au sud-est (au nord dans l'hémisphère sud) → plus de soleil, meilleure maturité.",
+      "… le soleil du matin sèche la rosée (Côte d'Or, est et sud-est) ; en climat chaud, une exposition fraîche garde l'acidité."
+     ],
+     "tip": "Oublier un des quatre facteurs coûte 2 points : traiter les quatre, chacun avec son effet et un exemple."
+    },
+    {
+     "n": "2",
+     "q": "Expliquez l'effet d'une forte amplitude thermique diurne sur le raisin et sur le vin.",
+     "pts": 4,
+     "a": [
+      "Jours chauds et ensoleillés → le sucre s'accumule, les peaux et les tannins mûrissent.",
+      "Nuits fraîches → la vigne respire moins : l'acidité se dégrade moins vite.",
+      "Les composés aromatiques fragiles sont préservés → fruit intense et frais.",
+      "Vin : fruit mûr et acidité fraîche à la fois (Mendoza, Washington, Central Otago)."
+     ]
+    },
+    {
+     "n": "3",
+     "q": "Comparez les effets d'un stress hydrique modéré et d'une irrigation abondante sur le rendement et la qualité.",
+     "pts": 6,
+     "a": [
+      "<b>Stress modéré</b> : la vigne arrête de pousser ses rameaux et concentre son énergie sur le raisin.",
+      "→ petites baies, plus de peau par rapport au jus → couleur, tannins, arômes concentrés.",
+      "→ rendement plus faible, qualité plus haute.",
+      "Stress trop fort : la vigne bloque sa maturation → raisins pas mûrs, déséquilibrés.",
+      "<b>Irrigation abondante</b> : vigueur, beaucoup de feuillage, grosses baies → rendements élevés…",
+      "… → jus dilué : vin d'intensité légère, peu concentré, vendu à bas prix (Riverland, Central Valley).",
+      "Irrigation maîtrisée en climat sec : elle rend la vigne possible et règle le stress → qualité possible (Mendoza)."
+     ],
+     "tip": "« Comparez » : à chaque effet du stress modéré, opposer celui de l'irrigation abondante (rendement, taille des baies, concentration, prix)."
+    },
+    {
+     "n": "4",
+     "q": "Comparez la conduite en gobelet et le palissage sur fils : quand et pourquoi utilise-t-on chacun ?",
+     "pts": 7,
+     "a": [
+      "<b>Gobelet</b> : vigne basse et trapue, taillée court, sans fil.",
+      "Climat chaud, sec et venteux : la souche basse résiste au vent (Mistral) ; les feuilles ombragent les grappes.",
+      "Faible vigueur, adaptée au manque d'eau sans irrigation → rendements bas, concentration (Rhône sud, Priorat, Swartland).",
+      "Inconvénient : pas mécanisable → taille et vendange manuelles, coût plus élevé.",
+      "<b>Palissage sur fils</b> : rameaux attachés en hauteur, en haie verticale.",
+      "Climat frais ou modéré : feuilles et grappes exposées au soleil → meilleure maturité.",
+      "Feuillage aéré → moins de maladies, raisins sains ; surface foliaire facile à gérer.",
+      "Mécanisable (taille, vendange) → coûts réduits (Bourgogne, Bordeaux, Nouvelle-Zélande)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q29",
+   "title": "Vins rouges : vinification premium ou bon marché",
+   "themes": [
+    "vini"
+   ],
+   "freq": 3,
+   "source": "",
+   "intro": "",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Expliquez comment le vinificateur contrôle l'extraction de la couleur et des tannins (température, remontage, pigeage, durée de macération), et ce qui change entre un rouge premium et un rouge bon marché.",
+     "pts": 8,
+     "a": [
+      "Température de fermentation (20-32 °C) : plus elle est chaude, plus on extrait couleur et tannins…",
+      "… mais trop chaud donne des arômes cuits ; un rouge fruité est fermenté plus frais pour garder le fruit.",
+      "<b>Remontage</b> : jus pompé du bas de la cuve sur le chapeau → extraction moyenne et aération ; facile en grandes cuves.",
+      "<b>Pigeage</b> : chapeau enfoncé dans le jus → extraction efficace et réglable, souvent à la main en petites cuves.",
+      "Macération courte (quelques jours) → peu de tannins : rouge fruité, souple, à boire jeune (bon marché).",
+      "Macération longue après fermentation → tannins plus souples ; vins de garde (Bordeaux, Barolo).",
+      "Bon marché : extraction rapide en grandes cuves, souvent en cuves rotatives → couleur et fruit vite, coûts bas.",
+      "Premium : extraction plus longue et contrôlée, vin de presse ajouté au besoin → couleur intense, tannins puissants mais mûrs.",
+      "Premium : chaque lot est vinifié et goûté séparément → extraction adaptée à la qualité du raisin."
+     ],
+     "alt": "Accepter aussi le délestage : jus soutiré puis reversé sur le chapeau → extraction douce, aération."
+    },
+    {
+     "n": "2",
+     "q": "Comparez l'élevage en barriques de chêne neuf et l'utilisation de copeaux ou de douelles en cuve : effets sur le vin et coûts.",
+     "pts": 6,
+     "a": [
+      "<b>Barriques neuves</b> (225 L) : vanille, pain grillé, clou de girofle (chêne français) ou noix de coco (américain).",
+      "→ oxygénation lente à travers le bois : tannins assouplis, couleur stabilisée, complexité.",
+      "→ coût élevé : prix des fûts, main-d'œuvre, place au chai, temps d'élevage, pertes par évaporation : vins premium.",
+      "<b>Copeaux ou douelles</b> en cuve : arômes de bois obtenus vite.",
+      "→ sans l'oxygénation du fût (sauf micro-oxygénation ajoutée) : boisé plus simple, moins bien intégré.",
+      "→ coût très faible, adapté aux grands volumes : vins bon marché au goût boisé."
+     ]
+    },
+    {
+     "n": "3",
+     "q": "Expliquez pourquoi et comment un rouge bon marché est stabilisé et filtré avant la mise en bouteille.",
+     "pts": 5,
+     "a": [
+      "Pourquoi : il sera bu jeune, après transport et stockage mal maîtrisés → il doit rester limpide et stable.",
+      "Le consommateur refuse dépôt et trouble → aspect brillant attendu.",
+      "Stabilisation tartrique par le froid → les cristaux de tartre se forment avant la mise, pas en bouteille.",
+      "Collage → élimine les particules en suspension : limpidité.",
+      "Filtration fine → retire levures et bactéries : pas de refermentation ni d'altération en bouteille.",
+      "SO₂ ajusté avant la mise → protection contre l'oxydation et les microbes.",
+      "Contrepartie : un traitement trop poussé peut alléger un peu le vin ; les premiums sont parfois peu filtrés."
+     ]
+    },
+    {
+     "n": "4",
+     "q": "Décrivez un rouge premium élevé en fût, après 10 ans en bouteille, sous les rubriques : couleur, arômes, tannins, potentiel de garde.",
+     "pts": 6,
+     "a": [
+      "<b>Couleur</b> : grenat à tuilé, moins intense qu'à la jeunesse ; dépôt possible.",
+      "<b>Arômes</b> tertiaires : cuir, sous-bois, champignon, terre.",
+      "Fruits séchés ou cuits : pruneau, figue, fruits noirs séchés.",
+      "Notes d'élevage évoluées : cèdre, tabac, pain grillé fondu.",
+      "<b>Tannins</b> : moyens(+) à puissants, mais fondus et plus souples qu'à la jeunesse.",
+      "<b>Potentiel de garde</b> : peut être bu maintenant, mais bon potentiel de garde."
+     ],
+     "tip": "Des arômes primaires seuls (cassis frais) ne répondent pas : 3 points maximum pour les arômes, 1 par famille.",
+     "alt": "Garde : accepter aussi « à boire, ne gagnerait pas à vieillir davantage ». Arômes : fruits noirs mûrs encore présents."
+    }
+   ]
+  },
+  {
+   "id": "q30",
+   "title": "Service, défauts, accords mets-vins et santé",
+   "themes": [
+    "serv"
+   ],
+   "freq": 3,
+   "source": "",
+   "intro": "",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Identifiez trois défauts courants du vin. Pour chacun, donnez sa cause et la façon de le reconnaître.",
+     "pts": 6,
+     "a": [
+      "<b>Goût de bouchon</b> : bouchon de liège contaminé par le TCA…",
+      "… → odeur de carton mouillé, de moisi ; fruit éteint.",
+      "<b>Oxydation</b> : trop d'oxygène (bouchon défaillant, mauvaise conservation, bouteille ouverte depuis longtemps)…",
+      "… → couleur brunie (blanc ambré, rouge tuilé), fruit fané, notes de pomme blette ou de caramel.",
+      "<b>Réduction</b> : manque d'oxygène, composés soufrés formés pendant la vinification…",
+      "… → odeurs d'œuf pourri, de chou cuit ou d'allumette brûlée.",
+      "<b>Acidité volatile</b> : bactéries acétiques au contact de l'air…",
+      "… → odeur de vinaigre ou de dissolvant (vernis à ongles).",
+      "<b>Brettanomyces</b> : levure de contamination, souvent dans des fûts mal entretenus…",
+      "… → odeurs d'écurie, de sueur de cheval, de pansement ; fruit masqué."
+     ],
+     "alt": "Accepter aussi : TCA venu du chai (fûts, palettes) ; excès de SO₂ (odeur piquante, allumette) ; vin abîmé par la chaleur ou la lumière (arômes cuits, ternes).",
+     "tip": "2 points par défaut : un pour la cause, un pour la façon de le reconnaître."
+    },
+    {
+     "n": "2",
+     "q": "Expliquez comment chacun de ces éléments d'un plat modifie la perception du vin, et recommandez un style adapté : sucre, umami, acidité, sel, piment.",
+     "pts": 8,
+     "a": [
+      "<b>Sucre</b> : le vin paraît plus acide, plus amer, plus astringent, moins doux et moins fruité…",
+      "… → choisir un vin au moins aussi doux que le plat (Sauternes, Tokaji Aszú avec un dessert).",
+      "<b>Umami</b> (champignons, fromages affinés, sauce soja) : le vin paraît plus amer, plus astringent, plus acide…",
+      "… → éviter les rouges très tanniques ; un vin fruité, peu tannique, ou un peu de sel dans le plat.",
+      "<b>Acidité</b> : le vin paraît moins acide, plus doux, plus fruité, plus ample…",
+      "… → le vin doit avoir une acidité au moins égale, sinon il paraît plat (sauvignon blanc et vinaigrette).",
+      "<b>Sel</b> : le vin paraît moins amer, moins astringent, moins acide, plus ample…",
+      "… → accord facile, même avec un rouge tannique ; contraste réussi avec un vin doux (Sauternes et roquefort).",
+      "<b>Piment</b> : accentue la chaleur de l'alcool, l'amertume et l'astringence…",
+      "… → choisir un vin peu alcoolisé, fruité, peu tannique, un peu doux (riesling Kabinett de Moselle)."
+     ],
+     "tip": "Énumérer les règles sans recommander de style : la moitié des points au mieux."
+    },
+    {
+     "n": "3",
+     "q": "Recommandez une température de service et un verre pour chacun de ces vins : un Crémant de Bourgogne, un Fleurie, un Pauillac de 15 ans. Justifiez.",
+     "pts": 6,
+     "a": [
+      "Crémant de Bourgogne : bien frais, 6-10 °C → le CO₂ reste dissous : mousse maîtrisée à l'ouverture, fraîcheur.",
+      "→ flûte ou verre tulipe : la mousse dure plus longtemps, les arômes se concentrent.",
+      "Fleurie : légèrement rafraîchi, vers 13 °C → fruit rouge vif ; ses tannins faibles ne durcissent pas.",
+      "→ verre à vin rouge : assez d'espace pour que les arômes de fruit s'expriment.",
+      "Pauillac : 15-18 °C → arômes tertiaires ouverts ; plus froid, les tannins puissants paraîtraient durs.",
+      "→ grand verre à large bol : aération, arômes complexes mis en valeur.",
+      "Pauillac de 15 ans : décanter avant le service pour séparer le dépôt."
+     ],
+     "alt": "Accepter aussi : un verre de taille moyenne pour le Fleurie ; verres propres, sans odeur de détergent.",
+     "tip": "Chaque vin = 2 points : température chiffrée et verre, chacun justifié. « Température ambiante » ou « frais » sans chiffre ne suffit pas."
+    },
+    {
+     "n": "4",
+     "q": "Énoncez les risques d'une consommation excessive de vin et donnez des conseils de consommation responsable, en expliquant la notion de verre standard.",
+     "pts": 5,
+     "a": [
+      "Court terme : jugement et réflexes altérés → accidents, violences, comportements à risque.",
+      "Conduite interdite au-delà de 0,5 g d'alcool par litre de sang en France (0,2 g/L pour les jeunes conducteurs).",
+      "Long terme : maladies du foie (cirrhose), maladies cardiovasculaires (hypertension).",
+      "Cancers (bouche, gorge, œsophage, foie, sein) ; dépendance.",
+      "Social : problèmes au travail et en famille, isolement.",
+      "Verre standard (France) : 10 g d'alcool pur, soit environ 10 cl de vin à 12 % vol.",
+      "Exemple : bouteille de 75 cl à 13,5 % ≈ 80 g d'alcool pur, soit 8 verres standard.",
+      "Repère français : au plus 10 verres standard par semaine, 2 par jour, et des jours sans alcool.",
+      "Conseils : boire lentement, en mangeant, alterner avec de l'eau, ne pas conduire ; aucun alcool pendant la grossesse."
+     ],
+     "alt": "Royaume-Uni : 1 unité = 10 mL d'alcool pur (volume en L × % vol) ; bouteille de 75 cl à 13,5 % ≈ 10 unités ; au plus 14 unités par semaine.",
+     "tip": "Les repères varient selon les pays : citer le repère français ou britannique, avec des chiffres justes et l'unité correcte (g ou mL)."
+    }
+   ]
+  }
+ ]
+}

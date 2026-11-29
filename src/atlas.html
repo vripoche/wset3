@@ -1,0 +1,1451 @@
+<title>Atlas WSET 3</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: sommaire collant à gauche + colonne de fiches ; chaque fiche = grille libellé/valeur façon fiche technique de cave */
+:root{
+  --paper:#F4F5F2; --surface:#FFFFFF; --ink:#1D1E22; --muted:#5C5F66; --line:#DFE0DA;
+  --wine:#7A1E3B; --wine-soft:#F4E3E8; --hl:#FFE066; --hl-ink:#1D1E22;
+  --mar:#245F8C; --mar-bg:#E2EDF5; --cont:#5A4A8F; --cont-bg:#ECE8F7; --med:#9A5A12; --med-bg:#F6EAD9; --alt:#2F6B4F; --alt-bg:#E1F0E8;
+  --exam:#7A1E3B;
+  --f-head:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --f-body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#141519; --surface:#1C1D23; --ink:#ECECEF; --muted:#A2A4AD; --line:#2D2F37;
+  --wine:#E38AA4; --wine-soft:#3A1E28; --hl:#F5C842; --hl-ink:#141519;
+  --mar:#8EC0E6; --mar-bg:#1B2C3A; --cont:#B9AEEA; --cont-bg:#262140; --med:#E6B46E; --med-bg:#3A2A14; --alt:#86CFA9; --alt-bg:#163026;
+  --exam:#E38AA4; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#141519; --surface:#1C1D23; --ink:#ECECEF; --muted:#A2A4AD; --line:#2D2F37;
+  --wine:#E38AA4; --wine-soft:#3A1E28; --hl:#F5C842; --hl-ink:#141519;
+  --mar:#8EC0E6; --mar-bg:#1B2C3A; --cont:#B9AEEA; --cont-bg:#262140; --med:#E6B46E; --med-bg:#3A2A14; --alt:#86CFA9; --alt-bg:#163026;
+  --exam:#E38AA4; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.55;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--paper)}
+.wrap{max-width:1240px;margin:0 auto}
+header.top{padding-block:28px 12px}
+.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--wine)}
+h1{font-family:var(--f-head);font-stretch:80%;font-weight:800;font-size:clamp(30px,5vw,46px);line-height:1.05;margin:6px 0 10px;text-wrap:balance}
+.lede{max-width:70ch;color:var(--muted);margin:0}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:14px;font-size:13px;color:var(--muted);align-items:center}
+.toolbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--paper);padding-block:10px;border-bottom:1px solid var(--line);
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.toolbar input[type=search]{flex:1 1 260px;min-width:0;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}
+.toolbar input:focus-visible,.toolbar button:focus-visible,a:focus-visible{outline:2px solid var(--wine);outline-offset:2px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button,.btn{font:inherit;font-size:13px;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.seg button[aria-pressed=true],.btn[aria-pressed=true]{background:var(--wine);border-color:var(--wine);color:var(--surface)}
+.count{font-family:var(--f-mono);font-size:12px;color:var(--muted)}
+.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:32px;padding-block:20px 60px}
+aside .toc{position:sticky;top:calc(env(safe-area-inset-top,0px) + 70px);max-height:calc(100vh - 90px);overflow:auto;font-size:13px;padding-right:6px}
+.toc summary{font-family:var(--f-mono);font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);cursor:pointer;padding:4px 0}
+.toc .z{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--wine);margin:14px 0 4px}
+.toc .c{font-weight:600;margin:8px 0 2px}
+.toc a{display:block;color:var(--muted);text-decoration:none;padding:2px 0 2px 10px;border-left:1px solid var(--line)}
+.toc a:hover{color:var(--ink);border-color:var(--wine)}
+.toc a.c{color:var(--ink);border:0;padding-left:0}
+main{min-width:0}
+section.country{margin-bottom:34px}
+section.country>h2{font-family:var(--f-head);font-stretch:80%;font-weight:800;font-size:30px;margin:10px 0 4px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+section.country>h2 .zone{font-family:var(--f-mono);font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+section.country>p.intro{color:var(--muted);max-width:75ch;margin:0 0 14px}
+article.reg{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px 20px 16px;margin-bottom:16px;scroll-margin-top:80px}
+article.reg>header{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 12px;margin-bottom:10px}
+article.reg h3{font-family:var(--f-head);font-stretch:85%;font-weight:700;font-size:22px;margin:0;line-height:1.15}
+.cl{font-family:var(--f-mono);font-size:11px;letter-spacing:.04em;text-transform:uppercase;padding:2px 8px;border-radius:999px;white-space:nowrap}
+.cl.mar{color:var(--mar);background:var(--mar-bg)} .cl.cont{color:var(--cont);background:var(--cont-bg)}
+.cl.med{color:var(--med);background:var(--med-bg)} .cl.alt{color:var(--alt);background:var(--alt-bg)}
+dl{display:grid;grid-template-columns:150px minmax(0,1fr);gap:7px 16px;margin:0}
+dt{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+dd{margin:0;min-width:0}
+h4{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--wine);margin:16px 0 6px;font-weight:500}
+ul.aoc{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+ul.aoc li{padding-left:12px;border-left:2px solid var(--wine-soft)}
+ul.aoc b{font-weight:600}
+p.exam{margin:14px 0 0;padding:9px 12px;background:var(--wine-soft);border-radius:8px;font-size:14px}
+p.exam::before{content:"Examen · ";font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--exam)}
+.note{font-size:13px;color:var(--muted);max-width:80ch}
+body.quiz dd,body.quiz ul.aoc li span.t{filter:blur(6px);cursor:pointer;transition:filter .15s}
+body.quiz dd.show,body.quiz ul.aoc li span.t.show{filter:none}
+mark{background:var(--wine-soft);color:inherit;border-radius:2px}
+mark.qh{background:var(--hl);color:var(--hl-ink);border-radius:2px;padding:0 1px;box-shadow:0 0 0 1px var(--hl)}
+@media print{mark.qh{background:none;color:inherit;box-shadow:none;padding:0}}
+.empty{padding:40px 0;color:var(--muted)}
+@media (max-width:860px){
+  .layout{grid-template-columns:minmax(0,1fr);gap:8px}
+  aside .toc{position:static;max-height:none;border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--surface)}
+}
+@media (max-width:560px){
+  dl{grid-template-columns:minmax(0,1fr);gap:2px}
+  dd{margin-bottom:8px}
+  article.reg{padding:14px 14px 12px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<div class="wrap">
+<header class="top">
+<div class="eyebrow">WSET Level 3 Award in Wines · Partie Vins du monde</div>
+<h1>Atlas des vignobles</h1>
+<p class="lede">Pour chaque région : situation, climat, sols, relief, cépages, techniques à la vigne et au chai, style des vins, puis les appellations qui ont une vraie spécificité. Le raisonnement attendu à l'examen suit toujours la même chaîne : facteurs naturels → choix humains → style du vin.</p>
+<div class="legend"><span>Climat :</span><span class="cl mar">Océanique</span><span class="cl cont">Continental</span><span class="cl med">Méditerranéen</span><span class="cl alt">Altitude / brises</span><span>· Le mode révision floute les réponses : cliquez pour les révéler.</span></div>
+</header>
+<div class="toolbar">
+<input aria-label="Rechercher dans l'atlas" id="q" placeholder="Chercher un cépage, un sol, une AOC… (ex. galets, nebbiolo, flor)" type="search"/>
+<div aria-label="Zone" class="seg" id="zones" role="group">
+<button aria-pressed="true" data-z="all" type="button">Tout</button>
+<button aria-pressed="false" data-z="fr" type="button">France</button>
+<button aria-pressed="false" data-z="eu" type="button">Europe</button>
+<button aria-pressed="false" data-z="nm" type="button">Nouveau Monde</button>
+</div>
+<button aria-pressed="false" class="btn" id="quiz" type="button">Mode révision</button>
+<span class="count" id="count"></span>
+</div>
+<div class="layout">
+<aside><details class="toc" id="toc" open=""><summary>Sommaire</summary><nav id="tocnav"></nav></details></aside>
+<main id="main">
+<section class="primer" id="systemes">
+<h2>Lire les statuts d'appellation</h2>
+<p class="intro">Chaque appellation porte une étiquette qui commence par le terme officiel de son pays (AOC, DO, DOC, AVA…), suivi de son niveau. Même écriture partout : <b>terme du pays · niveau</b>, avec une précision courte entre parenthèses si besoin. Exemples : <span class="lvl">AOC · communale</span>, <span class="lvl">DOCG</span>, <span class="lvl">DO · sous-région</span>, <span class="lvl">GI · région</span>.<br>« + » réunit deux statuts (<span class="lvl">DOC + IGT</span>, <span class="lvl">Comté + AVA</span>). <span class="lvl">Style</span>, <span class="lvl">Mention</span> et <span class="lvl">Région</span> signalent ce qui n'est pas une appellation.<br>Hiérarchie visuelle : <b>pays</b> → <b>région du livre</b> (titre de fiche) → <b>sous-région</b> (intertitre bordeaux) → <b>appellation</b> (liste, ★ = à connaître en priorité).</p>
+<p class="intro">Dans l'Union européenne, tous les systèmes nationaux se rangent dans deux catégories communes. <b>AOP</b> (appellation d'origine protégée) : règles strictes sur la zone, les cépages, les rendements et les pratiques. <b>IGP</b> (indication géographique protégée) : zone plus large, règles plus souples, nom du cépage souvent sur l'étiquette. Hors Union européenne, les appellations sont surtout des zones géographiques, sans règles de cépage ni de rendement.</p>
+<div class="tablewrap">
+<table class="sys">
+<thead><tr><th>Pays</th><th>Équivalent AOP</th><th>Équivalent IGP</th><th>Niveaux, du plus large au plus précis</th></tr></thead>
+<tbody>
+<tr class="grp"><td colspan="4">Union européenne : AOP et IGP</td></tr>
+<tr><td>France</td><td><b>AOC</b> (= AOP)</td><td><b>IGP</b> (ex. Pays d'Oc)</td><td>AOC régionale → sous-régionale → communale ou « village » (« cru » dans le Rhône et le Beaujolais) → Premier Cru → Grand Cru</td></tr>
+<tr><td>Allemagne</td><td><b>Qualitätswein</b>, <b>Prädikatswein</b></td><td><b>Landwein</b></td><td>Prädikats selon la maturité ; régions (ex. Mosel, Rheingau)</td></tr>
+<tr><td>Autriche</td><td><b>Qualitätswein</b>, dont les <b>DAC</b></td><td><b>Landwein</b></td><td>DAC : appellations régionales liées à un style typique</td></tr>
+<tr><td>Hongrie</td><td><b>OEM</b></td><td><b>OFJ</b></td><td>Tokaj : une OEM régionale</td></tr>
+<tr><td>Grèce</td><td><b>POP</b></td><td><b>PGE</b></td><td>Naoussa, Nemea, Santorin, Mantinia : POP</td></tr>
+<tr><td>Italie</td><td><b>DOCG</b>, <b>DOC</b></td><td><b>IGT</b></td><td>Mentions : Classico (zone historique), Superiore, Riserva</td></tr>
+<tr><td>Espagne</td><td><b>VP</b>, <b>DOCa</b>, <b>DO</b></td><td><b>VT</b> (Vino de la Tierra)</td><td>VP (un domaine) → DOCa (Rioja, Priorat) → DO</td></tr>
+<tr><td>Portugal</td><td><b>DOC</b> (= DOP)</td><td><b>Vinho Regional</b> (= IGP)</td><td>DOC (ex. Vinho Verde, Douro, Dão)</td></tr>
+<tr class="grp"><td colspan="4">Hors Union européenne : zones géographiques</td></tr>
+<tr><td>États-Unis</td><td colspan="2"><b>AVA</b> (American Viticultural Area)</td><td>État (California) → comté (Sonoma County) → AVA → sous-AVA (Oakville dans Napa Valley)</td></tr>
+<tr><td>Canada</td><td colspan="2"><b>VQA</b></td><td>Ontario (Niagara Peninsula), Colombie-Britannique (Okanagan Valley)</td></tr>
+<tr><td>Chili</td><td colspan="2"><b>DO</b></td><td>Région → sous-région (vallée) → zone ; mentions Costa, Entre Cordilleras, Andes</td></tr>
+<tr><td>Argentine</td><td colspan="2"><b>IG</b> ; 2 <b>DOC</b> (Luján de Cuyo, San Rafael)</td><td>Région → province → département ou vallée</td></tr>
+<tr><td>Afrique du Sud</td><td colspan="2"><b>WO</b> (Wine of Origin)</td><td>Geographical Unit → Region → District → Ward</td></tr>
+<tr><td>Australie</td><td colspan="2"><b>GI</b> (Geographical Indication)</td><td>État → Zone → Région → Sous-région</td></tr>
+<tr><td>Nouvelle-Zélande</td><td colspan="2"><b>GI</b></td><td>Régions de l'île du Nord et de l'île du Sud (ex. Marlborough, Martinborough)</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section class="country" data-name="France" data-zone="fr" id="france">
+<h2>France <span class="zone">Europe · Ancien Monde</span></h2>
+<p class="intro">Hiérarchie : AOP/AOC (aire, cépages, rendements, pratiques encadrés) → IGP (ex. IGP Pays d'Oc, Côtes de Gascogne : plus de liberté, étiquetage par cépage) → Vin de France. Gradient climatique clé : océanique à l'ouest, continental à l'est et au nord, méditerranéen au sud.</p>
+<article class="reg" data-zone="fr" id="bordeaux">
+<header><h3>Bordeaux</h3><span class="cl mar">Océanique</span></header>
+<dl>
+<dt>Situation</dt><dd>Sud-ouest, 45° N, autour de l'estuaire de la Gironde formé par la Garonne et la Dordogne. Rive gauche (Médoc, Graves, Sauternais), rive droite (Libournais, Bourg, Blaye), Entre-Deux-Mers entre les deux fleuves.</dd>
+<dt>Climat</dt><dd>Océanique modéré : Gulf Stream, hivers doux, pluies réparties sur l'année. La forêt des Landes coupe une partie des vents atlantiques. Risques : pluie à la floraison (coulure, millerandage), mildiou et pourriture grise, gel de printemps, pluie aux vendanges. Forte variation entre millésimes.</dd>
+<dt>Sols</dt><dd>Rive gauche : graves (galets, graviers) chaudes et drainantes. Rive droite : argiles et calcaires, plus froids et plus humides. Plateau calcaire à Saint-Émilion, argile bleue à Pomerol.</dd>
+<dt>Relief</dt><dd>Plat à doucement vallonné. Croupes de graves près de l'estuaire (meilleurs crus du Médoc), côtes calcaires à Saint-Émilion.</dd>
+<dt>Cépages</dt><dd>Rouges : Merlot (le plus planté), Cabernet Sauvignon, Cabernet Franc, en appoint Petit Verdot, Malbec, Carmenère. Blancs : Sémillon, Sauvignon blanc, Muscadelle.</dd>
+<dt>Vigne &amp; chai</dt><dd>L'assemblage est une assurance contre le climat : Merlot précoce (vendangé avant les pluies d'automne), Cabernet Sauvignon tardif. Haute densité, effeuillage et vendanges vertes dans les crus. Fermentation séparée par parcelle, puis assemblage ; les grands vins sont élevés 18 à 24 mois en barriques bordelaises de 225 L, avec beaucoup de bois neuf ; les lots moins réussis vont dans le second vin. Blancs secs : soit inox, fruités ; soit fermentation et élevage en fût avec bâtonnage (Pessac-Léognan).</dd>
+<dt>Style</dt><dd>Rouges au corps moyen à puissant, acidité moyenne(+), tannins moyens(+) à puissants, cassis, prune bleue, cèdre, notes de chêne (vanille, pain grillé) ; grande aptitude au vieillissement (tabac, sous-bois). Bordeaux AOC : fruité, peu ou pas boisé.</dd>
+</dl>
+<h4>Rive gauche (Médoc, Graves)</h4><ul class="aoc">
+<li><b>Médoc / Haut-Médoc</b> — rive gauche, Cabernet Sauvignon dominant. L'AOC Médoc couvre le nord ; le Haut-Médoc (sud) a les meilleures graves, le long de l'estuaire, et contient les 4 communes ci-dessous. Classement de 1855 des châteaux ; Crus Bourgeois.</li>
+<li><b>Saint-Estèphe</b> — le plus au nord, plus d'argile : vins aux tannins plus puissants, plus austères jeunes, part de Merlot plus élevée.</li>
+<li><b>Pauillac</b> — graves profondes, Cabernet Sauvignon puissant (cassis, cèdre), très longue garde.</li>
+<li><b>Saint-Julien</b> — entre Pauillac et Margaux : équilibre puissance/élégance, régularité.</li>
+<li><b>Margaux</b> — graves plus fines, sols plus pauvres : vins d'intensité prononcée, tannins moyens(+).</li>
+<li><b>Graves / Pessac-Léognan</b> — au sud de la ville de Bordeaux ; rouges et blancs secs. Pessac-Léognan regroupe les meilleurs sites. Blancs Sauvignon-Sémillon fermentés en fût : agrumes, pain grillé, garde.</li>
+<li><b>Sauternes &amp; Barsac</b> — liquoreux. Le Ciron (froid) rejoint la Garonne (plus chaude) : brumes matinales puis après-midi ensoleillés, idéal pour <i>Botrytis cinerea</i> (pourriture noble). Tries successives à la main, rendements très faibles, Sémillon dominant (peau fine, sensible au botrytis). Fermentation et élevage en fût, souvent neuf. Abricot, miel, marmelade, gingembre (notes typiques du botrytis), acidité qui équilibre.</li>
+</ul><h4>Rive droite (Libournais)</h4><ul class="aoc">
+<li><b>Saint-Émilion</b> — rive droite, Merlot + Cabernet Franc. Meilleurs vins sur le plateau calcaire et les côtes argilo-calcaires ; vins plus simples en pied de côte, sur sables. Deux AOC : Saint-Émilion et Saint-Émilion Grand Cru (règles plus strictes). À part, un classement de châteaux (Premiers Grands Crus Classés, Grands Crus Classés) révisé environ tous les 10 ans.</li>
+<li><b>Pomerol</b> — plateau d'argile et de graves. Merlot dominant : vins au corps puissant, tannins moyens, prune bleue, chocolat. Petites propriétés, aucun classement.</li>
+<li><b>Côtes de Bordeaux</b> — surtout rive droite, Merlot sur argilo-calcaire, bon rapport qualité-prix.</li>
+</ul><h4>Entre-Deux-Mers et appellations régionales</h4><ul class="aoc">
+<li><b>Entre-Deux-Mers</b> — blancs secs Sauvignon-Sémillon, inox, frais et fruités ; rouges vendus en Bordeaux AOC.</li>
+<li><b>Bordeaux / Bordeaux Supérieur</b> — volume, Merlot fruité, peu de bois ; aussi rosé et clairet.</li>
+</ul>
+
+<p class="exam">Rive gauche vs rive droite : graves chaudes → Cabernet Sauvignon (tardif) ; argile froide → Merlot (précoce). L'assemblage compense la variabilité du millésime.</p>
+</article>
+<article class="reg" data-zone="fr" id="sud-ouest">
+<header><h3>Dordogne et Sud-Ouest</h3><span class="cl mar">Océanique</span><span class="cl cont">Plus continental à l'intérieur</span></header>
+<dl>
+<dt>Situation</dt><dd>De la Dordogne (en amont de Bordeaux) aux Pyrénées. L'influence océanique diminue en allant vers l'intérieur.</dd>
+<dt>Climat</dt><dd>Océanique près de Bordeaux, plus chaud et plus sec vers l'intérieur (Cahors).</dd>
+<dt>Cépages</dt><dd>Bordelais (Bergerac) ; Malbec/Côt (Cahors) ; Tannat (Madiran) ; Colombard, Ugni blanc, Gros Manseng (Gascogne) ; Petit Manseng et Gros Manseng (Jurançon).</dd>
+</dl>
+<h4>Dordogne</h4><ul class="aoc">
+<li><b>Bergerac</b> — mêmes cépages et styles que Bordeaux, prix inférieurs.</li>
+<li><b>Monbazillac</b> — liquoreux botrytisé (Sémillon dominant), même principe que Sauternes, plus abordable.</li>
+</ul><h4>Sud-Ouest</h4><ul class="aoc">
+<li><b>Cahors</b> — Malbec ≥ 70 % (+ Merlot, Tannat). Terrasses alluviales de la vallée du Lot et causse calcaire en hauteur. Rouges de couleur intense, acidité élevée, tannins puissants, prune bleue ; versions modernes plus fruitées.</li>
+<li><b>Madiran</b> — Tannat dominant (+ Cabernets) : tannins puissants. Berceau de la micro-oxygénation (années 1990) pour assouplir les tannins ; élevage en fût, longue garde.</li>
+<li><b>Côtes de Gascogne</b> — blancs aromatiques à l'acidité élevée (Colombard, Ugni blanc, Gros Manseng, Sauvignon), inox à basse température, protection contre l'oxydation. Ancienne zone de distillation (Armagnac).</li>
+<li><b>Jurançon</b> — Petit Manseng et Gros Manseng au pied des Pyrénées : secs, ou moelleux par passerillage sur souche (pas de botrytis), acidité élevée.</li>
+</ul>
+
+</article>
+<article class="reg" data-zone="fr" id="bourgogne">
+<header><h3>Bourgogne — vue d'ensemble</h3><span class="cl cont">Continental</span></header>
+<dl>
+<dt>Situation</dt><dd>Centre-est. Du nord au sud : Chablis (Yonne, isolé à ~130 km au nord-ouest de la Côte d'Or), Côte d'Or (Côte de Nuits + Côte de Beaune, de Dijon à Santenay), Côte Chalonnaise, Mâconnais. Le Beaujolais est rattaché administrativement.</dd>
+<dt>Climat</dt><dd>Continental frais : hivers froids, étés chauds, pluies surtout en été. Risques : gel de printemps, grêle, pluie à la floraison (coulure, millerandage) et aux vendanges. Millésimes très variables ; le réchauffement avance les vendanges.</dd>
+<dt>Sols</dt><dd>Calcaires et marnes du Jurassique. Sur la Côte d'Or, la mi-pente (sol mince, bon drainage) donne les Grands et Premiers Crus ; le bas de pente, plus argileux et fertile, les vins de village ou régionaux.</dd>
+<dt>Relief</dt><dd>Coteaux orientés est et sud-est (250-350 m), qui captent le soleil du matin. Les collines à l'ouest abritent des vents humides.</dd>
+<dt>Cépages</dt><dd>Pinot noir et Chardonnay. Aussi Aligoté, Gamay, Sauvignon (Saint-Bris).</dd>
+<dt>Vigne &amp; chai</dt><dd>Guyot simple, haute densité (~10 000 pieds/ha). Parcellaire très morcelé, d'où un négoce puissant. Rouges : tri, égrappage total ou grappes entières, macération à froid avant fermentation, pigeage, élevage en pièces de 228 L avec plus de bois neuf aux niveaux supérieurs. Blancs : inox pour les régionaux et Mâcon ; fermentation en fût, FML et bâtonnage en Côte de Beaune.</dd>
+<dt>Hiérarchie</dt><dd>Régionales (Bourgogne rouge ou blanc, Bourgogne Côte d'Or, Bourgogne Côte Chalonnaise, Bourgogne Hautes-Côtes de Nuits ou de Beaune) → sous-régionales (Côte de Nuits-Villages, Côte de Beaune-Villages, Mâcon-Villages) → Villages → Premier Cru (village + climat) → Grand Cru (nom du climat seul). Plus le niveau monte, plus le rendement autorisé baisse.</dd>
+<dt>Style</dt><dd>Pinot noir : intensité pâle, couleur rubis, acidité élevée, tannins faibles à moyens, fruits rouges ; avec l'âge sous-bois, champignon, gibier. Chardonnay : de l'acidité élevée, pomme et citron (Chablis) à riche, beurre et noisette (Meursault).</dd>
+</dl>
+<p class="exam">Pourquoi la mi-pente ? Meilleure exposition, meilleur drainage, moins de gel qu'en bas (l'air froid descend), sol plus mince qu'en haut.</p>
+</article>
+<article class="reg" data-zone="fr" id="chablis">
+<header><h3>Bourgogne — Chablis</h3><span class="cl cont">Continental frais</span></header>
+<dl>
+<dt>Situation</dt><dd>Yonne, vallée du Serein, plus proche de la Champagne que de Beaune.</dd>
+<dt>Climat</dt><dd>Continental frais, maturation lente. Gel de printemps : risque majeur. Protections : bougies et chaufferettes, aspersion d'eau (la glace formée protège le bourgeon), éoliennes, câbles chauffants.</dd>
+<dt>Sols</dt><dd>Kimméridgien (marnes calcaires riches en fossiles d'huîtres) pour Chablis, Premier et Grand Cru.</dd>
+<dt>Relief</dt><dd>Les 7 Grands Crus sont sur un seul coteau de la rive droite du Serein, orienté sud-ouest. Premiers Crus sur les deux rives.</dd>
+<dt>Cépage</dt><dd>Chardonnay uniquement.</dd>
+<dt>Chai</dt><dd>Majorité en inox, FML généralement faite. Certains Premiers et Grands Crus en fûts usagés ; le bois neuf reste rare.</dd>
+<dt>Style</dt><dd>Sec, couleur jaune citron, corps léger à moyen, acidité élevée, pomme, citron, pierres mouillées. Les Grands Crus sont plus concentrés et évoluent vers noisette et champignon.</dd>
+</dl>
+<h4>Appellations (hiérarchie)</h4>
+<ul class="aoc"><li><b>Chablis → Chablis Premier Cru → Chablis Grand Cru</b></li></ul>
+</article>
+<article class="reg" data-zone="fr" id="cote-dor">
+<header><h3>Bourgogne — Côte d'Or (Côte de Nuits, Côte de Beaune)</h3><span class="cl cont">Continental</span></header>
+<dl>
+<dt>Situation</dt><dd>Escarpement d'environ 50 km de Dijon à Santenay. Côte de Nuits au nord (bande très étroite, parfois moins de 1 km), Côte de Beaune au sud (plus large, pentes plus douces).</dd>
+<dt>Spécificité</dt><dd>Côte de Nuits : presque uniquement Pinot noir, vins plus structurés ; la plupart des Grands Crus rouges. Côte de Beaune : grands blancs (Corton-Charlemagne, Montrachet) et rouges plus souples.</dd>
+<dt>Hautes-Côtes</dt><dd>AOC régionales Bourgogne Hautes-Côtes de Nuits et Bourgogne Hautes-Côtes de Beaune : plateaux à l'ouest, plus hauts et plus frais ; vins plus légers, qui profitent du réchauffement.</dd>
+</dl>
+<h4>Appellations communales</h4>
+<ul class="aoc">
+<li><b>Gevrey-Chambertin</b> — Grands Crus dont Chambertin : rouges au corps puissant, tannins moyens(+).</li>
+<li><b>Vougeot</b> — Clos de Vougeot, Grand Cru très morcelé, qualité variable selon la pente.</li>
+<li><b>Vosne-Romanée</b> — Grands Crus très réputés : corps moyen(+), fruits rouges et noirs, épices.</li>
+<li><b>Nuits-Saint-Georges</b> — aucun Grand Cru ; rouges aux tannins plus puissants.</li>
+<li><b>Aloxe-Corton</b> — colline de Corton : Corton (Grand Cru rouge), Corton-Charlemagne (Grand Cru blanc).</li>
+<li><b>Beaune</b> — centre du négoce, Hospices de Beaune ; nombreux Premiers Crus.</li>
+<li><b>Pommard</b> — rouges au corps moyen(+), tannins moyens(+) à puissants (sols plus argileux).</li>
+<li><b>Volnay</b> — rouges au corps léger, violette, fraise.</li>
+<li><b>Meursault</b> — blancs au corps puissant, beurre, noisette, pas de Grand Cru.</li>
+<li><b>Puligny-Montrachet</b> — blancs à l'acidité élevée, au corps moyen(+) ; Montrachet, Bâtard-Montrachet.</li>
+<li><b>Chassagne-Montrachet</b> — blancs (Grands Crus partagés avec Puligny) et rouges.</li>
+</ul>
+</article>
+<article class="reg" data-zone="fr" id="chalonnaise">
+<header><h3>Bourgogne — Côte Chalonnaise</h3><span class="cl cont">Continental</span></header>
+<dl>
+<dt>Situation</dt><dd>Au sud de Santenay. Collines dispersées, vignes mêlées à d'autres cultures.</dd>
+<dt>Climat</dt><dd>Un peu plus frais que la Côte d'Or (altitude moyenne plus élevée, sites moins abrités) : maturité plus tardive.</dd>
+<dt>Style</dt><dd>Corps plus léger, acidité plus élevée, plus simple que la Côte d'Or ; bon rapport qualité-prix. Premiers Crus, aucun Grand Cru. Gros producteur de Crémant de Bourgogne.</dd>
+</dl>
+<h4>Appellations</h4>
+<ul class="aoc">
+<li><b>Rully</b> — blancs surtout, base de crémant.</li>
+<li><b>Mercurey</b> — la plus grande, surtout rouges.</li>
+<li><b>Givry</b> — surtout rouges.</li>
+<li><b>Montagny</b> — blancs uniquement.</li>
+</ul>
+</article>
+<article class="reg" data-zone="fr" id="maconnais">
+<header><h3>Bourgogne — Mâconnais</h3><span class="cl cont">Continental, plus chaud</span></header>
+<dl>
+<dt>Situation</dt><dd>Au sud de la Côte Chalonnaise, autour de Mâcon.</dd>
+<dt>Climat</dt><dd>Plus chaud et plus ensoleillé que le reste de la Bourgogne : raisins plus mûrs.</dd>
+<dt>Sols &amp; relief</dt><dd>Calcaires et argiles ; collines douces, roches de Solutré et de Vergisson autour de Pouilly-Fuissé.</dd>
+<dt>Cépages</dt><dd>Chardonnay très majoritaire ; Gamay pour les rouges.</dd>
+<dt>Style</dt><dd>Blancs au corps moyen, plus mûrs : melon, pêche, parfois fruits exotiques (ananas), acidité moyenne. Mâcon souvent en inox ; Pouilly-Fuissé plus riche, souvent élevé en fût.</dd>
+</dl>
+<h4>Appellations</h4>
+<ul class="aoc">
+<li><b>Mâcon, Mâcon-Villages, Mâcon + village</b> — volume, fruit, prix accessibles.</li>
+<li><b>Pouilly-Fuissé</b> — amphithéâtre calcaire, meilleurs blancs du Mâconnais.</li>
+<li><b>Saint-Véran</b> — qualité entre Mâcon-Villages et Pouilly-Fuissé.</li>
+</ul>
+</article>
+<article class="reg" data-zone="fr" id="beaujolais">
+<header><h3>Beaujolais</h3><span class="cl cont">Continental tempéré</span></header>
+<dl>
+<dt>Situation</dt><dd>Du sud du Mâconnais jusqu'aux portes de Lyon.</dd>
+<dt>Climat</dt><dd>Continental tempéré, plus chaud que le nord de la Bourgogne.</dd>
+<dt>Sols</dt><dd>Nord : granite et schiste sur collines (Villages et crus). Sud : argilo-calcaire, plus plat (Beaujolais AOC, « pierres dorées »).</dd>
+<dt>Cépage</dt><dd>Gamay (un peu de Chardonnay en blanc).</dd>
+<dt>Vigne &amp; chai</dt><dd>Gobelet traditionnel, de plus en plus palissé. Vendange manuelle obligatoire pour garder les grappes entières. Macération semi-carbonique : grappes entières en cuve saturée de CO₂, fermentation intracellulaire, puis pressurage et fin de fermentation. Résultat : couleur, peu de tannins, arômes de banane, bonbon anglais, kirsch. Beaujolais Nouveau (3e jeudi de novembre). Les crus utilisent davantage la vinification traditionnelle, parfois un élevage en fût.</dd>
+<dt>Style</dt><dd>Rouges d'intensité pâle, corps léger, acidité élevée, tannins faibles, framboise, cerise rouge ; à boire jeunes (sauf certains crus).</dd>
+</dl>
+<h4>Appellations : hiérarchie et crus</h4>
+<ul class="aoc">
+<li><b>Beaujolais → Beaujolais-Villages → 10 crus</b> — 10 crus, dont Brouilly, Fleurie, Morgon, Moulin-à-Vent.</li>
+<li><b>Moulin-à-Vent, Morgon</b> — les plus structurés, aptes à la garde, parfois élevés en fût.</li>
+<li><b>Fleurie, Brouilly</b> — corps plus léger, fruits rouges ; Fleurie : fleurs (violette).</li>
+</ul>
+</article>
+<article class="reg" data-zone="fr" id="alsace">
+<header><h3>Alsace</h3><span class="cl cont">Continental sec et ensoleillé</span></header>
+<dl>
+<dt>Situation</dt><dd>Nord-est, sur les contreforts est des Vosges, face à la plaine du Rhin. Bande d'environ 120 km de Marlenheim (ouest de Strasbourg) à Thann (près de Mulhouse) : Bas-Rhin au nord, Haut-Rhin au sud (le plus réputé). Colmar est au centre du vignoble.</dd>
+<dt>Climat</dt><dd>Continental, latitude fraîche (48° N) mais très ensoleillé et sec : les Vosges arrêtent les vents d'ouest chargés de pluie (ombre pluviométrique). Colmar est l'une des villes les plus sèches de France. Automnes longs et secs : maturation lente, surmaturation possible (Vendanges Tardives, SGN). Risque de sécheresse.</dd>
+<dt>Sols</dt><dd>Mosaïque très variée liée à l'effondrement du fossé rhénan : granite, gneiss, schiste, grès, calcaire, marnes, sols volcaniques, loess. Les meilleurs sites sont sur les coteaux.</dd>
+<dt>Relief</dt><dd>Coteaux des Vosges entre 200 et 400 m, exposés est et sud-est (soleil du matin) : Grands Crus. Plaine alluviale plus fertile : vins de volume.</dd>
+<dt>Cépages</dt><dd>Quatre cépages nobles : Riesling, Gewurztraminer, Pinot gris, Muscat (Muscat blanc à petits grains et Muscat Ottonel). Aussi Pinot blanc et Auxerrois (base du crémant), Sylvaner. Pinot noir, seul rouge, en progression (couleur plus intense et plus souvent boisé aujourd'hui).</dd>
+<dt>Vigne &amp; chai</dt><dd>Palissage haut, Guyot double ; bio et biodynamie très répandus. Fermentation en inox ou en grands fûts de chêne anciens, donc neutres : on cherche le fruit du cépage, pas le goût du bois. Le fût neuf est rare (surtout pour le Pinot noir). FML souvent évitée pour garder la fraîcheur. Bouteille flûte obligatoire. Étiquetage par cépage (100 % du cépage nommé).</dd>
+<dt>Style</dt><dd>Blancs aromatiques, corps moyen à puissant, du sec au liquoreux (l'étiquette n'indique pas toujours le niveau de sucre). Riesling : sec, acidité élevée, citron, pierres mouillées, évolue vers l'essence et le kérosène. Gewurztraminer : fort en alcool, acidité faible, corps puissant, rose, litchi, souvent pas tout à fait sec à demi-sec. Pinot gris : pêche, abricot, fumée, corps puissant. Muscat : souvent sec, raisin, fleurs.</dd>
+</dl>
+<h4>Appellations et mentions</h4>
+<ul class="aoc">
+<li><b>Alsace</b> — régional, nom du cépage sur l'étiquette ; dénominations communales et lieux-dits pour les meilleurs terroirs.</li>
+<li><b>Alsace Grand Cru</b> — 51 lieux-dits. Principalement les 4 cépages nobles.</li>
+<li><b>Vendanges Tardives (VT)</b> — raisins surmûris (passerillés, parfois botrytisés), vins riches, du sec au doux.</li>
+<li><b>Sélection de Grains Nobles (SGN)</b> — tries de grains botrytisés, liquoreux concentrés. Chaptalisation interdite pour VT et SGN.</li>
+<li><b>Crémant d'Alsace</b> — méthode traditionnelle, surtout Pinot blanc (aussi Auxerrois, Riesling, Chardonnay ; Pinot noir pour le rosé).</li>
+</ul>
+<p class="exam">Lier l'ombre des Vosges (sec, ensoleillé) à la maturité malgré la latitude, et le choix des grands fûts anciens neutres au style aromatique.</p>
+</article>
+<article class="reg" data-zone="fr" id="loire-nantais">
+<header><h3>Val de Loire — Pays nantais (Muscadet)</h3><span class="cl mar">Océanique</span></header>
+<dl>
+<dt>Vallée de la Loire</dt><dd>Le plus long fleuve de France. Le climat passe de l'océanique (Nantes) au continental (Centre). Climat frais dans l'ensemble : gel de printemps, maladies, millésimes variables, acidités élevées.</dd>
+<dt>Situation</dt><dd>Extrémité ouest, autour de Nantes, près de l'Atlantique.</dd>
+<dt>Climat</dt><dd>Océanique : doux, humide, nuageux.</dd>
+<dt>Sols</dt><dd>Massif armoricain : granite, gneiss, schiste, gabbro.</dd>
+<dt>Cépage</dt><dd>Melon blanc (melon de Bourgogne), résistant au froid et précoce.</dd>
+<dt>Chai</dt><dd>« Sur lie » : le vin reste sur ses lies fines tout l'hiver, sans soutirage, et est mis en bouteille directement depuis la cuve au printemps ou dans l'année qui suit la récolte. Gain : texture, notes de levure (pâte à pain), léger perlant (CO₂).</dd>
+<dt>Style</dt><dd>Sec, corps léger, intensité légère, acidité élevée, citron, pomme. Idéal avec les fruits de mer.</dd>
+</dl>
+<h4>Appellations</h4>
+<ul class="aoc">
+<li><b>Muscadet</b> — mention « sur lie » pour les vins élevés sur leurs lies.</li>
+</ul>
+</article>
+<article class="reg" data-zone="fr" id="loire-anjou">
+<header><h3>Val de Loire — Anjou-Saumur</h3><span class="cl mar">Océanique modéré</span></header>
+<dl>
+<dt>Climat</dt><dd>Océanique modéré, protégé de l'Atlantique par les collines des Mauges ; plus chaud et plus sec que le Pays nantais.</dd>
+<dt>Sols</dt><dd>Anjou « noir » : schistes sombres du Massif armoricain. Saumur « blanc » : tuffeau (craie tendre) creusé de caves qui servent à l'élevage des mousseux.</dd>
+<dt>Cépages</dt><dd>Chenin blanc (acidité élevée, sensible au botrytis), Cabernet Franc, Grolleau, Cabernet Sauvignon.</dd>
+</dl>
+<h4>Appellations</h4>
+<ul class="aoc">
+<li><b>Savennières</b> — Chenin sec sur schistes, coteaux exposés sud au-dessus de la Loire. Acidité élevée, corps moyen(+), longue garde.</li>
+<li><b>Coteaux du Layon</b> — Chenin moelleux à liquoreux. Les brumes de la vallée du Layon favorisent le botrytis ; passerillage aussi ; tries successives.</li>
+<li><b>Anjou blanc / rouge</b> — blancs de Chenin, rouges de Cabernet Franc.</li>
+<li><b>Rosé d'Anjou, Cabernet d'Anjou</b> — rosés demi-secs : Rosé d'Anjou surtout de Grolleau, Cabernet d'Anjou de Cabernets. Rosé de Loire : sec.</li>
+<li><b>Saumur-Champigny</b> — Cabernet Franc sur tuffeau : rouge à l'acidité moyenne(+), tannins moyens(–), framboise, fraise.</li>
+<li><b>Saumur</b> — blancs Chenin, rouges, et surtout Saumur mousseux (méthode traditionnelle). Crémant de Loire aussi.</li>
+</ul>
+</article>
+<article class="reg" data-zone="fr" id="loire-touraine">
+<header><h3>Val de Loire — Touraine</h3><span class="cl mar">Océanique</span><span class="cl cont">Transition continentale</span></header>
+<dl>
+<dt>Climat</dt><dd>Transition : influence océanique qui s'estompe, plus continental vers l'est.</dd>
+<dt>Sols</dt><dd>Tuffeau, argile à silex ; graviers et sables en bord de rivière.</dd>
+<dt>Cépages</dt><dd>Chenin blanc, Cabernet Franc ; Sauvignon, Côt, Gamay pour la Touraine AOC.</dd>
+</dl>
+<h4>Appellations</h4>
+<ul class="aoc">
+<li><b>Vouvray</b> — rive nord de la Loire, Chenin 100 %. Selon l'année : sec, demi-sec ou moelleux (années chaudes, raisins plus mûrs ou botrytisés) ; pétillants et mousseux les années fraîches. Pomme, poire, miel ; très longue garde.</li>
+<li><b>Chinon, Bourgueil</b> — Cabernet Franc. Chinon est au bord de la Vienne (rive sud de la Loire), Bourgueil sur la rive nord. Chaque appellation a les deux types de sol : c'est la parcelle qui fait le style, pas le nom. Graviers et sables des terrasses près de la rivière : vins au corps léger, fruités, à boire jeunes. Tuffeau et argilo-calcaire des coteaux : vins plus structurés, tannins plus puissants, de garde. Framboise, cèdre ; poivron vert si raisins peu mûrs.</li>
+<li><b>Touraine</b> — Sauvignon blanc à l'acidité élevée, rouges au corps léger.</li>
+</ul>
+</article>
+<article class="reg" data-zone="fr" id="loire-centre">
+<header><h3>Val de Loire — Centre (Sancerre, Pouilly-Fumé)</h3><span class="cl cont">Continental</span></header>
+<dl>
+<dt>Situation</dt><dd>Extrémité est, au centre de la France, plus près de Chablis que de Nantes.</dd>
+<dt>Climat</dt><dd>Continental : hivers froids, étés chauds mais courts, gel de printemps.</dd>
+<dt>Sols</dt><dd>Terres blanches (marnes kimméridgiennes), caillottes (calcaire), silex.</dd>
+<dt>Cépages</dt><dd>Sauvignon blanc ; Pinot noir pour les rouges et rosés de Sancerre.</dd>
+<dt>Chai</dt><dd>Inox à basse température, pas de FML, pas de bois, pour préserver les arômes. Quelques cuvées en fût.</dd>
+<dt>Style</dt><dd>Sec, couleur jaune citron, corps léger à moyen, acidité élevée, groseille à maquereau, citron, herbe coupée, fumée, silex. Plus retenu que le Sauvignon néo-zélandais.</dd>
+</dl>
+<h4>Appellations</h4>
+<ul class="aoc">
+<li><b>Sancerre</b> — rive gauche (ouest) de la Loire, collines ; blancs, et rouges/rosés de Pinot noir légers.</li>
+<li><b>Pouilly-Fumé</b> — rive droite (est), face à Sancerre ; beaucoup de silex : notes de fumée et de silex.</li>
+<li><b>Menetou-Salon</b> — Sauvignon dans le même esprit, prix plus doux.</li>
+</ul>
+</article>
+<article class="reg" data-zone="fr" id="rhone-nord">
+<header><h3>Vallée du Rhône — Rhône septentrional</h3><span class="cl cont">Semi-continental</span></header>
+<dl>
+<dt>Situation</dt><dd>De Vienne (au sud de Lyon) à Valence, sur environ 70 km. Vallée étroite.</dd>
+<dt>Climat</dt><dd>Semi-continental : étés chauds, hivers froids, plus de pluie qu'au sud. Mistral (vent froid et sec du nord) : assainit le vignoble, limite les maladies, mais peut casser les rameaux.</dd>
+<dt>Sols</dt><dd>Granite surtout ; schistes et micaschistes (Côte-Rôtie) ; loess ; alluvions et galets dans la plaine de Crozes.</dd>
+<dt>Relief</dt><dd>Coteaux très raides au-dessus du Rhône, en terrasses (« chaillées ») soutenues par des murets de pierre sèche, exposés sud et sud-est. Vignes attachées à un échalas (tuteur individuel) contre le Mistral. Tout se fait à la main : coûts élevés.</dd>
+<dt>Cépages</dt><dd>Syrah, seul rouge. Blancs : Viognier, Marsanne, Roussanne.</dd>
+<dt>Chai</dt><dd>Syrah parfois en grappes entières ; élevage en fûts ou demi-muids (peu de bois neuf en général). Ajout de cépages blancs autorisé dans certaines AOC (jusqu'à 20 % de Viognier en Côte-Rôtie). Cornas : 100 % Syrah.</dd>
+<dt>Style</dt><dd>Syrah : couleur rubis intense, corps moyen à puissant, tannins moyens(+), acidité moyenne(+), mûre, prune bleue, poivre noir, violette, viande, fumée ; bonne garde. Plus frais et plus poivré que le Shiraz australien.</dd>
+</dl>
+<h4>Appellations</h4>
+<ul class="aoc">
+<li><b>Côte-Rôtie</b> — la plus au nord, rive droite, schistes très pentus (Côte Brune, Côte Blonde). Syrah co-fermentée avec un peu de Viognier, qui stabilise la couleur et ajoute des notes florales ; vins plus élégants qu'Hermitage ou Cornas.</li>
+<li><b>Condrieu</b> — Viognier 100 % sur granite. Abricot, pêche, fleurs (chèvrefeuille) ; acidité faible, fort en alcool, corps puissant ; parfois en fût ; à boire plutôt jeune.</li>
+<li><b>Saint-Joseph</b> — rive droite, ~60 km du nord au sud, granite ; styles variables, plus légers qu'Hermitage ; rouges et blancs.</li>
+<li><b>Hermitage</b> — colline exposée plein sud à Tain-l'Hermitage (rive gauche), granite à l'ouest, loess et alluvions à l'est. Rouges au corps puissant, de très longue garde ; blancs Marsanne/Roussanne au corps puissant.</li>
+<li><b>Crozes-Hermitage</b> — la plus grande, autour d'Hermitage ; partie plate au sud, mécanisable. Vins plus légers, fruités, accessibles.</li>
+<li><b>Cornas</b> — rive droite face à Valence, amphithéâtre abrité du Mistral, donc plus chaud. 100 % Syrah : corps puissant, tannins puissants.</li>
+</ul>
+<p class="exam">Pentes + Mistral + travail manuel = coût élevé et vins concentrés. Comparer avec Crozes en plaine (mécanisable, moins cher).</p>
+</article>
+<article class="reg" data-zone="fr" id="rhone-sud">
+<header><h3>Vallée du Rhône — Rhône méridional</h3><span class="cl med">Méditerranéen</span></header>
+<dl>
+<dt>Situation</dt><dd>De Montélimar à Avignon et Nîmes ; la vallée s'élargit. Environ 95 % de la production du Rhône.</dd>
+<dt>Climat</dt><dd>Méditerranéen : étés chauds et secs, hivers doux, sécheresse. Le Mistral assèche et protège des maladies. Orages violents en fin d'été.</dd>
+<dt>Sols</dt><dd>Très variés : galets roulés (qui restituent la nuit la chaleur du jour), sables, argiles, calcaire, safres.</dd>
+<dt>Relief</dt><dd>Plat à vallonné. Les Dentelles de Montmirail apportent de l'altitude (Gigondas, Vacqueyras, Beaumes-de-Venise).</dd>
+<dt>Cépages</dt><dd>Grenache dominant (supporte chaleur et sécheresse, sucres élevés, vins forts en alcool, s'oxyde facilement), Syrah, Mourvèdre (besoin de chaleur), Cinsault, Carignan. Blancs : Grenache blanc, Clairette, Bourboulenc, Roussanne, Marsanne, Viognier. Muscat à petits grains pour les VDN.</dd>
+<dt>Vigne &amp; chai</dt><dd>Gobelet bas, résistant au vent ; vieilles vignes ; rendements faibles. Vins d'assemblage. Le Grenache est souvent élevé en cuves béton ou grands fûts anciens plutôt qu'en barriques neuves (il s'oxyde) ; Syrah et Mourvèdre parfois en fût.</dd>
+<dt>Style</dt><dd>Rouges au corps puissant, forts en alcool, tannins moyens, fraise et framboise mûres voire cuites, poivre blanc, réglisse, herbes.</dd>
+</dl>
+<h4>Appellations</h4>
+<ul class="aoc">
+<li><b>Côtes du Rhône</b> — appellation régionale de tout le Rhône, produite surtout au sud ; l'essentiel du volume ; Grenache dominant.</li>
+<li><b>Côtes du Rhône Villages</b> — règles plus strictes que Côtes du Rhône ; certains villages peuvent ajouter leur nom (Séguret, Sablet, Plan de Dieu, Visan…).</li>
+<li><b>Châteauneuf-du-Pape</b> — 13 cépages autorisés, Grenache dominant. Galets roulés (chaleur), sables, calcaire. Rendements très bas. Rouges au corps puissant, forts en alcool, de garde ; blancs Grenache blanc, Roussanne, Clairette.</li>
+<li><b>Gigondas</b> — au pied des Dentelles, plus en altitude, sols calcaires : nuits plus fraîches, vins structurés. Grenache + Syrah/Mourvèdre.</li>
+<li><b>Vacqueyras</b> — voisin, style proche, un peu plus souple.</li>
+<li><b>Lirac</b> — rive droite : rouges, rosés, blancs.</li>
+<li><b>Tavel</b> — rosé uniquement (Grenache, Cinsault), macération longue : rosé de couleur intense, corps puissant, de gastronomie.</li>
+<li><b>Beaumes-de-Venise</b> — cru rouge, et <b>Muscat de Beaumes-de-Venise</b> : VDN de Muscat muté, raisin, fleurs, pêche, à boire jeune et frais.</li>
+</ul>
+</article>
+<article class="reg" data-zone="fr" id="languedoc">
+<header><h3>Sud de la France — Languedoc</h3><span class="cl med">Méditerranéen</span></header>
+<dl>
+<dt>Situation</dt><dd>Arc méditerranéen de Nîmes à Narbonne, de la plaine côtière aux contreforts du Massif central (Cévennes, Montagne Noire). Le plus grand vignoble de France en surface.</dd>
+<dt>Climat</dt><dd>Méditerranéen chaud et sec ; sécheresse. Vents : Tramontane (nord-ouest, sec et frais) et vents marins. L'altitude et l'éloignement de la mer rafraîchissent.</dd>
+<dt>Sols</dt><dd>Schistes, calcaires, galets, argiles ; plaine alluviale fertile pour les vins de volume.</dd>
+<dt>Cépages</dt><dd>Grenache, Syrah, Mourvèdre, Carignan (vieilles vignes), Cinsault. Blancs : Picpoul, Grenache blanc, Bourboulenc, Roussanne. Internationaux en IGP : Merlot, Cabernet Sauvignon, Chardonnay, Sauvignon.</dd>
+<dt>Vigne &amp; chai</dt><dd>Macération carbonique fréquente pour le Carignan (assouplit des tannins puissants, fait ressortir le fruit). Assemblages en AOC. En IGP Pays d'Oc : vins de cépage, vendange mécanique, irrigation, production de volume. Montée en qualité depuis les années 1990.</dd>
+<dt>Style</dt><dd>Rouges mûrs, corps moyen à puissant, fruits noirs, poivre noir, réglisse, herbes ; blancs au corps moyen ou à l'acidité élevée selon le site.</dd>
+</dl>
+<h4>Appellations</h4>
+<ul class="aoc">
+<li><b>Languedoc</b> — appellation régionale (déborde sur le Roussillon).</li>
+<li><b>Corbières</b> — vaste, montagneux, rouges au corps puissant.</li>
+<li><b>Minervois</b> — rouges épicés.</li>
+<li><b>Fitou</b> — rouges à base de Carignan et Grenache.</li>
+<li><b>Picpoul de Pinet</b> — blanc sec, citron, acidité élevée, au bord de l'étang de Thau (huîtres).</li>
+<li><b>Pays d'Oc</b> — couvre tout le Languedoc-Roussillon : vins de cépage, gros volumes.</li>
+</ul>
+</article>
+<article class="reg" data-zone="fr" id="roussillon">
+<header><h3>Sud de la France — Roussillon</h3><span class="cl med">Méditerranéen chaud</span></header>
+<dl>
+<dt>Situation</dt><dd>Pyrénées-Orientales, contre la frontière espagnole ; amphithéâtre ouvert sur la mer entre Pyrénées et Corbières.</dd>
+<dt>Climat</dt><dd>La région la plus chaude, la plus sèche et la plus ensoleillée de France. Tramontane forte et sèche.</dd>
+<dt>Sols</dt><dd>Schistes noirs, granite, calcaire.</dd>
+<dt>Cépages</dt><dd>Grenache (noir, gris, blanc), Carignan, Syrah, Mourvèdre.</dd>
+</dl>
+<h4>Appellations</h4>
+<ul class="aoc">
+<li><b>Côtes du Roussillon</b> — rouges, rosés, blancs secs.</li>
+<li><b>Côtes du Roussillon Villages</b> — partie nord, plus qualitative.</li>
+</ul>
+</article>
+<article class="reg" data-zone="fr" id="provence">
+<header><h3>Sud de la France — Provence</h3><span class="cl med">Méditerranéen</span></header>
+<dl>
+<dt>Situation</dt><dd>De Marseille à Nice, entre la côte et l'arrière-pays.</dd>
+<dt>Climat</dt><dd>Méditerranéen, Mistral, brises marines.</dd>
+<dt>Sols</dt><dd>Calcaire à l'ouest ; roches cristallines et schistes à l'est (massif des Maures).</dd>
+<dt>Cépages</dt><dd>Grenache, Cinsault, Syrah, Mourvèdre.</dd>
+<dt>Chai (rosé)</dt><dd>Environ 90 % de la production. Vendange de nuit ou refroidie, pressurage direct (ou macération très courte), fermentation en inox à basse température, protection contre l'oxydation.</dd>
+<dt>Style</dt><dd>Rosés pâles, couleur saumon, secs, corps léger, acidité moyenne(+), fraise, groseille, agrumes, herbe coupée.</dd>
+</dl>
+<h4>Appellations</h4>
+<ul class="aoc">
+<li><b>Côtes de Provence</b> — la plus vaste ; rosés surtout.</li>
+<li><b>Bandol</b> — Mourvèdre dominant (au moins 50 % pour les rouges). Terrasses (« restanques ») en amphithéâtre face à la mer : chaleur pour mûrir le Mourvèdre, brise marine pour la fraîcheur. Élevage d'au moins 18 mois en bois (souvent grands fûts anciens). Rouges aux tannins puissants, fruits noirs, gibier, longue garde ; rosés structurés.</li>
+</ul>
+</article>
+<article class="reg" data-zone="fr" id="champagne">
+<header><h3>Champagne</h3><span class="cl cont">Continental</span><span class="cl mar">Influence océanique</span></header>
+<dl>
+<dt>Situation</dt><dd>Nord-est, ~150 km à l'est de Paris, autour de Reims et Épernay ; 49° N, en limite de maturité. Zones : Montagne de Reims, Vallée de la Marne, Côte des Blancs, Côte de Sézanne, Côte des Bar (Aube, plus au sud).</dd>
+<dt>Climat</dt><dd>Frais, continental avec influence océanique. Gel de printemps, grêle, pluie. Les raisins mûrissent juste assez : acidité élevée et alcool potentiel bas, parfaits pour un vin de base effervescent.</dd>
+<dt>Sols</dt><dd>Craie : draine bien tout en gardant une réserve d'eau, réfléchit la lumière et la chaleur. Marnes kimméridgiennes dans la Côte des Bar.</dd>
+<dt>Relief</dt><dd>Coteaux en pente douce (90 à 300 m).</dd>
+<dt>Cépages</dt><dd>Pinot noir (structure, fruits rouges ; Montagne de Reims, Côte des Bar), Meunier (fruité, débourre tard donc moins sensible au gel ; Vallée de la Marne), Chardonnay (finesse, acidité, garde ; Côte des Blancs).</dd>
+<dt>Vigne</dt><dd>Vendange manuelle obligatoire : on presse des grappes entières, sans extraire la couleur des Pinots.</dd>
+<dt>Chai</dt><dd>Pressurage doux et fractionné : la cuvée (premier jus, le meilleur), puis la taille. Fermentation (inox, parfois fût), FML en général. Assemblage de crus, de cépages et de vins de réserve pour garder le style maison. Tirage (vin + sucre + levures), prise de mousse en bouteille, élevage sur lies (autolyse) : 15 mois minimum dont 12 sur lies pour le non millésimé, 3 ans pour le millésimé. Remuage (pupitres ou gyropalettes), dégorgement, dosage par la liqueur d'expédition.</dd>
+<dt>Styles de sucre</dt><dd><b>Brut Nature</b> 0-3 g/L · Extra Brut 0-6 g/L · <b>Brut</b> moins de 12 g/L · Extra sec 12-17 g/L · Sec 17-32 g/L · <b>Demi-sec</b> 32-50 g/L · Doux plus de 50 g/L.<br>Échelle commune à tous les effervescents de l'UE (Champagne, crémants, Cava, Prosecco).</dd>
+<dt>Style</dt><dd>Acidité élevée, mousse délicate, pomme, citron ; notes d'autolyse (brioche, biscuit, pain grillé) ; avec l'âge, noisette, miel, champignon.</dd>
+</dl>
+<h4>Styles et mentions</h4>
+<ul class="aoc">
+<li><b>Non millésimé (NV)</b> — style constant de la maison grâce aux vins de réserve.</li>
+<li><b>Millésimé</b> — une seule année, déclarée les bonnes années.</li>
+<li><b>Blanc de Blancs / Blanc de Noirs</b> — Chardonnay seul / Pinots seuls.</li>
+<li><b>Rosé</b> — par assemblage de vin rouge (seule AOC française où c'est permis).</li>
+<li><b>Grand Cru / Premier Cru</b> — villages classés.</li>
+</ul>
+</article>
+<article class="reg" data-zone="fr" id="cremants">
+<header><h3>Vins effervescents — Crémants et autres mousseux</h3><span class="cl cont">Variable</span></header>
+<dl>
+<dt>Règles crémant</dt><dd>Méthode traditionnelle, vendange manuelle, pressurage de grappes entières, au moins 9 mois sur lies. Cépages de la région d'origine.</dd>
+<dt>Style</dt><dd>Moins d'autolyse que le Champagne, plus de fruit ; bon rapport qualité-prix.</dd>
+</dl>
+<h4>Appellations</h4>
+<ul class="aoc">
+<li><b>Crémant d'Alsace</b> — Pinot blanc surtout ; le plus produit.</li>
+<li><b>Crémant de Bourgogne</b> — Chardonnay, Pinot noir.</li>
+<li><b>Crémant de Loire, Saumur mousseux, Vouvray mousseux</b> — Chenin blanc (+ Chardonnay, Cabernet Franc) ; élevage dans les caves de tuffeau.</li>
+</ul>
+</article>
+</section>
+<section class="country" data-name="Allemagne" data-zone="eu" id="allemagne">
+<h2>Allemagne <span class="zone">Europe</span></h2>
+<p class="intro">Parmi les vignobles les plus septentrionaux (47-52° N). Les meilleurs sites bordent le Rhin et ses affluents : la rivière adoucit les températures et réfléchit la lumière, les pentes raides orientées sud captent le soleil.</p>
+<article class="reg" data-zone="eu" id="allemagne-general">
+<header><h3>Allemagne — vue d'ensemble</h3><span class="cl cont">Continental frais</span></header>
+<dl>
+<dt>Climat</dt><dd>Frais, continental (plus doux à l'ouest). Saisons longues et maturations lentes : acidités élevées. Le réchauffement favorise les vins secs mûrs et le Pinot noir.</dd>
+<dt>Cépages</dt><dd>Riesling (le plus planté), Müller-Thurgau, Spätburgunder (Pinot noir), Dornfelder, Silvaner.</dd>
+<dt>Chai</dt><dd>Riesling en inox ou en grands fûts anciens, sans FML. Sucre résiduel obtenu en arrêtant la fermentation (froid, filtration) ou, pour les vins de base, par ajout de Süssreserve (moût non fermenté).</dd>
+<dt>Style Riesling</dt><dd>Acidité élevée, de la pomme verte et des agrumes jusqu'à la pêche ; fleurs ; avec l'âge, essence, kérosène, pain grillé, miel. Alcool faible dans les vins doux (Kabinett de Moselle ~8 %).</dd>
+<dt>Sekt</dt><dd>Surtout méthode cuve close, souvent à partir de vins de base importés ; les meilleurs (souvent de Riesling) en méthode traditionnelle.</dd>
+</dl>
+</article>
+<article class="reg" data-zone="eu" id="allemagne-legal">
+<header><h3>Allemagne — système légal</h3></header>
+<dl>
+<dt>Catégories</dt><dd>Les deux catégories AOP :<ol class="steps">
+<li><b>Qualitätswein</b> : raisins d'une seule région viticole ; chaptalisation permise.</li>
+<li><b>Prädikatswein</b> : niveau le plus haut ; chaptalisation interdite ; classé selon la maturité des raisins à la vendange (densité du moût) en 6 Prädikats.</li>
+</ol></dd>
+<dt>Les 6 Prädikats</dt><dd>Du moins mûr au plus mûr :<ol class="steps">
+<li><b>Kabinett</b> <span class="tr">(« cabinet »)</span> : raisins mûrs ; vins les plus légers, alcool faible, secs à demi-secs.</li>
+<li><b>Spätlese</b> <span class="tr">(« vendange tardive »)</span> : raisins vendangés plus tard, plus mûrs ; plus de corps ; secs à doux.</li>
+<li><b>Auslese</b> <span class="tr">(« sélection »)</span> : grappes très mûres choisies, parfois botrytisées ; souvent doux.</li>
+<li><b>Beerenauslese</b>, BA <span class="tr">(« sélection de baies »)</span> : baies botrytisées triées une à une ; très doux, rare.</li>
+<li><b>Eiswein</b> <span class="tr">(« vin de glace »)</span> : raisins gelés sur pied, pressés gelés ; même maturité minimale que le BA, sans botrytis ; très doux, acidité élevée.</li>
+<li><b>Trockenbeerenauslese</b>, TBA <span class="tr">(« sélection de baies desséchées »)</span> : baies botrytisées et ratatinées ; le plus doux et le plus rare.</li>
+</ol>Le Prädikat indique la maturité des raisins à la vendange, pas le goût sucré du vin : un Kabinett ou un Spätlese peut être sec.</dd>
+<dt>Grosses Gewächs</dt><dd>GG : vin sec issu des meilleurs vignobles, selon le classement privé d'une association de producteurs (VDP).</dd>
+</dl>
+</article>
+<article class="reg" data-zone="eu" id="mosel">
+<header><h3>Mosel</h3><span class="cl cont">Continental frais</span></header>
+<dl>
+<dt>Situation</dt><dd>Vallée sinueuse de la Moselle et de ses affluents Sarre et Ruwer.</dd>
+<dt>Climat</dt><dd>Frais, à la limite de la maturité ; la rivière modère et réfléchit la lumière. Sarre et Ruwer encore plus fraîches.</dd>
+<dt>Sols</dt><dd>Ardoise (schiste bleu ou rouge) : retient la chaleur et la restitue la nuit, drainage excellent.</dd>
+<dt>Relief</dt><dd>Parmi les pentes les plus raides du monde, orientées sud près de la rivière. Travail manuel, coûts élevés, vignes souvent sur échalas.</dd>
+<dt>Style</dt><dd>Riesling au corps léger, intensité moyenne, acidité élevée, souvent avec du sucre résiduel qui l'équilibre ; fleurs, pomme, citron ; alcool faible.</dd>
+</dl>
+<h4>Villages</h4>
+<ul class="aoc">
+<li><b>Bernkastel, Piesport, Wehlen</b> — villages réputés de la Moselle moyenne : Riesling de pente sur ardoise.</li>
+</ul>
+</article>
+<article class="reg" data-zone="eu" id="rheingau">
+<header><h3>Rheingau</h3><span class="cl cont">Continental</span></header>
+<dl>
+<dt>Situation</dt><dd>Le Rhin coule d'est en ouest sur ~30 km : coteaux exposés plein sud sur la rive droite. Le massif du Taunus au nord coupe les vents froids. Le fleuve, très large, réfléchit la lumière.</dd>
+<dt>Sols</dt><dd>Variés : ardoise, quartzite, loess, marnes.</dd>
+<dt>Cépages</dt><dd>Riesling (~80 %), Spätburgunder.</dd>
+<dt>Style</dt><dd>Riesling au corps plus puissant et plus mûr qu'en Moselle (pêche, agrumes), plus souvent sec.</dd>
+</dl>
+<h4>Villages</h4>
+<ul class="aoc">
+<li><b>Johannisberg, Rüdesheim</b> — villages réputés du Rheingau : Riesling de coteaux exposés plein sud.</li>
+</ul>
+</article>
+<article class="reg" data-zone="eu" id="nahe-rheinhessen">
+<header><h3>Nahe et Rheinhessen</h3><span class="cl cont">Continental</span></header>
+<h4>Régions (Anbaugebiete)</h4>
+<ul class="aoc">
+<li><b>Nahe</b> — affluent du Rhin, sols très variés (volcaniques, ardoise, grès) : Riesling à mi-chemin entre Moselle et Rheingau.</li>
+<li><b>Rheinhessen</b> — plus grande région, collines douces, polyculture. Volume (Müller-Thurgau, Dornfelder, Silvaner), mais aussi des Riesling secs de qualité sur les meilleurs coteaux.</li>
+</ul>
+<h4>Villages</h4>
+<ul class="aoc">
+<li><b>Schlossböckelheim, Nierstein</b> — villages réputés : Schlossböckelheim (Nahe), Nierstein (Rheinhessen, Riesling secs).</li>
+</ul>
+</article>
+<article class="reg" data-zone="eu" id="pfalz">
+<header><h3>Pfalz (Palatinat)</h3><span class="cl cont">Continental chaud et sec</span></header>
+<dl>
+<dt>Situation</dt><dd>Prolongement nord de l'Alsace, à l'abri de la Haardt (suite des Vosges).</dd>
+<dt>Climat</dt><dd>Même ombre pluviométrique qu'en Alsace : ensoleillé, chaud, sec.</dd>
+<dt>Cépages</dt><dd>Riesling, Spätburgunder, Dornfelder.</dd>
+<dt>Style</dt><dd>Riesling plus riche, souvent sec.</dd>
+</dl>
+<h4>Villages</h4>
+<ul class="aoc">
+<li><b>Forst, Deidesheim</b> — villages réputés du Pfalz : Riesling riches, souvent secs.</li>
+</ul>
+</article>
+<article class="reg" data-zone="eu" id="baden-franken">
+<header><h3>Baden, Franken et Ahr</h3><span class="cl cont">Continental</span></header>
+<h4>Régions (Anbaugebiete)</h4>
+<ul class="aoc">
+<li><b>Baden</b> — la plus méridionale et la plus chaude. Spätburgunder au corps puissant, souvent élevé en fût ; vins secs.</li>
+<li><b>Franken</b> — sur le Main, plus continental ; calcaire coquillier (Muschelkalk). Silvaner sec, notes de terre ; Müller-Thurgau.</li>
+<li><b>Ahr</b> — petite vallée au sud de Bonn, l'une des régions de vin rouge les plus au nord (~50,5° N).<br/>Pentes raides d'ardoise, qui stockent la chaleur.<br/>Spätburgunder (pinot noir) majoritaire : rouges au corps léger à moyen, acidité élevée, fruits rouges (cerise rouge, framboise).</li>
+</ul>
+</article>
+</section>
+<section class="country" data-name="Autriche" data-zone="eu" id="autriche">
+<h2>Autriche <span class="zone">Europe</span></h2>
+<article class="reg" data-zone="eu" id="autriche-general">
+<header><h3>Autriche</h3><span class="cl cont">Continental</span></header>
+<dl>
+<dt>Situation</dt><dd>Est du pays, 4 régions viticoles : Niederösterreich (Basse-Autriche, le long du Danube), Burgenland (frontière hongroise, autour du lac de Neusiedl), Steiermark (Styrie, au sud), Wien (Vienne).</dd>
+<dt>Climat</dt><dd>Continental : étés chauds, hivers froids, pluies faibles (irrigation parfois). Dans la Wachau, l'air froid descend la nuit de la forêt de Bohême et l'air chaud pannonien arrive de l'est le jour : grandes amplitudes, arômes préservés. Burgenland : climat pannonien chaud ; le lac de Neusiedl, peu profond, crée des brumes qui favorisent le botrytis.</dd>
+<dt>Sols</dt><dd>Wachau : gneiss et granite en terrasses raides (Riesling), loess en bas de pente (Grüner Veltliner).</dd>
+<dt>Cépages</dt><dd>Grüner Veltliner (le plus planté), Riesling, Welschriesling (liquoreux du Burgenland). Rouges : Zweigelt (le plus planté), Blaufränkisch, Saint-Laurent.</dd>
+<dt>Classification</dt><dd>DAC : appellations régionales définies par un style typique (ex. Wachau DAC, Weinviertel DAC). Prädikats proches de l'Allemagne.</dd>
+<dt>Chai</dt><dd>Surtout des vins secs ; inox ou grands fûts neutres pour les blancs ; Blaufränkisch souvent en fût.</dd>
+<dt>Style</dt><dd>Grüner Veltliner : sec, corps léger à puissant, acidité élevée, poivre blanc, herbe coupée, pomme, citron. Riesling sec plus ample qu'en Moselle. Blaufränkisch : acidité élevée, cerise noire, poivre noir.</dd>
+</dl>
+<h4>Niederösterreich (Basse-Autriche)</h4>
+<ul class="aoc">
+<li><b>Wachau</b> — terrasses raides sur le Danube : Grüner Veltliner et Riesling secs, de garde.</li>
+<li><b>Weinviertel</b> — la plus grande zone, au nord-est : Grüner Veltliner poivré, frais, prix accessibles.</li>
+</ul>
+<h4>Burgenland</h4>
+<ul class="aoc">
+<li><b>Burgenland</b> — à l'est, climat pannonien plus chaud : rouges de Blaufränkisch et Zweigelt ; liquoreux botrytisés (Welschriesling) autour du lac de Neusiedl.</li>
+</ul>
+<h4>Autres régions</h4>
+<ul class="aoc">
+<li><b>Steiermark (Styrie)</b> — au sud : Sauvignon blanc à l'acidité élevée.</li>
+<li><b>Wien (Vienne)</b> — vignobles dans la capitale : surtout des blancs.</li>
+</ul>
+</article>
+</section>
+<section class="country" data-name="Hongrie" data-zone="eu" id="hongrie">
+<h2>Hongrie <span class="zone">Europe</span></h2>
+<article class="reg" data-zone="eu" id="tokaj">
+<header><h3>Tokaj</h3><span class="cl cont">Continental</span></header>
+<dl>
+<dt>Situation</dt><dd>Nord-est de la Hongrie, contreforts des monts Zemplén, au confluent du Bodrog et de la Tisza.</dd>
+<dt>Climat</dt><dd>Continental, automnes longs et chauds ; les rivières créent des brumes matinales qui favorisent le botrytis.</dd>
+<dt>Sols</dt><dd>Volcaniques (argiles volcaniques), loess.</dd>
+<dt>Cépages</dt><dd>Furmint (acidité élevée, très sensible au botrytis), Hárslevelű (parfum), Sárga muskotály (Muscat blanc à petits grains).</dd>
+<dt>Chai (Aszú)</dt><dd>Les baies botrytisées (aszú) sont cueillies une à une, réduites en pâte et mises à macérer de 12 à 60 heures dans un moût ou un vin de base, puis pressées. Fermentation lente, élevage d'au moins 18 mois en fût. Tokaji Aszú : au moins 120 g/L de sucre (anciennement 5 et 6 puttonyos).</dd>
+<dt>Style</dt><dd>Très doux, acidité élevée, abricot, marmelade d'orange, miel, gingembre ; garde très longue.</dd>
+</dl>
+<h4>Styles</h4>
+<ul class="aoc">
+<li><b>Tokaji Aszú</b> — baies aszú (botrytisées) macérées dans un moût ou un vin de base : très doux, acidité élevée, au moins 120 g/L de sucre (anciennement mesuré en puttonyos).</li>
+<li><b>Eszencia</b> — jus qui s'écoule seul des baies aszú : 450 g/L de sucre ou plus, fermente des années, alcool faible.</li>
+<li><b>Late Harvest</b> — vendange tardive, élevage court, plus léger.</li>
+<li><b>Furmint sec</b> — blancs secs à l'acidité élevée, pierres mouillées, en plein essor.</li>
+</ul>
+</article>
+</section>
+<section class="country" data-name="Grèce" data-zone="eu" id="grece">
+<h2>Grèce <span class="zone">Europe</span></h2>
+<p class="intro">Climat méditerranéen chaud ; ce sont l'altitude et la mer qui rafraîchissent. Force du pays : ses cépages autochtones.</p>
+<article class="reg" data-zone="eu" id="naoussa">
+<header><h3>Macédoine — Naoussa</h3><span class="cl cont">Continental tempéré</span><span class="cl alt">Altitude</span></header>
+<dl>
+<dt>Situation</dt><dd>Nord de la Grèce, versants du mont Vermio.</dd>
+<dt>Climat</dt><dd>Plus frais et plus continental que le reste du pays ; pluies plus abondantes.</dd>
+<dt>Cépage</dt><dd>Xinomavro.</dd>
+<dt>Style</dt><dd>Intensité pâle, couleur grenat qui devient vite tuilé, tannins puissants, acidité élevée ; fruits rouges, airelle séchée, herbes. Souvent comparé au Nebbiolo. Élevage en fût, bonne garde.</dd>
+</dl>
+</article>
+<article class="reg" data-zone="eu" id="nemea">
+<header><h3>Péloponnèse — Nemea</h3><span class="cl med">Méditerranéen</span><span class="cl alt">Altitude</span></header>
+<dl>
+<dt>Situation</dt><dd>Nord-est du Péloponnèse ; vignes entre 250 et 800 m, avec un style qui change selon l'altitude.</dd>
+<dt>Cépage</dt><dd>Agiorgitiko.</dd>
+<dt>Style</dt><dd>Couleur intense, tannins moyens, prune rouge, framboise ; du rosé et du rouge fruité jusqu'aux rouges de garde élevés en fût.</dd>
+</dl>
+</article>
+<article class="reg" data-zone="eu" id="santorin">
+<header><h3>Cyclades — Santorin</h3><span class="cl med">Méditerranéen sec et venteux</span></header>
+<dl>
+<dt>Situation</dt><dd>Île volcanique des Cyclades, mer Égée.</dd>
+<dt>Climat</dt><dd>Chaud, très sec (pluies quasi absentes en été), vents violents. Les vignes vivent de la rosée et de l'humidité marine nocturne.</dd>
+<dt>Sols</dt><dd>Cendres volcaniques, pierre ponce, sans argile : le phylloxéra n'y survit pas, les vignes sont franches de pied et très anciennes (systèmes racinaires de plusieurs siècles).</dd>
+<dt>Vigne</dt><dd>Taille en corbeille (kouloura) : les sarments sont tressés en panier au ras du sol, pour protéger les raisins du vent et du soleil et garder l'humidité. Rendements très faibles.</dd>
+<dt>Cépage</dt><dd>Assyrtiko (garde son acidité même en climat chaud).</dd>
+<dt>Style</dt><dd>Sec, acidité élevée, moyen à fort en alcool, citron, pierres mouillées ; parfois élevé en fût.</dd>
+</dl>
+</article>
+</section>
+<section class="country" data-name="Italie" data-zone="eu" id="italie">
+<h2>Italie <span class="zone">Europe</span></h2>
+<p class="intro">Des Alpes à la Sicile : les montagnes (Alpes, Apennins) et la mer modèrent un climat globalement chaud. Hiérarchie : DOCG → DOC → IGT → Vino. Mentions : Classico (zone historique), Superiore (plus d'alcool ou de vieillissement), Riserva (vieillissement plus long).</p>
+<article class="reg" data-zone="eu" id="trentin-haut-adige">
+<header><h3>Italie du Nord — Trentin-Haut-Adige</h3><span class="cl cont">Alpin</span><span class="cl alt">Altitude</span></header>
+<dl>
+<dt>Situation</dt><dd>Vallée de l'Adige dans les Alpes : Haut-Adige (Südtirol, germanophone) au nord, Trentin au sud.</dd>
+<dt>Climat</dt><dd>Les Alpes protègent des vents froids du nord. Fonds de vallée chauds en été, nuits fraîches, grandes amplitudes. Vignes de 200 à 1 000 m : on choisit l'altitude selon le cépage.</dd>
+<dt>Vigne</dt><dd>Pergola trentina traditionnelle, de plus en plus remplacée par le palissage (Guyot). Coopératives très importantes.</dd>
+<dt>Cépages</dt><dd>Pinot grigio, Chardonnay, Sauvignon ; rouge : Pinot nero.</dd>
+<dt>Style</dt><dd>Blancs purs, frais, aromatiques, souvent en inox.</dd>
+</dl>
+<h4>Appellations</h4>
+<ul class="aoc"><li><b>Alto Adige</b> — vins de cépage, nom du cépage sur l'étiquette.</li></ul>
+</article>
+<article class="reg" data-zone="eu" id="frioul">
+<header><h3>Italie du Nord — Frioul-Vénétie Julienne</h3><span class="cl cont">Semi-continental</span><span class="cl mar">Influence adriatique</span></header>
+<dl>
+<dt>Situation</dt><dd>Nord-est, à la frontière slovène.</dd>
+<dt>Climat</dt><dd>Les Alpes au nord protègent du froid ; l'Adriatique au sud apporte douceur et brises.</dd>
+<dt>Sols</dt><dd>Collines : « ponca » (couches de marne et de grès) pour les meilleurs blancs. Plaine : graviers (Grave), volume.</dd>
+<dt>Cépages</dt><dd>Pinot grigio, Sauvignon, Chardonnay ; Merlot.</dd>
+<dt>Chai</dt><dd>Pionnier des blancs en inox à basse température (années 1970). Berceau des vins orange : blancs macérés sur leurs peaux, parfois en amphores.</dd>
+<dt>Style</dt><dd>Blancs secs, purs, aromatiques, texture ; vins orange avec des tannins, souvent oxydatifs.</dd>
+</dl>
+<h4>Appellations</h4>
+<ul class="aoc">
+<li><b>Collio, Friuli Colli Orientali</b> — collines de ponca, meilleurs blancs.</li>
+<li><b>Friuli Grave</b> — plaine, volume (Pinot grigio).</li>
+</ul>
+</article>
+<article class="reg" data-zone="eu" id="venetie">
+<header><h3>Italie du Nord — Vénétie</h3><span class="cl cont">Semi-continental</span></header>
+<dl>
+<dt>Situation</dt><dd>Nord-est, autour de Vérone et de Venise, entre le lac de Garde, les Alpes et l'Adriatique.</dd>
+<dt>Climat</dt><dd>Semi-continental ; le lac de Garde et les collines adoucissent.</dd>
+<dt>Spécificité</dt><dd>Appassimento : raisins mis à sécher plusieurs mois en grenier aéré (fruttaio), qui concentre sucres, arômes et tannins.</dd>
+</dl>
+<h4>Appellations</h4>
+<ul class="aoc">
+<li><b>Soave / Soave Classico</b> — Garganega (+ Trebbiano). Soave Classico : collines volcaniques et calcaires (meilleurs vins) ; le reste en plaine fertile (volume). Pergola veronese. Sec, corps moyen, poire, amande, citron.</li>
+<li><b>Valpolicella</b> — collines au nord de Vérone. Corvina. Corps léger, acidité élevée, cerise rouge, à boire jeune. Classico et Superiore pour les meilleurs.</li>
+<li><b>Valpolicella Ripasso</b> — le Valpolicella est « repassé » sur les marcs de l'Amarone : refermentation, plus de corps, d'alcool et de tannins.</li>
+<li><b>Amarone della Valpolicella</b> — raisins séchés 3 à 4 mois, fermentés jusqu'au sec : 15-16 % vol. (fort en alcool), corps puissant, cerise noire cuite, raisins secs, chocolat, élevage en fût.</li>
+<li><b>Recioto della Valpolicella</b> — même principe, fermentation arrêtée : rouge doux.</li>
+<li><b>Prosecco</b> — vaste zone de plaine (Vénétie et Frioul), Glera, méthode cuve close (Charmat) : pomme, poire, fleurs (acacia), peu d'autolyse, à boire jeune. Spumante (mousseux) ou Frizzante (perlant) ; Brut, Extra Dry (extra sec), Dry (sec).</li>
+<li><b>Conegliano Valdobbiadene Prosecco Superiore</b> — collines très raides, vendange manuelle, plus de finesse.</li>
+<li><b>Pinot Grigio delle Venezie</b> — volume, corps léger, intensité légère.</li>
+</ul>
+</article>
+<article class="reg" data-zone="eu" id="piemont">
+<header><h3>Italie du Nord — Piémont</h3><span class="cl cont">Continental</span></header>
+<dl>
+<dt>Situation</dt><dd>Nord-ouest, au pied des Alpes, entouré de montagnes sur trois côtés. Collines des Langhe (autour d'Alba), Monferrato (autour d'Asti).</dd>
+<dt>Climat</dt><dd>Continental : étés chauds, hivers froids, brouillard (nebbia) en automne, grêle. Les Alpes créent une ombre pluviométrique.</dd>
+<dt>Sols</dt><dd>Marnes calcaires (Barolo, Barbaresco).</dd>
+<dt>Cépages</dt><dd>Nebbiolo (débourre tôt, mûrit tard : il lui faut les meilleurs coteaux exposés sud), Barbera (le plus planté, acidité élevée, tannins faibles), Dolcetto (précoce, sites plus frais), Moscato bianco, Cortese.</dd>
+<dt>Style Nebbiolo</dt><dd>Intensité pâle, couleur grenat qui devient vite tuilé, tannins puissants, acidité élevée, fort en alcool ; rose, cerise rouge, goudron, réglisse ; très longue garde.</dd>
+</dl>
+<h4>Appellations</h4>
+<ul class="aoc">
+<li><b>Barolo</b> — 11 communes des Langhe. Selon les sols, vins plus parfumés (ouest) ou plus puissants et structurés (est). Au moins 38 mois dont 18 en bois (Riserva 62 mois). Traditionalistes : longues macérations, grands fûts anciens. Modernistes : macérations courtes, cuves rotatives, barriques neuves.</li>
+<li><b>Barbaresco</b> — même cépage que le Barolo (nebbiolo). Au nord-est d'Alba, plus près du Tanaro, plus bas et un peu plus chaud : le nebbiolo y mûrit plus tôt ; tannins un peu moins puissants, vins accessibles plus tôt. Au moins 26 mois dont 9 en bois.</li>
+<li><b>Barbera d'Asti</b> — acidité élevée, tannins faibles, cerise noire ; souvent en barriques (le bois apporte la structure tannique qui manque).</li>
+<li><b>Dolcetto d'Alba</b> — couleur intense, tannins moyens(+), acidité moyenne, à boire jeune.</li>
+<li><b>Gavi</b> — Cortese : blanc sec, corps léger, acidité élevée, citron.</li>
+<li><b>Asti</b> — Moscato bianco, méthode Asti : une seule fermentation en cuve close, arrêtée par le froid. Moscato d'Asti : perlant (1-2,5 bar), ~5,5 % vol. ; Asti : mousseux, ~7 %. Doux, raisin, pêche, fleurs.</li>
+</ul>
+<p class="exam">Expliquer pourquoi le Nebbiolo occupe les sites exposés sud (cycle long) et la différence traditionalistes/modernistes.</p>
+</article>
+<article class="reg" data-zone="eu" id="toscane">
+<header><h3>Italie centrale — Toscane</h3><span class="cl med">Méditerranéen</span><span class="cl alt">Collines</span></header>
+<dl>
+<dt>Situation</dt><dd>Centre-ouest, entre la côte tyrrhénienne et les Apennins.</dd>
+<dt>Climat</dt><dd>Méditerranéen chaud ; l'altitude des collines (jusqu'à 500-600 m) apporte des nuits fraîches. Côte plus chaude mais rafraîchie par la mer.</dd>
+<dt>Sols</dt><dd>Galestro (schiste argileux friable) et alberese (calcaire) dans le Chianti Classico ; argiles et sables ailleurs.</dd>
+<dt>Cépages</dt><dd>Sangiovese (mûrit tard, peau fine, acidité élevée, tannins puissants ; cerise rouge, prune rouge, herbes), + internationaux (Cabernet, Merlot). Blancs : Trebbiano, Malvasia.</dd>
+<dt>Chai</dt><dd>Grands fûts anciens traditionnels ou barriques françaises (plus modernes).</dd>
+</dl>
+<h4>Appellations</h4>
+<ul class="aoc">
+<li><b>Chianti</b> — vaste zone, Sangiovese ≥ 70 % ; corps léger à moyen, fruité.</li>
+<li><b>Chianti Classico</b> — zone historique entre Florence et Sienne (coq noir), Sangiovese ≥ 80 %, cépages blancs interdits. Riserva : 24 mois d'élevage.</li>
+<li><b>Brunello di Montalcino</b> — au sud, plus chaud et plus sec (le mont Amiata protège des orages). 100 % Sangiovese. Mise en marché 5 ans après la récolte dont 2 en bois (Riserva 6 ans). Corps puissant, tannins puissants, garde.</li>
+<li><b>Vino Nobile di Montepulciano</b> — Sangiovese ≥ 70 %, 2 ans minimum.</li>
+<li><b>Bolgheri et IGT Toscana</b> — côte, influence marine, sols variés ; Cabernet Sauvignon, Merlot, Cabernet Franc en barriques : style bordelais très mûr. Nés dans les années 1970 hors des règles DOC.</li>
+</ul>
+</article>
+<article class="reg" data-zone="eu" id="italie-centre">
+<header><h3>Italie centrale — Ombrie, Latium, Marches, Abruzzes</h3><span class="cl med">Méditerranéen</span></header>
+<h4>Ombrie</h4><ul class="aoc">
+<li><b>Orvieto</b> — Grechetto, Trebbiano (Procanico) ; du sec au doux botrytisé.</li>
+</ul><h4>Latium</h4><ul class="aoc">
+<li><b>Frascati</b> — près de Rome : blanc sec léger, Malvasia et Trebbiano.</li>
+</ul><h4>Marches</h4><ul class="aoc">
+<li><b>Verdicchio dei Castelli di Jesi</b> — blanc sec, acidité élevée, amande, citron, texture.</li>
+</ul><h4>Abruzzes</h4><ul class="aoc">
+<li><b>Montepulciano d'Abruzzo</b> — cépage Montepulciano (aucun rapport avec la ville toscane) : couleur intense, tannins moyens, prune bleue, gros volumes (pergola abruzzese).</li>
+</ul>
+
+</article>
+<article class="reg" data-zone="eu" id="italie-sud">
+<header><h3>Italie du Sud — Campanie, Basilicate, Pouilles</h3><span class="cl med">Méditerranéen chaud</span><span class="cl alt">Altitude</span></header>
+<dl>
+<dt>Climat</dt><dd>Chaud et sec ; la qualité vient des collines et volcans (Campanie, Basilicate) qui apportent fraîcheur. Les Pouilles sont plates et très chaudes.</dd>
+</dl>
+<h4>Campanie</h4><ul class="aoc">
+<li><b>Taurasi</b> — Aglianico (mûrit très tard, tannins puissants, acidité élevée) dans les Apennins, 400-700 m, sols volcaniques. Au moins 3 ans d'élevage, longue garde.</li>
+<li><b>Fiano di Avellino</b> — blanc texturé, miel, noisette, vieillit bien.</li>
+<li><b>Greco di Tufo</b> — blanc, pêche, acidité élevée.</li>
+</ul><h4>Basilicate</h4><ul class="aoc">
+<li><b>Aglianico del Vulture</b> — Aglianico sur les pentes volcaniques du mont Vulture.</li>
+</ul><h4>Pouilles</h4><ul class="aoc">
+<li><b>Primitivo</b> — Primitivo (= Zinfandel) : maturité irrégulière, vins forts en alcool, fruits noirs cuits, parfois sucre résiduel.</li>
+<li><b>Salice Salentino</b> — Negroamaro : prune bleue, cerise noire, légère amertume. Gobelet (alberello) traditionnel, palissage moderne, gros volumes.</li>
+</ul>
+
+</article>
+<article class="reg" data-zone="eu" id="sicile">
+<header><h3>Italie du Sud — Sicile</h3><span class="cl med">Méditerranéen chaud</span><span class="cl alt">Etna en altitude</span></header>
+<dl>
+<dt>Climat</dt><dd>Chaud, sec, venteux : peu de maladies, bio facile. Fraîcheur en altitude (Etna).</dd>
+<dt>Cépages</dt><dd>Nero d'Avola ; internationaux.</dd>
+</dl>
+<h4>Appellations</h4>
+<ul class="aoc">
+<li><b>Etna</b> — volcan actif, vignes de 400 à plus de 1 000 m, sols volcaniques sableux, nombreuses vieilles vignes franches de pied en gobelet : rouges et blancs à l'acidité élevée.</li>
+<li><b>Sicilia, Terre Siciliane</b> — Nero d'Avola (prune bleue, cerise noire, tannins moyens) et vins de cépage.</li>
+</ul>
+</article>
+</section>
+<section class="country" data-name="Espagne" data-zone="eu" id="espagne">
+<h2>Espagne <span class="zone">Europe</span></h2>
+<p class="intro">Trois influences : Atlantique au nord-ouest (vert, humide), plateau central de la Meseta (600-900 m, continental chaud et sec), Méditerranée à l'est. Hiérarchie : Vino de Pago, DOCa (Rioja, Priorat), DO, Vino de la Tierra. Mentions de vieillissement des rouges (règle générale) : Joven ; Crianza 24 mois dont 6 en fût ; Reserva 36 mois dont 12 en fût ; Gran Reserva 60 mois dont 18 en fût. En Rioja et Ribera : Crianza 12 mois en fût, Reserva 12, Gran Reserva 24 en fût.</p>
+
+
+
+
+
+
+
+
+
+
+
+<article class="reg" data-zone="eu" id="rioja">
+<header><h3>Haut-Èbre — Rioja</h3><span class="cl cont">Continental</span><span class="cl mar">Océanique à l'ouest</span><span class="cl med">Méditerranéen à l'est</span></header>
+<dl>
+<dt>Situation</dt><dd>Nord, région du Haut-Èbre. La Sierra de Cantabria au nord protège des vents froids et humides de l'Atlantique.</dd>
+<dt>Cépages</dt><dd>Tempranillo (précoce, acidité moyenne, tannins moyens, fraise, cerise rouge), Garnacha (corps, alcool), Graciano (acidité, arômes), Mazuelo (Carignan, acidité, couleur). Blanc : Viura (Macabeo).</dd>
+<dt>Chai</dt><dd>Style traditionnel : assemblage de zones, longs élevages en barriques de chêne américain (vanille, noix de coco, aneth), notes d'évolution (cuir, figue, tabac). Style moderne : chêne français, plus de fruit, plus de couleur, élevages plus courts. Blancs traditionnels oxydatifs longuement élevés.</dd>
+<dt>Style</dt><dd>Rouges au corps moyen à puissant ; jeunes : fraise, cerise rouge ; Gran Reserva : couleur grenat à tuilé, cuir, champignon, figue, pruneau, tannins moyens.</dd>
+</dl>
+</article>
+
+<article class="reg" data-zone="eu" id="navarre-aragon">
+<header><h3>Haut-Èbre — Navarra et Aragon</h3><span class="cl cont">Continental</span></header>
+<h4>Navarra</h4><ul class="aoc">
+<li><b>Navarra</b> — au nord-est de la Rioja, plus frais au nord (Pyrénées). Historiquement rosados de Garnacha, aujourd'hui surtout rouges de Tempranillo et cépages internationaux.</li>
+</ul><h4>Aragon</h4><ul class="aoc">
+<li><b>Calatayud, Cariñena</b> — Garnacha de vieilles vignes en altitude, climat continental : rouges mûrs, fruités, forts en alcool, très bon rapport qualité-prix.</li>
+</ul>
+
+</article>
+
+<article class="reg" data-zone="eu" id="penedes-cava">
+<header><h3>Catalogne — Penedès et Cava</h3><span class="cl med">Méditerranéen</span></header>
+<dl>
+<dt>Situation</dt><dd>Catalogne, entre Barcelone et Tarragone ; l'essentiel du Cava vient du Penedès, mais la DO Cava couvre plusieurs régions d'Espagne.</dd>
+<dt>Cépages</dt><dd>Macabeo (fruit, neutre), Xarel·lo (corps, acidité), Parellada (floral, fraîcheur, plantée en altitude) ; aussi Chardonnay, Pinot noir.</dd>
+<dt>Chai</dt><dd>Méthode traditionnelle ; au moins 9 mois sur lies ; Reserva : 18 mois ; Gran Reserva : 30 mois. Les gyropalettes (remuage automatisé) sont nées ici.</dd>
+<dt>Style</dt><dd>Moins d'autolyse que le Champagne (climat plus chaud, cépages neutres) : pomme, citron, notes de terre ; versions Gran Reserva plus complexes.</dd>
+</dl>
+<h4>Appellations</h4>
+<ul class="aoc"><li><b>Penedès</b> — vins tranquilles (Xarel·lo, internationaux).</li></ul>
+</article>
+
+<article class="reg" data-zone="eu" id="priorat">
+<header><h3>Catalogne — Priorat</h3><span class="cl med">Méditerranéen</span><span class="cl alt">Montagne</span></header>
+<dl>
+<dt>Situation</dt><dd>Catalogne, arrière-pays de Tarragone ; relief montagneux, isolé.</dd>
+<dt>Climat</dt><dd>Méditerranéen chaud et sec ; l'altitude rafraîchit les nuits.</dd>
+<dt>Sols</dt><dd>Schiste ardoisé, très pauvre et drainant ; racines profondes, rendements très faibles.</dd>
+<dt>Relief</dt><dd>Terrasses et pentes très raides, travail manuel.</dd>
+<dt>Cépages</dt><dd>Garnacha et Cariñena (vieilles vignes), + Cabernet Sauvignon, Syrah, Merlot.</dd>
+<dt>Chai</dt><dd>Renaissance à la fin des années 1980, élevages en chêne français neuf.</dd>
+<dt>Style</dt><dd>Rouges d'intensité prononcée, forts en alcool, tannins puissants, fruits noirs, réglisse ; garde.</dd>
+</dl>
+</article>
+
+<article class="reg" data-zone="eu" id="ribera">
+<header><h3>Vallée du Duero — Ribera del Duero</h3><span class="cl cont">Continental extrême</span><span class="cl alt">Plateau 750-850 m</span></header>
+<dl>
+<dt>Situation</dt><dd>Castilla y León, sur le plateau de la Meseta, le long du Duero.</dd>
+<dt>Climat</dt><dd>Étés chauds, nuits très fraîches (grandes amplitudes : fraîcheur et couleur), hivers froids, gel de printemps et d'automne.</dd>
+<dt>Sols</dt><dd>Calcaire, argile, sables.</dd>
+<dt>Cépages</dt><dd>Tempranillo ≥ 75 %, + Cabernet Sauvignon, Merlot, Malbec.</dd>
+<dt>Style</dt><dd>Rouges de couleur intense, corps puissant, tannins puissants, fruits noirs, souvent élevés en fût (français ou américain) ; plus concentrés que la Rioja.</dd>
+</dl>
+</article>
+
+<article class="reg" data-zone="eu" id="toro-rueda">
+<header><h3>Vallée du Duero — Toro et Rueda</h3><span class="cl cont">Continental</span><span class="cl alt">Plateau</span></header>
+<h4>Appellations</h4>
+<ul class="aoc">
+<li><b>Toro</b> — plus bas et plus chaud que Ribera, sols sableux (vignes franches de pied). Tempranillo : rouges au corps puissant, forts en alcool, tannins puissants.</li>
+<li><b>Rueda</b> — plateau à 700-800 m. Verdejo : herbe coupée, fenouil, pamplemousse, amande ; aussi Sauvignon. Vendange mécanique de nuit, protection contre l'oxydation, inox ; quelques cuvées sur lies ou en fût.</li>
+</ul>
+</article>
+
+<article class="reg" data-zone="eu" id="rias-baixas">
+<header><h3>Nord-Ouest — Rías Baixas (Galice)</h3><span class="cl mar">Océanique</span></header>
+<dl>
+<dt>Situation</dt><dd>Côte atlantique de Galice, au nord du Portugal.</dd>
+<dt>Climat</dt><dd>Océanique frais et humide, pluies abondantes : forte pression des maladies.</dd>
+<dt>Sols</dt><dd>Granite sableux.</dd>
+<dt>Vigne</dt><dd>Pergolas hautes (parrales) sur piliers de granite : l'air circule sous les grappes, ce qui limite les maladies. Palissage de plus en plus courant.</dd>
+<dt>Cépage</dt><dd>Albariño (peau épaisse, résiste à l'humidité).</dd>
+<dt>Chai</dt><dd>Inox, parfois élevage sur lies ou FML partielle.</dd>
+<dt>Style</dt><dd>Sec, acidité élevée, pêche, pamplemousse, fleurs.</dd>
+</dl>
+</article>
+
+<article class="reg" data-zone="eu" id="bierzo">
+<header><h3>Nord-Ouest — Bierzo</h3><span class="cl mar">Transition océanique</span></header>
+<dl>
+<dt>Situation</dt><dd>Nord-ouest (León), entre la Galice océanique et la Castille continentale.</dd>
+<dt>Sols &amp; relief</dt><dd>Ardoise et schiste en pente ; vieilles vignes.</dd>
+<dt>Cépages</dt><dd>Mencía (rouge).</dd>
+<dt>Style</dt><dd>Mencía : fruits rouges, floral, acidité moyenne(+), tannins moyens.</dd>
+</dl>
+</article>
+
+<article class="reg" data-zone="eu" id="levante">
+<header><h3>Levant — Valencia, Jumilla, Yecla</h3><span class="cl med">Méditerranéen chaud</span></header>
+<dl>
+<dt>Cépages</dt><dd>Monastrell (Mourvèdre), Moscatel.</dd>
+<dt>Spécificité</dt><dd>Jumilla : beaucoup de vignes franches de pied sur sols sableux. Gros volumes, vins mûrs.</dd>
+<dt>Style</dt><dd>Monastrell : corps puissant, tannins puissants, fort en alcool, fruits noirs mûrs.</dd>
+</dl>
+</article>
+
+<article class="reg" data-zone="eu" id="la-mancha">
+<header><h3>Castille-La Manche — La Mancha et Valdepeñas</h3><span class="cl cont">Continental chaud et sec</span></header>
+<dl>
+<dt>Situation</dt><dd>Plateau central (Meseta), ~600-700 m ; l'une des plus grandes zones viticoles du monde.</dd>
+<dt>Climat</dt><dd>Étés très chauds, hivers froids, très peu de pluie.</dd>
+<dt>Vigne</dt><dd>Gobelets bas, plantés espacés à cause de la sécheresse. Irrigation autorisée depuis 1996 : palissage et nouveaux cépages se développent.</dd>
+<dt>Cépages</dt><dd>Airén (blanc neutre, volume, brandy), Tempranillo (appelé Cencibel), internationaux.</dd>
+<dt>Style</dt><dd>Vins de volume, fruités, bon rapport qualité-prix.</dd>
+</dl>
+</article>
+
+<article class="reg" data-zone="eu" id="xeres">
+<header><h3>Andalousie — Xérès / Jerez (Sherry)</h3><span class="cl med">Méditerranéen chaud</span><span class="cl mar">Brises océaniques</span></header>
+<dl>
+<dt>Situation</dt><dd>Andalousie : triangle Jerez de la Frontera, El Puerto de Santa María, Sanlúcar de Barrameda.</dd>
+<dt>Climat</dt><dd>Chaud, très sec en été. Vents : Poniente (humide, venu de l'Atlantique) et Levante (chaud et sec, de l'est).</dd>
+<dt>Sols</dt><dd>Albariza : sol blanc crayeux qui stocke la pluie d'hiver et la restitue en été, et réfléchit la lumière. Aussi barros (argile) et arenas (sable).</dd>
+<dt>Cépages</dt><dd>Palomino (base de presque tous les styles), Pedro Ximénez et Moscatel (séchés au soleil, « asoleo », pour les vins doux).</dd>
+<dt>Techniques</dt><dd><ol class="steps">
+<li><b>Vin de base</b> : palomino pressé et fermenté sec (~11-12 % vol.), neutre.</li>
+<li><b>Classement</b> : les vins les plus fins iront sous flor, les plus structurés en élevage oxydatif.</li>
+<li><b>Mutage</b> : 15-15,5 % vol. → la flor peut vivre ; 17 % vol. → la flor meurt.</li>
+<li><b>Élevage</b> <span class="tk bio">Biologique</span> sous voile de flor : il protège de l'oxygène, consomme glycérol et alcool, donne pomme, pain, amande. <span class="tk oxy">Oxydatif</span> sans flor : le vin s'oxyde lentement → noix, caramel.</li>
+<li><b>Sobretabla, puis solera et criaderas</b> : on soutire une partie de la rangée la plus vieille et on la complète avec la suivante → style constant, sans millésime.</li>
+<li><b>Vins doux</b> <span class="tk sec">Raisins séchés</span> : pedro ximénez et moscatel séchés au soleil.</li>
+</ol></dd>
+</dl>
+<h4>Styles</h4>
+<ul class="aoc">
+<li><b>Fino</b> — <span class="tk bio">Biologique</span> <span class="col" style="--wc:#EADB8A">jaune citron</span> intensité pâle, sec, corps léger, amande, pâte à pain, ~15 % vol.</li>
+<li><b>Manzanilla</b> — <span class="tk bio">Biologique</span> <span class="col" style="--wc:#EADB8A">jaune citron</span> fino de Sanlúcar : l'humidité côtière épaissit la flor → plus léger, plus frais.</li>
+<li><b>Amontillado</b> — <span class="tk bio">Biologique</span> → <span class="tk oxy">Oxydatif</span> <span class="col" style="--wc:#B9772A">ambré</span> la flor meurt (ou le vin est remuté à 17 %), puis il s'oxyde : sec, amande et noisette.</li>
+<li><b>Palo Cortado</b> — <span class="tk bio">Biologique</span> → <span class="tk oxy">Oxydatif</span> <span class="col" style="--wc:#B9772A">ambré</span> rare : nez d'amontillado, corps d'oloroso.</li>
+<li><b>Oloroso</b> — <span class="tk oxy">Oxydatif</span> <span class="col" style="--wc:#5C3418">brun</span> sec, corps puissant, noix, caramel, toffee.</li>
+<li><b>Pedro Ximénez (PX)</b> — <span class="tk sec">Raisins séchés</span> <span class="tk oxy">Oxydatif</span> <span class="col" style="--wc:#5C3418">brun</span> très doux, raisins secs, figue, caramel.</li>
+</ul>
+</article>
+
+</section>
+<section class="country" data-name="Portugal" data-zone="eu" id="portugal">
+<h2>Portugal <span class="zone">Europe</span></h2>
+<p class="intro">Très riche en cépages autochtones. Hiérarchie : DOP (DOC) → IGP (Vinho Regional) → Vinho.</p>
+<article class="reg" data-zone="eu" id="vinho-verde">
+<header><h3>Vinho Verde</h3><span class="cl mar">Océanique</span></header>
+<dl>
+<dt>Situation</dt><dd>Nord-ouest (Minho), entre le fleuve Minho et le Douro.</dd>
+<dt>Climat</dt><dd>Océanique, très pluvieux (plus de 1 200 mm), doux.</dd>
+<dt>Sols</dt><dd>Granite, fertile.</dd>
+<dt>Vigne</dt><dd>Historiquement conduites très hautes (pergolas, arbres) pour aérer contre l'humidité ; palissage moderne aujourd'hui.</dd>
+<dt>Cépages</dt><dd>Alvarinho, Loureiro (floral), Arinto.</dd>
+<dt>Chai</dt><dd>Inox, basse température ; souvent un peu de CO₂ ajouté (léger perlant) et un peu de sucre résiduel.</dd>
+<dt>Style</dt><dd>Blancs au corps léger, alcool faible, acidité élevée, citron, pomme. Alvarinho : plus de corps et d'alcool.</dd>
+</dl>
+</article>
+<article class="reg" data-zone="eu" id="douro">
+<header><h3>Douro — vins tranquilles</h3><span class="cl cont">Continental chaud</span></header>
+<dl>
+<dt>Situation</dt><dd>Vallée du Douro, à l'est de Porto, à l'abri des pluies atlantiques derrière la Serra do Marão.</dd>
+<dt>Sols</dt><dd>Schiste : la roche se fend verticalement, les racines descendent chercher l'eau en profondeur. Un peu de granite.</dd>
+<dt>Relief</dt><dd>Pentes très raides. Socalcos : anciennes terrasses étroites à murets de pierre. Patamares : terrasses en terre sans murets (années 1970), accès aux petits tracteurs. Vinha ao alto : rangs plantés dans le sens de la pente, quand elle est moins forte.</dd>
+<dt>Cépages</dt><dd>Touriga Nacional (arômes floraux, structure), Touriga Franca (le plus planté), Tinta Roriz (Tempranillo), Tinta Barroca, Tinto Cão ; vieilles vignes en complantation.</dd>
+<dt>Style</dt><dd>Rouges secs au corps puissant, fruits noirs, violette, tannins puissants, souvent élevés en fût.</dd>
+</dl>
+</article>
+<article class="reg" data-zone="eu" id="porto">
+<header><h3>Douro — Porto</h3><span class="cl cont">Continental chaud</span></header>
+<dl>
+<dt>Situation</dt><dd>Mêmes vignes que le Douro ; élevage traditionnel près de la côte, face à Porto (plus frais et humide), aujourd'hui aussi dans la vallée.</dd>
+<dt>Techniques</dt><dd><ol class="steps">
+<li><b>Extraction rapide</b> (2-3 jours de fermentation) : foulage au pied en lagares, lagares à pistons plongeurs, cuves d'autovinification.</li>
+<li><b>Mutage</b> à l'eau-de-vie de vin (~77 %) quand le moût est vers 6-8 % vol. → le vin garde beaucoup de sucre, 19-22 % vol.</li>
+<li><b>Élevage</b> <span class="tk red">Réductif</span> en grandes cuves ou grands fûts, peu d'oxygène → fruit et couleur gardés. <span class="tk oxy">Oxydatif</span> en pipas (~550-650 L) pendant des années → tuilé à brun, noix, caramel.</li>
+</ol></dd>
+<dt>Style</dt><dd>Rouge doux, fort en alcool (vin fortifié), fruits noirs, cassis, chocolat ; tannins puissants pour les Vintage.</dd>
+</dl>
+<h4>Styles</h4>
+<ul class="aoc">
+<li><b>Ruby</b> — <span class="tk red">Réductif</span> <span class="col" style="--wc:#8E1B2E">rubis</span> élevage court en grandes cuves, fruit. Reserve Ruby : meilleure qualité.</li>
+<li><b>LBV (Late Bottled Vintage)</b> — <span class="tk red">Réductif</span> <span class="col" style="--wc:#8E1B2E">rubis</span> un seul millésime, 4 à 6 ans en bois ; filtré (prêt à boire) ou non filtré.</li>
+<li><b>Vintage</b> — <span class="tk red">Réductif</span> <span class="col" style="--wc:#8E1B2E">rubis intense</span> millésime déclaré les grandes années, 2-3 ans en bois puis très longue garde en bouteille, dépôt (à décanter).</li>
+<li><b>Tawny</b> — <span class="tk oxy">Oxydatif</span> <span class="col" style="--wc:#A65A33">tuilé</span> Reserve Tawny (au moins 7 ans) ; Tawny avec indication d'âge (10, 20, 30, 40, 50 ans) : âge moyen de l'assemblage, pas un âge exact.</li>
+</ul>
+</article>
+<article class="reg" data-zone="eu" id="dao-bairrada">
+<header><h3>Dão et Bairrada</h3><span class="cl mar">Océanique</span></header>
+<h4>Appellations</h4>
+<ul class="aoc">
+<li><b>Dão</b> — plateau granitique au centre-nord, entouré de montagnes qui le protègent des pluies atlantiques et de la chaleur de l'intérieur. Touriga Nacional, Alfrocheiro, Jaen (Mencía), Tinta Roriz. Rouges au corps moyen, acidité moyenne(+), garde.</li>
+<li><b>Bairrada</b> — près de la côte, océanique, argiles calcaires. Baga (mûrit tard, tannins puissants, acidité élevée, sensible à la pourriture) : rouges austères de garde ; beaucoup de mousseux méthode traditionnelle.</li>
+</ul>
+</article>
+<article class="reg" data-zone="eu" id="alentejo">
+<header><h3>Alentejo, Lisboa, Tejo</h3><span class="cl med">Chaud et sec</span></header>
+<h4>Régions (DOC)</h4>
+<ul class="aoc">
+<li><b>Alentejo</b> — sud, plaines chaudes et sèches, grands domaines, irrigation. Aragonês (Tempranillo), Trincadeira, Alicante Bouschet (teinturier), Touriga Nacional, Syrah. Rouges mûrs, ronds, fruités.</li>
+<li><b>Lisboa</b> — gros volumes, souvent en Vinho Regional ; cépages locaux et internationaux.</li>
+</ul>
+</article>
+</section>
+<section class="country" data-name="États-Unis" data-zone="nm" id="usa">
+<h2>États-Unis <span class="zone">Nouveau Monde</span></h2>
+<p class="intro">AVA (American Viticultural Area) : zone purement géographique, sans règles de cépage ou de rendement ; 85 % des raisins doivent venir de l'AVA nommée. Mention d'un cépage : 75 % minimum (Oregon : 90 % pour la plupart des cépages).</p>
+<article class="reg" data-zone="nm" id="californie">
+<header><h3>Californie — vue d'ensemble</h3><span class="cl med">Méditerranéen</span><span class="cl alt">Brouillard côtier</span></header>
+<dl>
+<dt>Climat</dt><dd>Méditerranéen, chaud et sec en été. Le courant froid de Californie refroidit l'air côtier : un brouillard se forme et entre dans les vallées par les brèches de la chaîne côtière, ce qui rafraîchit fortement les zones proches de la côte. Plus on s'en éloigne, plus il fait chaud. Risques : sécheresse, feux de forêt (goût de fumée).</dd>
+<dt>Vigne</dt><dd>Irrigation courante ; mécanisation dans les zones de volume.</dd>
+<dt>Cépages</dt><dd>Cabernet Sauvignon, Chardonnay, Pinot noir, Zinfandel, Merlot, Sauvignon blanc (parfois appelé Fumé Blanc), Syrah et cépages rhodaniens.</dd>
+<dt>Style</dt><dd>Fruit mûr, vins souvent forts en alcool, bois neuf marqué dans le haut de gamme. Chardonnay : du style riche (FML, fût neuf, beurre, vanille) à un style plus frais aujourd'hui. Zinfandel : maturité irrégulière dans la grappe (raisins secs et verts) ; du White Zinfandel (rosé moelleux) au rouge puissant aux notes de confiture.</dd>
+</dl>
+</article>
+<article class="reg" data-zone="nm" id="napa">
+<header><h3>Californie — Napa Valley</h3><span class="cl med">Méditerranéen</span><span class="cl alt">Brouillard au sud</span></header>
+<dl>
+<dt>Situation</dt><dd>Au nord de San Francisco ; vallée d'environ 50 km entre les Mayacamas (ouest) et la chaîne de Vaca (est).</dd>
+<dt>Climat</dt><dd>Plus frais au sud (Carneros, influence de la baie de San Pablo), plus chaud au nord. Brouillard matinal, après-midi chauds.</dd>
+<dt>Sols</dt><dd>Très variés : alluvions au fond, cônes de déjection en pied de coteau (« benches », drainants), sols volcaniques en montagne.</dd>
+<dt>Cépages</dt><dd>Cabernet Sauvignon (roi), Merlot, Cabernet Franc, Chardonnay, Sauvignon blanc.</dd>
+<dt>Style</dt><dd>Cabernet au corps puissant, fort en alcool, fruits noirs très mûrs, tannins puissants mais mûrs, chêne français neuf ; prix très élevés (« cult wines »).</dd>
+</dl>
+<h4>AVA</h4>
+<ul class="aoc">
+<li><b>Los Carneros</b> — partagée avec Sonoma, fraîche et venteuse : Chardonnay, Pinot noir, mousseux.</li>
+<li><b>Stags Leap District</b> — Cabernet aux tannins moyens(+), plus souples.</li>
+<li><b>Oakville, Rutherford</b> — cœur du Cabernet sur les benches (« Rutherford dust »).</li>
+<li><b>Howell Mountain, Mount Veeder</b> — au-dessus de la couche de brouillard : plus de soleil mais plus frais la nuit, sols pauvres. Cabernets aux tannins plus puissants.</li>
+</ul>
+</article>
+<article class="reg" data-zone="nm" id="sonoma">
+<header><h3>Californie — Sonoma</h3><span class="cl med">Méditerranéen</span><span class="cl mar">Influence Pacifique</span></header>
+<dl>
+<dt>Situation</dt><dd>Entre Napa et le Pacifique ; plus vaste et plus varié que Napa.</dd>
+<dt>Climat</dt><dd>Très frais sur la côte et dans les zones atteintes par le brouillard (vallée de la Russian River) ; chaud à l'intérieur.</dd>
+</dl>
+<h4>AVA</h4>
+<ul class="aoc">
+<li><b>Sonoma Coast</b> — très fraîche : Pinot noir, Chardonnay tendus.</li>
+<li><b>Russian River Valley</b> — brouillard matinal : Pinot noir (cerise rouge, framboise), Chardonnay riche mais frais.</li>
+<li><b>Alexander Valley</b> — intérieur nord, chaud : Cabernet Sauvignon, Merlot.</li>
+<li><b>Dry Creek Valley</b> — Zinfandel, Sauvignon blanc.</li>
+</ul>
+</article>
+<article class="reg" data-zone="nm" id="californie-autres">
+<header><h3>Californie — Mendocino, Central Coast, Central Valley</h3><span class="cl med">Méditerranéen</span><span class="cl alt">Vallées transversales</span></header>
+<h4>North Coast</h4><ul class="aoc">
+<li><b>Mendocino (Anderson Valley)</b> — nord, frais : mousseux, Pinot noir, Gewurztraminer.</li>
+</ul><h4>Central Coast</h4><ul class="aoc">
+<li><b>Santa Cruz Mountains</b> — altitude au-dessus de la baie : Cabernet de garde, Pinot noir, Chardonnay.</li>
+<li><b>Monterey</b> — vents très froids venus de la baie de Monterey : Chardonnay, Pinot noir ; vastes vignobles mécanisés.</li>
+<li><b>Paso Robles</b> — chaud le jour, frais la nuit : cépages rhodaniens, Zinfandel, Cabernet.</li>
+<li><b>Santa Maria Valley (Santa Barbara)</b> — vallées orientées est-ouest, ouvertes sur le Pacifique : l'air froid y entre directement. Parmi les zones les plus fraîches de Californie : Pinot noir, Chardonnay, Syrah.</li>
+</ul><h4>Central Valley</h4><ul class="aoc">
+<li><b>Central Valley (San Joaquin)</b> — très chaude, plate, irriguée : environ 70 % des volumes de l'État, vins d'entrée de gamme. <b>Lodi</b> : brises du delta, vieilles vignes de Zinfandel.</li>
+</ul>
+
+</article>
+<article class="reg" data-zone="nm" id="oregon">
+<header><h3>Oregon — Willamette Valley</h3><span class="cl mar">Océanique tempéré</span></header>
+<dl>
+<dt>Situation</dt><dd>Nord-ouest des États-Unis ; vallée de la Willamette, au sud de Portland, à l'abri relatif de la chaîne côtière.</dd>
+<dt>Climat</dt><dd>Frais à modéré, pluies d'hiver, étés secs et ensoleillés. Pluie possible aux vendanges.</dd>
+<dt>Sols</dt><dd>Volcaniques, sédimentaires marins, loess.</dd>
+<dt>Cépages</dt><dd>Pinot noir (dominant), Pinot gris, Chardonnay.</dd>
+<dt>Style</dt><dd>Pinot noir corps léger à moyen, acidité élevée, fruits rouges, plus proche de la Bourgogne que de la Californie.</dd>
+</dl>
+</article>
+<article class="reg" data-zone="nm" id="washington">
+<header><h3>Washington — Columbia Valley</h3><span class="cl cont">Continental semi-désertique</span></header>
+<dl>
+<dt>Situation</dt><dd>À l'est de la chaîne des Cascades, qui bloque les pluies : moins de 200 mm par an. Latitude 46° N.</dd>
+<dt>Climat</dt><dd>Étés chauds et secs, très longues journées, grandes amplitudes (fruit mûr et acidité). Hivers très froids : le gel peut tuer les ceps.</dd>
+<dt>Vigne</dt><dd>Irrigation indispensable (fleuve Columbia). Sols sableux et loess : le phylloxéra ne s'y installe guère, beaucoup de vignes franches de pied.</dd>
+<dt>Cépages</dt><dd>Cabernet Sauvignon, Merlot, Syrah, Chardonnay, Riesling.</dd>
+<dt>Style</dt><dd>Fruit mûr avec une acidité moyenne(+) ; style entre Napa et Bordeaux.</dd>
+</dl>
+<h4>AVA</h4>
+<ul class="aoc">
+<li><b>Columbia Valley</b> — très vaste, englobe les autres.</li>
+<li><b>Yakima Valley</b> — la plus ancienne.</li>
+</ul>
+</article>
+<article class="reg" data-zone="nm" id="new-york">
+<header><h3>New York — Finger Lakes</h3><span class="cl cont">Continental frais</span></header>
+<dl>
+<dt>Situation</dt><dd>Lacs glaciaires très profonds au nord de l'État.</dd>
+<dt>Climat</dt><dd>Hivers très froids ; les lacs stockent la chaleur et limitent le gel en automne comme au printemps.</dd>
+<dt>Style</dt><dd>Riesling sec à doux, acidité élevée ; Cabernet Franc, Pinot noir ; vins de glace.</dd>
+</dl>
+</article>
+</section>
+<section class="country" data-name="Canada" data-zone="nm" id="canada">
+<h2>Canada <span class="zone">Nouveau Monde</span></h2>
+<article class="reg" data-zone="nm" id="ontario">
+<header><h3>Ontario — Niagara Peninsula</h3><span class="cl cont">Continental frais</span></header>
+<dl>
+<dt>Situation</dt><dd>Entre le lac Ontario et le lac Érié.</dd>
+<dt>Climat</dt><dd>Hivers très froids. Le lac Ontario adoucit le climat ; l'escarpement du Niagara fait circuler l'air (brises du lac) et limite le gel.</dd>
+<dt>Icewine</dt><dd>Raisins laissés sur la vigne jusqu'à ce qu'ils gèlent (au moins −8 °C), cueillis et pressés gelés : seul un jus très concentré s'écoule. Vidal (hybride à peau épaisse, garde son acidité), Riesling, Cabernet Franc. Très doux, acidité élevée, pêche, abricot, litchi.</dd>
+<dt>Vins secs</dt><dd>Chardonnay, Riesling, Pinot noir, Cabernet Franc. Certification VQA.</dd>
+</dl>
+</article>
+<article class="reg" data-zone="nm" id="okanagan">
+<header><h3>Colombie-Britannique — Okanagan Valley</h3><span class="cl cont">Continental semi-aride</span></header>
+<dl>
+<dt>Situation</dt><dd>Vallée intérieure de l'ouest canadien, 49-50° N, à l'abri des pluies du Pacifique.</dd>
+<dt>Climat</dt><dd>Semi-aride, longues journées d'été, irrigation. Le lac Okanagan modère les températures. Sud (Osoyoos) très chaud ; nord plus frais.</dd>
+<dt>Style</dt><dd>Au sud, rouges : Merlot, Cabernet, Syrah. Au nord, blancs aromatiques et Pinot noir.</dd>
+</dl>
+</article>
+</section>
+<section class="country" data-name="Chili" data-zone="nm" id="chili">
+<h2>Chili <span class="zone">Nouveau Monde</span></h2>
+<article class="reg" data-zone="nm" id="chili-general">
+<header><h3>Chili — vue d'ensemble</h3><span class="cl med">Méditerranéen</span><span class="cl mar">Courant de Humboldt</span></header>
+<dl>
+<dt>Situation</dt><dd>Pays de 1 300 km de vignobles du nord au sud, coincé entre les Andes et le Pacifique. Isolé par le désert d'Atacama, les Andes, l'océan et les glaces du sud : le phylloxéra n'y est jamais arrivé, les vignes sont presque toutes franches de pied.</dd>
+<dt>Climat</dt><dd>Méditerranéen. Le courant froid de Humboldt rafraîchit la côte (brises, brouillard) ; l'air froid descend des Andes la nuit. Risques : El Niño (années plus pluvieuses : floraison perturbée, maladies, pourriture) et La Niña (années plus sèches et plus fraîches : sécheresse). Les écarts est-ouest comptent plus que les écarts nord-sud, d'où les mentions Costa (côte, fraîche), Entre Cordilleras (vallée centrale, chaude), Andes (piémont, frais la nuit).</dd>
+<dt>Vigne</dt><dd>Irrigation par l'eau de fonte des Andes (canaux, goutte-à-goutte) ; sécheresse récente.</dd>
+<dt>Cépages</dt><dd>Cabernet Sauvignon (le plus planté), Carmenère (longtemps confondu avec le Merlot ; mûrit très tard, poivron vert et herbe coupée s'il n'est pas assez mûr, poivre noir, fruits noirs), Merlot, Syrah, Pinot noir, Chardonnay, Sauvignon blanc ; Carignan de vieilles vignes au sud.</dd>
+<dt>Style</dt><dd>Rouges mûrs, fruits noirs, tannins moyens, souvent menthe ou eucalyptus ; Sauvignon blanc à l'acidité élevée, agrumes et herbe coupée dans les zones côtières.</dd>
+</dl>
+<h4>Coquimbo</h4><ul class="aoc">
+<li><b>Elqui, Limarí</b> — nord, frais grâce à la côte (brouillard matinal). Limarí : rares sols calcaires, Chardonnay tendu.</li>
+</ul><h4>Aconcagua</h4><ul class="aoc">
+<li><b>Aconcagua Valley</b> — chaud, intérieur : Cabernet, Syrah.</li>
+<li><b>Casablanca Valley</b> — côtier, brouillard matinal, gel de printemps : Sauvignon blanc, Chardonnay, Pinot noir. Eau rare (puits).</li>
+<li><b>San Antonio (Leyda)</b> — encore plus près de la mer, plus frais : Sauvignon, Pinot noir.</li>
+</ul><h4>Vallée centrale</h4><ul class="aoc">
+<li><b>Maipo</b> — autour de Santiago : Cabernet élégant, cassis, menthe.</li>
+<li><b>Cachapoal, Colchagua</b> — rouges puissants (Carmenère, Syrah, Cabernet).</li>
+<li><b>Curicó</b> — polyvalent, volumes.</li>
+<li><b>Maule</b> — la plus grande ; vieilles vignes en gobelet non irriguées de Carignan.</li>
+</ul><h4>Sud</h4><ul class="aoc">
+<li><b>Itata, Bío-Bío, Malleco</b> — sud, plus frais et pluvieux : Cinsault, Muscat (Itata) ; Chardonnay, Pinot noir (Malleco).</li>
+</ul>
+
+<p class="exam">Les vallées vont des Andes vers la mer : expliquer comment brises côtières et air andin rafraîchissent un pays situé à des latitudes chaudes.</p>
+</article>
+</section>
+<section class="country" data-name="Argentine" data-zone="nm" id="argentine">
+<h2>Argentine <span class="zone">Nouveau Monde</span></h2>
+<article class="reg" data-zone="nm" id="argentine-general">
+<header><h3>Argentine — vue d'ensemble</h3><span class="cl cont">Continental désertique</span><span class="cl alt">Haute altitude</span></header>
+<dl>
+<dt>Situation</dt><dd>Au pied est des Andes, de Salta au nord à la Patagonie au sud.</dd>
+<dt>Climat</dt><dd>Continental, très sec (ombre pluviométrique des Andes), très ensoleillé. L'altitude compense la latitude basse : nuits fraîches, grandes amplitudes. Fort rayonnement UV : peaux plus épaisses, plus de couleur et de tannins. Risques : grêle (filets anti-grêle), vent chaud et sec au printemps, qui perturbe la floraison.</dd>
+<dt>Vigne</dt><dd>Irrigation indispensable (eau de fonte, autrefois par inondation, aujourd'hui goutte-à-goutte). Sols alluviaux sableux et pauvres : peu de phylloxéra, beaucoup de vignes franches. Treille haute (parral) pour le volume, palissage pour la qualité.</dd>
+<dt>Cépages</dt><dd>Malbec (emblème), Bonarda, Cabernet Sauvignon, Syrah ; Torrontés, Chardonnay.</dd>
+<dt>Style</dt><dd>Malbec : couleur violacé intense, corps puissant, tannins moyens(+) mûrs, mûre, prune bleue, violette ; souvent élevé en fût.</dd>
+</dl>
+<h4>Mendoza</h4><ul class="aoc">
+<li><b>Mendoza</b> — environ 70 % de la production.</li>
+<li><b>Luján de Cuyo</b> — zone historique (800-1 100 m), vieilles vignes de Malbec. <b>Maipú</b> — plus bas, plus chaud.</li>
+<li><b>Valle de Uco</b> — 900 à plus de 1 500 m, plus frais : Malbec plus floral (violette), à l'acidité plus élevée, Chardonnay, Pinot noir.</li>
+<li><b>Est de Mendoza</b> — chaud, plat, volumes.</li>
+</ul><h4>Autres provinces</h4><ul class="aoc">
+<li><b>Salta (Cafayate)</b> — parmi les vignes les plus hautes du monde (1 700 à plus de 3 000 m). Torrontés : intensité prononcée (rose, pêche, raisin), fort en alcool, parfois une légère amertume. Malbec d'intensité prononcée.</li>
+<li><b>La Rioja (argentine)</b> — Torrontés Riojano.</li>
+<li><b>San Juan</b> — plus chaud : Syrah, volumes.</li>
+<li><b>Patagonie</b> — plus au sud, basse altitude, frais et très venteux : Pinot noir, Malbec élégant, Merlot.</li>
+</ul>
+
+</article>
+</section>
+<section class="country" data-name="Afrique du Sud" data-zone="nm" id="afrique-du-sud">
+<h2>Afrique du Sud <span class="zone">Nouveau Monde</span></h2>
+<article class="reg" data-zone="nm" id="afrique-du-sud-general">
+<header><h3>Afrique du Sud — Western Cape</h3><span class="cl med">Méditerranéen</span><span class="cl mar">Courant de Benguela</span></header>
+<dl>
+<dt>Climat</dt><dd>Méditerranéen chaud. Le courant froid de Benguela (côte ouest) et les deux océans rafraîchissent. Un vent fort et sec du sud-est en été limite les maladies mais peut abîmer la vigne.</dd>
+<dt>Sols</dt><dd>Très anciens : granite (pentes), grès (Table Mountain), schiste.</dd>
+<dt>Vigne</dt><dd>Irrigation dans les zones intérieures ; culture sèche en gobelet dans le Swartland.</dd>
+<dt>Wine of Origin</dt><dd>Hiérarchie géographique : Geographical Unit → Region → District → Ward.</dd>
+<dt>Cépages</dt><dd>Chenin blanc (le plus planté, vieilles vignes ; du frais et fruité au riche et boisé), Colombard, Sauvignon blanc, Chardonnay. Rouges : Cabernet Sauvignon, Shiraz, Pinotage (croisement Pinot noir × Cinsault de 1925 : fruits rouges et noirs, notes fumées ou de banane ; les versions mal faites ont des notes de dissolvant), Merlot, Cinsault.</dd>
+<dt>Spécificités</dt><dd>Méthode Cap Classique (MCC) : mousseux méthode traditionnelle.</dd>
+</dl>
+<h4>Coastal Region</h4><ul class="aoc">
+<li><b>Stellenbosch</b> — montagnes et brises de False Bay ; granite en pente, sols plus sableux en bas. Cabernet, assemblages bordelais, Pinotage, Chenin.</li>
+<li><b>Paarl</b> — plus chauds, à l'intérieur : Shiraz, Chenin, Pinotage.</li>
+<li><b>Swartland</b> — chaud, sec, culture sans irrigation de vieux gobelets de Chenin, Grenache, Syrah ; jeune génération de vignerons à faible intervention, assemblages de style rhodanien.</li>
+<li><b>Durbanville, Constantia (Cape Town)</b> — frais, influence de l'océan : Sauvignon blanc.</li>
+</ul><h4>Cape South Coast</h4><ul class="aoc">
+<li><b>Elgin</b> — en altitude, frais (vergers de pommes) : Sauvignon, Chardonnay, Pinot noir.</li>
+<li><b>Walker Bay (Hemel-en-Aarde)</b> — Cape South Coast, océanique frais : Pinot noir et Chardonnay de style bourguignon.</li>
+<li><b>Elim</b> — près du cap des Aiguilles, très frais et venteux : Sauvignon blanc.</li>
+</ul><h4>Breede River Valley</h4><ul class="aoc">
+<li><b>Robertson</b> — Breede River Valley, chaud, sols calcaires, irrigué : Chardonnay, mousseux, Shiraz.</li>
+<li><b>Worcester</b> — chaud, irrigué : volumes, eaux-de-vie.</li>
+</ul>
+
+</article>
+</section>
+<section class="country" data-name="Australie" data-zone="nm" id="australie">
+<h2>Australie <span class="zone">Nouveau Monde</span></h2>
+<p class="intro">GI (Geographical Indication) : État → Zone → Région → Sous-région ; règle des 85 % pour la région, le cépage et le millésime. La GI multi-États South Eastern Australia sert aux vins de marque à gros volume. L'Australie-Méridionale n'a jamais eu de phylloxéra (quarantaine stricte) : vignes franches très anciennes.</p>
+<article class="reg" data-zone="nm" id="australie-general">
+<header><h3>Australie — vue d'ensemble</h3><span class="cl med">Chaud et sec</span><span class="cl alt">Zones fraîches côtières ou en altitude</span></header>
+<dl>
+<dt>Climat</dt><dd>Majoritairement chaud et sec : sécheresse, irrigation (bassin du Murray-Darling), feux de brousse (goût de fumée). Les régions fraîches doivent leur fraîcheur à l'altitude, à l'océan ou à la latitude.</dd>
+<dt>Techniques</dt><dd>Vendange mécanique de nuit, inox, contrôle des températures, levures sélectionnées, acidification courante en climat chaud ; adoption massive de la capsule à vis (Clare Valley, 2000). Assemblages entre régions fréquents.</dd>
+<dt>Cépages</dt><dd>Shiraz, Cabernet Sauvignon, Chardonnay, Riesling, Sémillon, Grenache, Pinot noir ; de plus en plus de cépages italiens et espagnols.</dd>
+</dl>
+</article>
+<article class="reg" data-zone="nm" id="barossa">
+<header><h3>Australie-Méridionale — Barossa Valley</h3><span class="cl med">Chaud et sec</span></header>
+<dl>
+<dt>Situation</dt><dd>Nord-est d'Adélaïde, Australie-Méridionale ; vallée large et assez plate.</dd>
+<dt>Climat</dt><dd>Chaud et sec ; irrigation souvent nécessaire.</dd>
+<dt>Vigne</dt><dd>Parmi les plus vieilles vignes de Shiraz et de Grenache au monde, franches de pied.</dd>
+<dt>Cépages</dt><dd>Shiraz, Grenache, Mourvèdre (assemblages GSM), Cabernet Sauvignon ; Sémillon.</dd>
+<dt>Style</dt><dd>Shiraz au corps puissant, fort en alcool, tannins moyens(+) mûrs, fruits noirs cuits, réglisse, chocolat ; élevage traditionnel en chêne américain (vanille, noix de coco), de plus en plus en chêne français.</dd>
+</dl>
+</article>
+<article class="reg" data-zone="nm" id="eden-clare">
+<header><h3>Australie-Méridionale — Eden Valley et Clare Valley</h3><span class="cl cont">Continental</span><span class="cl alt">Altitude</span></header>
+<h4>Régions (GI)</h4>
+<ul class="aoc">
+<li><b>Eden Valley</b> — collines à l'est de la Barossa (380-550 m), nettement plus fraîches. Riesling sec : citron vert, acidité élevée, évolue vers le pain grillé et le kérosène. Shiraz plus fin.</li>
+<li><b>Clare Valley</b> — plus au nord, continental : journées chaudes, nuits fraîches grâce à l'altitude (400-500 m) et aux brises de l'après-midi. Riesling sec citron vert. Aussi Shiraz et Cabernet.</li>
+</ul>
+</article>
+<article class="reg" data-zone="nm" id="mclaren-vale">
+<header><h3>Australie-Méridionale — McLaren Vale et Adelaide Hills</h3><span class="cl med">Méditerranéen</span><span class="cl alt">Brises / altitude</span></header>
+<h4>Régions (GI)</h4>
+<ul class="aoc">
+<li><b>McLaren Vale</b> — sud d'Adélaïde, brises du golfe Saint-Vincent. Shiraz (plus souple que la Barossa, chocolat, figue), Grenache de vieilles vignes, Cabernet ; Fiano, Tempranillo.</li>
+<li><b>Adelaide Hills</b> — monts Lofty, 400-600 m, frais : Sauvignon blanc, Chardonnay fin, Pinot noir, mousseux.</li>
+</ul>
+</article>
+<article class="reg" data-zone="nm" id="coonawarra">
+<header><h3>Australie-Méridionale — Coonawarra et Riverland</h3><span class="cl mar">Océanique frais</span></header>
+<dl>
+<dt>Situation</dt><dd>Sud-est de l'Australie-Méridionale, terrain plat.</dd>
+<dt>Climat</dt><dd>Frais : influence du Southern Ocean et de ses courants froids. Gel de printemps, pluie aux vendanges possible.</dd>
+<dt>Sols</dt><dd>La « terra rossa » : bande de ~15 km sur 2 km d'argile rouge sur calcaire, drainante, avec une nappe d'eau accessible. Sols plus sombres et moins bons autour.</dd>
+<dt>Cépage</dt><dd>Cabernet Sauvignon (emblème) ; Shiraz.</dd>
+<dt>Style</dt><dd>Cabernet aux tannins moyens(+), cassis, menthe, eucalyptus, acidité moyenne(+), garde.</dd>
+</dl>
+<h4>Régions (GI)</h4>
+<ul class="aoc"><li><b>Riverland</b> — Murray River, très chaud et irrigué : volumes.</li></ul>
+</article>
+<article class="reg" data-zone="nm" id="victoria">
+<header><h3>Victoria</h3><span class="cl mar">Océanique frais</span><span class="cl cont">Chaud au nord</span></header>
+<h4>Régions (GI)</h4>
+<ul class="aoc">
+<li><b>Yarra Valley</b> — près de Melbourne, frais, altitudes variées. Chardonnay de style moderne : vendange plus précoce, moins de bois neuf, FML partielle, parfois notes réductives de silex. Pinot noir, mousseux, Shiraz de climat frais.</li>
+<li><b>Mornington Peninsula</b> — presqu'île baignée par la mer, frais : Pinot noir, Chardonnay.</li>
+<li><b>Geelong</b> — frais et venteux : Pinot noir, Chardonnay, Shiraz.</li>
+<li><b>Heathcote</b> — chaud, sols rouges cambriens : Shiraz au corps puissant.</li>
+<li><b>Goulburn Valley</b> — Marsanne, Shiraz.</li>
+<li><b>Rutherglen</b> — nord-est, chaud et continental. Muscat de Rutherglen (Muscat à petits grains rouges) : raisins passerillés, mutés, élevés en solera dans des hangars très chauds, oxydatifs (noix, caramel, figue, café).</li>
+<li><b>Murray Darling</b> — chaud, irrigué : volumes.</li>
+</ul>
+</article>
+<article class="reg" data-zone="nm" id="nsw">
+<header><h3>Nouvelle-Galles du Sud</h3><span class="cl med">Subtropical humide</span></header>
+<h4>Régions (GI)</h4>
+<ul class="aoc">
+<li><b>Hunter Valley</b> — nord de Sydney, subtropical chaud et humide ; les nuages de l'après-midi modèrent la chaleur, mais pluies (parfois cyclones) aux vendanges et maladies. Sémillon emblématique : vendangé tôt, ~10-11 % vol., inox, sans bois ni FML ; jeune, léger, citron, acidité élevée ; après 5 à 10 ans en bouteille, notes de pain grillé, miel, noisette, sans avoir vu de fût. Shiraz corps moyen, notes de terre.</li>
+<li><b>Riverina</b> — irriguée, volumes ; Sémillon botrytisé liquoreux.</li>
+</ul>
+</article>
+<article class="reg" data-zone="nm" id="western-australia">
+<header><h3>Australie-Occidentale</h3><span class="cl mar">Océanique</span><span class="cl med">Méditerranéen</span></header>
+<h4>Régions (GI)</h4>
+<ul class="aoc">
+<li><b>Margaret River</b> — océan Indien sur trois côtés : climat méditerranéen très régulier. Risques : vents forts au printemps (floraison), oiseaux (filets), kangourous. Cabernet Sauvignon élégant, de style bordelais ; Chardonnay concentré et boisé ; assemblages Sémillon-Sauvignon.</li>
+<li><b>Great Southern</b> — plus au sud-est, plus frais, très vaste. Riesling, Shiraz au poivre noir, Cabernet.</li>
+</ul>
+</article>
+<article class="reg" data-zone="nm" id="tasmanie">
+<header><h3>Tasmanie</h3><span class="cl mar">Océanique frais</span></header>
+<dl>
+<dt>Situation</dt><dd>Île au sud du continent, 41-43° S.</dd>
+<dt>Climat</dt><dd>La région la plus fraîche d'Australie, longue saison de maturation.</dd>
+<dt>Style</dt><dd>Mousseux méthode traditionnelle (Chardonnay, Pinot noir) parmi les meilleurs du pays, souvent avec des raisins achetés par les grandes maisons du continent ; Pinot noir tranquille, Riesling, Chardonnay.</dd>
+</dl>
+</article>
+</section>
+<section class="country" data-name="Nouvelle-Zélande" data-zone="nm" id="nouvelle-zelande">
+<h2>Nouvelle-Zélande <span class="zone">Nouveau Monde</span></h2>
+<article class="reg" data-zone="nm" id="nz-general">
+<header><h3>Nouvelle-Zélande — vue d'ensemble</h3><span class="cl mar">Océanique</span></header>
+<dl>
+<dt>Situation</dt><dd>De 36° à 46° S ; aucun vignoble n'est à plus de 120 km de la mer.</dd>
+<dt>Climat</dt><dd>Océanique frais ; les Alpes du Sud créent une ombre pluviométrique sur la côte est de l'île du Sud. Fort ensoleillement et UV, saisons longues et fraîches, nuits froides : arômes d'intensité prononcée, acidité élevée. Risques : gel, vent, pluie d'automne (île du Nord).</dd>
+<dt>Cépages</dt><dd>Sauvignon blanc (environ 60 % du vignoble), Pinot noir, Chardonnay, Pinot gris, Riesling, Merlot, Syrah.</dd>
+<dt>Pratiques</dt><dd>Capsules à vis quasi généralisées ; programme de viticulture durable (SWNZ) très répandu.</dd>
+</dl>
+</article>
+<article class="reg" data-zone="nm" id="marlborough">
+<header><h3>Île du Sud — Marlborough</h3><span class="cl mar">Océanique</span></header>
+<dl>
+<dt>Situation</dt><dd>Nord-est de l'île du Sud.</dd>
+<dt>Climat</dt><dd>Très ensoleillé et sec (ombre des montagnes), nuits fraîches : grande amplitude, saison longue.</dd>
+<dt>Sols</dt><dd>Graviers et limons alluviaux ; argiles au sud.</dd>
+<dt>Chai</dt><dd>Vendange mécanique (souvent de nuit), transport rapide, inox à basse température, levures aromatiques, protection contre l'oxydation ; assemblage de parcelles différentes pour la complexité.</dd>
+<dt>Style</dt><dd>Sauvignon blanc d'intensité prononcée : acidité élevée, groseille à maquereau, fruit de la passion, agrumes, herbe coupée, poivron vert (pyrazines et thiols). Plus exubérant que Sancerre.</dd>
+</dl>
+</article>
+<article class="reg" data-zone="nm" id="central-otago">
+<header><h3>Île du Sud — Central Otago</h3><span class="cl cont">Continental</span><span class="cl alt">Altitude</span></header>
+<dl>
+<dt>Situation</dt><dd>La région viticole la plus au sud du monde (~45° S), à l'intérieur de l'île du Sud.</dd>
+<dt>Climat</dt><dd>Seul climat continental du pays : montagnes tout autour, très peu de pluie, étés courts, chauds et secs, hivers froids. Gel de printemps et d'automne (éoliennes, aspersion). Grande amplitude jour/nuit.</dd>
+<dt>Sols</dt><dd>Loess, graviers, schiste ; irrigation nécessaire.</dd>
+<dt>Cépage</dt><dd>Pinot noir (très majoritaire) ; Pinot gris, Riesling, Chardonnay.</dd>
+<dt>Style</dt><dd>Pinot noir d'intensité prononcée, couleur rubis plus intense, fruits rouges et noirs, épices, acidité élevée, tannins moyens(–).</dd>
+</dl>
+</article>
+<article class="reg" data-zone="nm" id="nz-autres">
+<header><h3>Nouvelle-Zélande — autres régions</h3><span class="cl mar">Océanique</span></header>
+<h4>Île du Nord</h4><ul class="aoc">
+<li><b>Auckland</b> — nord de l'île du Nord, chaud et humide : petite production.</li>
+<li><b>Gisborne</b> — côte est de l'île du Nord, chaud et humide : Chardonnay fruité, tropical, volumes.</li>
+<li><b>Hawke's Bay</b> — île du Nord, chaud et ensoleillé, protégée par les montagnes à l'ouest. Gimblett Gravels : anciens graviers de la rivière Ngaruroro, chauds et drainants. Merlot, Cabernet, Syrah poivrée ; Chardonnay.</li>
+<li><b>Wairarapa / Martinborough</b> — sud de l'île du Nord : frais, sec, très venteux (vents froids à la floraison, rendements faibles). Terrasses de graviers. Pinot noir concentré, Sauvignon.</li>
+</ul><h4>Île du Sud</h4><ul class="aoc">
+<li><b>Nelson</b> — ouest de Marlborough, plus humide : Sauvignon, cépages aromatiques, Pinot noir.</li>
+<li><b>Canterbury</b> — sec, collines qui protègent de l'océan, vent chaud nor'wester : Riesling, Pinot noir.</li>
+</ul>
+
+</article>
+</section>
+<p class="empty" hidden="" id="empty">Aucune fiche ne correspond à cette recherche.</p>
+<p class="note">Fiches rédigées d'après le programme du WSET Level 3 Award in Wines (régions de la spécification). Les règles d'appellation évoluent : vérifiez les chiffres précis (durées d'élevage, pourcentages) dans le guide d'étude officiel avant l'examen.</p>
+</main>
+</div>
+</div>
+<script>
+(function(){
+  var main=document.getElementById('main'), nav=document.getElementById('tocnav');
+  var sections=[].slice.call(main.querySelectorAll('section.country'));
+  var arts=[].slice.call(main.querySelectorAll('article.reg'));
+  var zoneNames={fr:'France',eu:'Europe',nm:'Nouveau Monde'};
+  // Wrap AOC descriptions so the révision mode can blur them
+  [].forEach.call(main.querySelectorAll('ul.aoc li'),function(li){
+    var b=li.querySelector('b'); if(!b) return;
+    var span=document.createElement('span'); span.className='t';
+    var n=li.firstChild, after=false, move=[];
+    while(n){ if(after) move.push(n); if(n===b) after=true; n=n.nextSibling; }
+    // keep extra <b> names (ex. "Vouvray et Montlouis") inside the text
+    move.forEach(function(x){span.appendChild(x)});
+    li.appendChild(span);
+  });
+  // Table of contents
+  var lastZone=null, tocLinks=[];
+  sections.forEach(function(s){
+    var z=s.dataset.zone;
+    if(z!==lastZone){var d=document.createElement('div');d.className='z';d.textContent=zoneNames[z];d.dataset.zone=z;nav.appendChild(d);lastZone=z;}
+    var c=document.createElement('a');c.className='c';c.href='#'+s.id;c.textContent=s.dataset.name;c.dataset.sec=s.id;nav.appendChild(c);
+    if(z==='fr'||s.querySelectorAll('article.reg').length>1){
+      [].forEach.call(s.querySelectorAll('article.reg'),function(a){
+        var l=document.createElement('a');l.href='#'+a.id;l.textContent=a.querySelector('h3').textContent.replace(/ — vue d'ensemble$/,'');l.dataset.art=a.id;nav.appendChild(l);tocLinks.push(l);
+      });
+    }
+  });
+  var norm=function(t){return t.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();};
+  var idx=arts.map(function(a){return norm(a.textContent);});
+  var zone='all', q='';
+  // Highlight the searched word in the visible cards (accent- and case-insensitive)
+  function unmark(){
+    [].forEach.call(main.querySelectorAll('mark.qh'),function(m){
+      var p=m.parentNode; p.replaceChild(document.createTextNode(m.textContent),m); p.normalize();
+    });
+  }
+  function markIn(root,nq){
+    var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null), nodes=[], x;
+    while((x=w.nextNode())) nodes.push(x);
+    nodes.forEach(function(node){
+      var s=node.nodeValue, ns='', map=[];
+      for(var i=0;i<s.length;i++){var c=norm(s[i]); for(var k=0;k<c.length;k++){ns+=c[k];map.push(i);}}
+      var hits=[], from=0, j;
+      while((j=ns.indexOf(nq,from))>-1){hits.push([map[j],map[j+nq.length-1]+1]); from=j+nq.length;}
+      if(!hits.length) return;
+      var frag=document.createDocumentFragment(), last=0;
+      hits.forEach(function(h){
+        if(h[0]>last) frag.appendChild(document.createTextNode(s.slice(last,h[0])));
+        var m=document.createElement('mark'); m.className='qh'; m.textContent=s.slice(h[0],h[1]); frag.appendChild(m);
+        last=h[1];
+      });
+      if(last<s.length) frag.appendChild(document.createTextNode(s.slice(last)));
+      node.parentNode.replaceChild(frag,node);
+    });
+  }
+  function apply(){
+    var n=0, nq=norm(q.trim());
+    unmark();
+    arts.forEach(function(a,i){
+      var ok=(zone==='all'||a.dataset.zone===zone)&&(!nq||idx[i].indexOf(nq)>-1);
+      a.hidden=!ok; if(ok) n++;
+      if(ok&&nq) markIn(a,nq);
+    });
+    sections.forEach(function(s){
+      var vis=[].some.call(s.querySelectorAll('article.reg'),function(a){return !a.hidden;});
+      s.hidden=!vis;
+      var c=nav.querySelector('a[data-sec="'+s.id+'"]'); if(c) c.hidden=!vis;
+    });
+    tocLinks.forEach(function(l){l.hidden=document.getElementById(l.dataset.art).hidden;});
+    [].forEach.call(nav.querySelectorAll('.z'),function(d){d.hidden=!(zone==='all'||zone===d.dataset.zone)||!sections.some(function(s){return s.dataset.zone===d.dataset.zone&&!s.hidden;});});
+    var pr=document.getElementById('systemes'); if(pr) pr.hidden=!!nq||zone!=='all';
+    document.getElementById('count').textContent=n+' fiche'+(n>1?'s':'');
+    document.getElementById('empty').hidden=n>0;
+  }
+  var qi=document.getElementById('q'), t;
+  qi.addEventListener('input',function(){clearTimeout(t);t=setTimeout(function(){q=qi.value;apply();},120);});
+  [].forEach.call(document.querySelectorAll('#zones button'),function(b){
+    b.addEventListener('click',function(){
+      zone=b.dataset.z;
+      [].forEach.call(document.querySelectorAll('#zones button'),function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+      apply();
+    });
+  });
+  var qb=document.getElementById('quiz');
+  qb.addEventListener('click',function(){
+    var on=!document.body.classList.contains('quiz');
+    document.body.classList.toggle('quiz',on); qb.setAttribute('aria-pressed',on?'true':'false');
+    [].forEach.call(main.querySelectorAll('.show'),function(e){e.classList.remove('show');});
+  });
+  main.addEventListener('click',function(e){
+    if(!document.body.classList.contains('quiz')) return;
+    var el=e.target.closest('dd, ul.aoc li span.t'); if(el) el.classList.toggle('show');
+  });
+  if(window.matchMedia('(max-width:860px)').matches) document.getElementById('toc').open=false;
+  nav.addEventListener('click',function(e){ if(e.target.tagName==='A'&&window.matchMedia('(max-width:860px)').matches) document.getElementById('toc').open=false; });
+  apply();
+})();
+</script>

@@ -1,0 +1,54 @@
+<style>/*W=703*/
+@page{size:A4;margin:14mm 12mm}
+.print-only{display:none}
+@media print{
+  :root{--paper:#fff;--surface:#fff;--ink:#1D1E22;--muted:#55585F;--line:#D6D7D1;--wine:#7A1E3B;--wine-soft:#F4E3E8;
+    --mar:#245F8C;--mar-bg:#E2EDF5;--cont:#5A4A8F;--cont-bg:#ECE8F7;--med:#9A5A12;--med-bg:#F6EAD9;--alt:#2F6B4F;--alt-bg:#E1F0E8;color-scheme:light;
+    /* Polices statiques à l'impression : les polices web variables sont imprimées en Type 3, texte non copiable */
+    --f-head:"Avenir Next Condensed","Helvetica Neue",Arial,sans-serif;
+    --f-body:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    --f-mono:"IBM Plex Mono",Menlo,monospace}
+  h1,section.country>h2,article.reg h3{font-stretch:normal}
+  /* Copier-coller propre : pas de ligatures (ff, fi) ni d'espacement de lettres qui masque les espaces */
+  *{letter-spacing:0!important;font-variant-ligatures:none!important;font-feature-settings:"liga" 0,"clig" 0!important}
+  html,body{background:#fff!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{font-size:9.2pt;line-height:1.4;padding:0}
+  .wrap{max-width:none}
+  body::before,.toolbar,aside,#empty,.legend span:last-child{display:none!important}
+  .print-only{display:block}
+  .layout{display:block;padding:0}
+  header.top{padding-block:0 6px}
+  h1{font-size:28pt}
+  /* Couverture : titre + légende + sommaire, puis chaque pays sur une nouvelle page */
+  .print-toc{margin-top:18px;columns:3;column-gap:22px;font-size:8.6pt;line-height:1.35}
+  .print-toc .pz{font-family:var(--f-mono);font-size:7.5pt;letter-spacing:.08em;text-transform:uppercase;color:var(--wine);margin:0 0 2px;break-after:avoid}
+  .print-toc .pc{font-weight:600;margin:6px 0 1px;break-after:avoid}
+  .print-toc ul{list-style:none;margin:0 0 4px;padding:0;color:var(--muted)}
+  .print-toc li{break-inside:avoid}
+  .print-toc .grp{break-inside:avoid-column}
+  section.country,section.primer{break-before:page;margin-bottom:0}
+  section.primer>h2{font-size:20pt;margin:0 0 6px}
+  section.primer>p.intro{font-size:9pt}
+  table.sys{min-width:0;font-size:8.4pt}
+  table.sys th,table.sys td{padding:4px 7px}
+  table.sys tr{break-inside:avoid}
+  section.country>h2{font-size:20pt;margin:0 0 2px;break-after:avoid}
+  section.country>p.intro{font-size:8.8pt;margin-bottom:8px;break-after:avoid}
+  /* Une fiche ne se coupe jamais */
+  article.reg{border:1px solid var(--line);border-radius:6px;padding:9px 12px 10px;margin-bottom:9px;break-inside:avoid;page-break-inside:avoid}
+  article.reg>header{margin-bottom:6px}
+  article.reg h3{font-size:13.5pt}
+  .cl{font-size:7pt;padding:1px 7px}
+  dl{grid-template-columns:96px minmax(0,1fr);gap:3px 12px}
+  dt{font-size:7pt;padding-top:2px}
+  h4{font-size:7pt;margin:9px 0 4px}
+  /* Grille 2 colonnes (et non CSS columns) : ordre de lecture du PDF propre pour la sélection et le copier-coller */
+  ul.aoc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 20px}
+  ul.aoc li{break-inside:avoid;margin:0;padding-left:9px}
+  ul.aoc.one{grid-template-columns:minmax(0,1fr)}
+  p.exam{font-size:8.8pt;padding:5px 10px;margin-top:9px}
+  body.quiz dd,body.quiz ul.aoc li span.t{filter:none!important}
+  a{color:inherit;text-decoration:none}
+  .note{font-size:8pt}
+}
+</style>
