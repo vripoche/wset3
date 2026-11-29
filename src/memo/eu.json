@@ -1,0 +1,1694 @@
+{
+ "sheets": [
+  {
+   "id": "f23",
+   "title": "Terroirs — Allemagne, Autriche, Hongrie, Grèce, Italie",
+   "rows": [
+    {
+     "group": "Allemagne",
+     "name": "Mosel",
+     "status": "Anbaugebiet · région",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental frais",
+     "mods": [
+      "fleuve"
+     ],
+     "relief": [
+      "pentes"
+     ],
+     "soils": [
+      "ardoise"
+     ],
+     "grapes": [
+      [
+       "riesling",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "travail manuel",
+      "échalas"
+     ],
+     "chai": [
+      "grands fûts anciens",
+      "sans FML"
+     ],
+     "style": "riesling corps léger, acidité élevée, alcool faible, pomme, citron, fleurs",
+     "atlas": "mosel",
+     "doute": "",
+     "top": true
+    },
+    {
+     "group": "Allemagne",
+     "name": "Rheingau",
+     "status": "Anbaugebiet · région",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental",
+     "mods": [
+      "fleuve"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "ardoise",
+      "quartz",
+      "loess"
+     ],
+     "grapes": [
+      [
+       "riesling",
+       "b"
+      ],
+      [
+       "spätburgunder",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "riesling plus puissant, plus mûr qu'en Mosel, pêche, agrumes ; souvent sec",
+     "atlas": "rheingau",
+     "doute": "Taunus au nord coupe les vents froids : pas de code « abri », non codé ; quartzite → code quartz",
+     "top": true
+    },
+    {
+     "group": "Allemagne",
+     "name": "Nahe · Rheinhessen",
+     "status": "Anbaugebiet · 2 régions",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental",
+     "mods": [],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "volcanique",
+      "ardoise",
+      "gres"
+     ],
+     "grapes": [
+      [
+       "riesling",
+       "b"
+      ],
+      [
+       "müller-thurgau",
+       "b"
+      ],
+      [
+       "silvaner",
+       "b"
+      ],
+      [
+       "dornfelder",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "Nahe : riesling entre Mosel et Rheingau ; Rheinhessen volume, riesling sec",
+     "atlas": "nahe-rheinhessen",
+     "doute": "sols = Nahe seulement (atlas) ; Rheinhessen : « collines douces », sols non donnés",
+     "top": false
+    },
+    {
+     "group": "Allemagne",
+     "name": "Pfalz (Palatinat) · Baden",
+     "status": "Anbaugebiet · 2 régions",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental chaud, sec",
+     "mods": [
+      "ombre"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [],
+     "grapes": [
+      [
+       "riesling",
+       "b"
+      ],
+      [
+       "spätburgunder",
+       "n"
+      ],
+      [
+       "dornfelder",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "fût (spätburgunder)"
+     ],
+     "style": "plus chaud : riesling riche souvent sec ; spätburgunder corps puissant",
+     "atlas": "pfalz",
+     "doute": "atlas : pas de sols ni de relief pour Pfalz et Baden (coteaux = piémont de la Haardt, savoir général) ; ombre pluviométrique = Pfalz seulement",
+     "top": false
+    },
+    {
+     "group": "Allemagne",
+     "name": "Franken",
+     "status": "Anbaugebiet · région",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental marqué",
+     "mods": [
+      "fleuve"
+     ],
+     "relief": [
+      "vallee"
+     ],
+     "soils": [
+      "calcaire"
+     ],
+     "grapes": [
+      [
+       "silvaner",
+       "b"
+      ],
+      [
+       "müller-thurgau",
+       "b"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "silvaner sec, notes de terre ; müller-thurgau",
+     "atlas": "baden-franken",
+     "doute": "calcaire = Muschelkalk (calcaire coquillier) ; relief non donné (vallée du Main)",
+     "top": false
+    },
+    {
+     "group": "Allemagne",
+     "name": "Ahr",
+     "status": "Anbaugebiet · région",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental frais",
+     "mods": [
+      "fleuve"
+     ],
+     "relief": [
+      "pentes",
+      "vallee"
+     ],
+     "soils": [
+      "ardoise"
+     ],
+     "grapes": [
+      [
+       "spätburgunder",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "spätburgunder corps léger à moyen, acidité élevée, cerise rouge, framboise",
+     "atlas": "baden-franken",
+     "doute": "mod fleuve : « petite vallée » de l'Ahr, rôle de la rivière non précisé par l'atlas",
+     "top": false
+    },
+    {
+     "group": "Autriche",
+     "name": "Niederösterreich — Wachau · Weinviertel",
+     "status": "DAC",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental",
+     "mods": [
+      "fleuve",
+      "diurne"
+     ],
+     "relief": [
+      "terrasses",
+      "pentes"
+     ],
+     "soils": [
+      "granite",
+      "loess"
+     ],
+     "grapes": [
+      [
+       "grüner veltliner",
+       "b"
+      ],
+      [
+       "riesling",
+       "b"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "inox, grands fûts"
+     ],
+     "style": "grüner veltliner sec, acidité élevée, poivre blanc ; riesling sec ample",
+     "atlas": "autriche-general",
+     "doute": "relief et sols = Wachau (gneiss et granite en haut, loess en bas) ; Weinviertel : pas de terroir dans l'atlas",
+     "top": true
+    },
+    {
+     "group": "Autriche",
+     "name": "Burgenland (lac de Neusiedl)",
+     "status": "Région",
+     "star": false,
+     "climate": "cont",
+     "climate_label": "continental chaud",
+     "mods": [
+      "lac",
+      "brouillard"
+     ],
+     "relief": [
+      "plaine"
+     ],
+     "soils": [],
+     "grapes": [
+      [
+       "blaufränkisch",
+       "n"
+      ],
+      [
+       "zweigelt",
+       "n"
+      ],
+      [
+       "welschriesling",
+       "b"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "fût (blaufränkisch)"
+     ],
+     "style": "rouges blaufränkisch, cerise noire, poivre noir ; liquoreux botrytisés",
+     "atlas": "autriche-general",
+     "doute": "relief plaine et sols : non donnés par l'atlas (savoir général : bords plats du lac)",
+     "top": false
+    },
+    {
+     "group": "Hongrie",
+     "name": "Tokaj",
+     "status": "OEM · régionale",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental",
+     "mods": [
+      "fleuve",
+      "brouillard"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "volcanique",
+      "loess"
+     ],
+     "grapes": [
+      [
+       "furmint",
+       "b"
+      ],
+      [
+       "hárslevelű",
+       "b"
+      ],
+      [
+       "sárga muskotály",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "tri des baies"
+     ],
+     "chai": [
+      "macération des aszú",
+      "fût ≥18 mois"
+     ],
+     "style": "Aszú très doux, acidité élevée, abricot, marmelade d'orange, miel ; garde",
+     "atlas": "tokaj",
+     "doute": "",
+     "top": true
+    },
+    {
+     "group": "Grèce",
+     "name": "Naoussa (Macédoine)",
+     "status": "POP",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental tempéré",
+     "mods": [
+      "alt",
+      "pluie"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [],
+     "grapes": [
+      [
+       "xinomavro",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "élevage en fût"
+     ],
+     "style": "pâle, vite tuilé, tannins puissants, acidité élevée, fruits rouges ; garde",
+     "atlas": "naoussa",
+     "doute": "sols non donnés par l'atlas ; « tempéré » = mot de l'atlas",
+     "top": false
+    },
+    {
+     "group": "Grèce",
+     "name": "Nemea (Péloponnèse)",
+     "status": "POP",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen",
+     "mods": [
+      "alt"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [],
+     "grapes": [
+      [
+       "agiorgitiko",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "250-800 m"
+     ],
+     "chai": [
+      "fût (garde)"
+     ],
+     "style": "couleur intense, tannins moyens, prune rouge ; du rosé aux rouges de garde",
+     "atlas": "nemea",
+     "doute": "sols non donnés par l'atlas",
+     "top": false
+    },
+    {
+     "group": "Grèce",
+     "name": "Santorin (Cyclades)",
+     "status": "POP",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen sec",
+     "mods": [
+      "vent",
+      "sec",
+      "mer"
+     ],
+     "relief": [
+      "ile"
+     ],
+     "soils": [
+      "volcanique"
+     ],
+     "grapes": [
+      [
+       "assyrtiko",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "kouloura (corbeille)",
+      "franc de pied"
+     ],
+     "chai": [],
+     "style": "sec, acidité élevée, moyen à fort en alcool, citron, pierres mouillées",
+     "atlas": "santorin",
+     "doute": "",
+     "top": false
+    },
+    {
+     "group": "Italie du Nord",
+     "name": "Trentin-Haut-Adige (Alto Adige)",
+     "status": "DOC",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "alpin, altitude",
+     "mods": [
+      "alt",
+      "diurne"
+     ],
+     "relief": [
+      "vallee",
+      "montagne"
+     ],
+     "soils": [],
+     "grapes": [
+      [
+       "pinot grigio",
+       "b"
+      ],
+      [
+       "chardonnay",
+       "b"
+      ],
+      [
+       "sauvignon",
+       "b"
+      ],
+      [
+       "pinot nero",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "pergola → Guyot",
+      "coopératives"
+     ],
+     "chai": [
+      "inox"
+     ],
+     "style": "blancs purs, frais, aromatiques ; vins de cépage",
+     "atlas": "trentin-haut-adige",
+     "doute": "atlas : climat « Alpin » (code cont choisi) ; sols non donnés",
+     "top": false
+    },
+    {
+     "group": "Italie du Nord",
+     "name": "Frioul (Collio, Colli Orientali, Grave)",
+     "status": "DOCG + DOC",
+     "star": true,
+     "climate": "semi",
+     "climate_label": "semi-continental",
+     "mods": [
+      "mer"
+     ],
+     "relief": [
+      "coteaux",
+      "plaine"
+     ],
+     "soils": [
+      "marnes",
+      "gres",
+      "graves"
+     ],
+     "grapes": [
+      [
+       "pinot grigio",
+       "b"
+      ],
+      [
+       "sauvignon",
+       "b"
+      ],
+      [
+       "chardonnay",
+       "b"
+      ],
+      [
+       "merlot",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "inox basse température",
+      "vins orange"
+     ],
+     "style": "blancs secs, purs, aromatiques ; vins orange tanniques, souvent oxydatifs",
+     "atlas": "frioul",
+     "doute": "marnes + grès = « ponca » des collines ; graves = plaine de Grave",
+     "top": false
+    },
+    {
+     "group": "Italie du Nord",
+     "name": "Vénétie — Soave",
+     "status": "DOC",
+     "star": true,
+     "climate": "semi",
+     "climate_label": "semi-continental",
+     "mods": [
+      "lac"
+     ],
+     "relief": [
+      "coteaux",
+      "plaine"
+     ],
+     "soils": [
+      "volcanique",
+      "calcaire",
+      "fertile"
+     ],
+     "grapes": [
+      [
+       "garganega",
+       "b"
+      ],
+      [
+       "trebbiano",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "pergola veronese"
+     ],
+     "chai": [],
+     "style": "sec, corps moyen, poire, amande, citron ; Classico en collines",
+     "atlas": "venetie",
+     "doute": "mod lac : l'atlas cite le lac de Garde pour toute la Vénétie",
+     "top": false
+    },
+    {
+     "group": "Italie du Nord",
+     "name": "Vénétie — Valpolicella · Amarone",
+     "status": "DOC + DOCG",
+     "star": true,
+     "climate": "semi",
+     "climate_label": "semi-continental",
+     "mods": [
+      "lac"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [],
+     "grapes": [
+      [
+       "corvina",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "appassimento (séchage)",
+      "ripasso"
+     ],
+     "style": "Valpolicella léger, cerise rouge ; Amarone fort en alcool, corps puissant",
+     "atlas": "venetie",
+     "doute": "sols non donnés par l'atlas",
+     "top": true
+    },
+    {
+     "group": "Italie du Nord",
+     "name": "Vénétie — Prosecco",
+     "status": "DOC + DOCG",
+     "star": true,
+     "climate": "semi",
+     "climate_label": "semi-continental",
+     "mods": [],
+     "relief": [
+      "plaine",
+      "pentes"
+     ],
+     "soils": [],
+     "grapes": [
+      [
+       "glera",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "vendange manuelle (collines)"
+     ],
+     "chai": [
+      "cuve close"
+     ],
+     "style": "effervescent, pomme, poire, fleurs, peu d'autolyse ; à boire jeune",
+     "atlas": "venetie",
+     "doute": "DOCG = Conegliano Valdobbiadene (collines raides) ; sols non donnés",
+     "top": false
+    },
+    {
+     "group": "Italie du Nord",
+     "name": "Piémont — Barolo · Barbaresco",
+     "status": "DOCG",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental",
+     "mods": [
+      "brouillard",
+      "ombre"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "marnes",
+      "calcaire"
+     ],
+     "grapes": [
+      [
+       "nebbiolo",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "coteaux exposés sud"
+     ],
+     "chai": [
+      "grands fûts anciens",
+      "barriques neuves"
+     ],
+     "style": "pâle, tannins puissants, acidité élevée, fort en alcool, rose, goudron",
+     "atlas": "piemont",
+     "doute": "",
+     "top": true
+    },
+    {
+     "group": "Italie du Nord",
+     "name": "Piémont — Barbera d'Asti · Asti · Gavi",
+     "status": "DOCG",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental",
+     "mods": [
+      "brouillard"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [],
+     "grapes": [
+      [
+       "barbera",
+       "n"
+      ],
+      [
+       "moscato bianco",
+       "b"
+      ],
+      [
+       "cortese",
+       "b"
+      ],
+      [
+       "dolcetto",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "barriques (barbera)",
+      "méthode Asti"
+     ],
+     "style": "barbera acidité élevée, tannins faibles ; Asti doux, raisin, pêche",
+     "atlas": "piemont",
+     "doute": "sols non donnés hors Barolo/Barbaresco ; collines du Monferrato",
+     "top": false
+    },
+    {
+     "group": "Italie centrale",
+     "name": "Toscane — Chianti Classico",
+     "status": "DOCG",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen chaud",
+     "mods": [
+      "alt",
+      "diurne"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "schiste",
+      "calcaire"
+     ],
+     "grapes": [
+      [
+       "sangiovese",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "grands fûts anciens",
+      "barriques françaises"
+     ],
+     "style": "sangiovese acidité élevée, tannins moyens(+), cerise rouge, prune rouge",
+     "atlas": "toscane",
+     "doute": "schiste = galestro (schiste argileux) ; calcaire = alberese",
+     "top": true
+    },
+    {
+     "group": "Italie centrale",
+     "name": "Toscane — Brunello di Montalcino",
+     "status": "DOCG",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen chaud",
+     "mods": [
+      "sec"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [],
+     "grapes": [
+      [
+       "sangiovese",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "bois ≥2 ans"
+     ],
+     "style": "100 % sangiovese, corps puissant, tannins puissants ; garde",
+     "atlas": "toscane",
+     "doute": "sols non donnés ; plus chaud et sec, le mont Amiata protège des orages (non codé)",
+     "top": true
+    },
+    {
+     "group": "Italie centrale",
+     "name": "Marches · Abruzzes · Ombrie · Latium",
+     "status": "DOC",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen",
+     "mods": [],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [],
+     "grapes": [
+      [
+       "verdicchio",
+       "b"
+      ],
+      [
+       "montepulciano",
+       "n"
+      ],
+      [
+       "trebbiano",
+       "b"
+      ],
+      [
+       "grechetto",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "pergola abruzzese"
+     ],
+     "chai": [],
+     "style": "Verdicchio sec, acidité élevée, amande ; Montepulciano prune bleue",
+     "atlas": "italie-centre",
+     "doute": "relief et sols non donnés par l'atlas",
+     "top": false
+    },
+    {
+     "group": "Italie du Sud",
+     "name": "Campanie (Taurasi, Fiano) · Basilicate (Vulture)",
+     "status": "DOCG + DOC",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen chaud",
+     "mods": [
+      "alt"
+     ],
+     "relief": [
+      "montagne",
+      "coteaux"
+     ],
+     "soils": [
+      "volcanique"
+     ],
+     "grapes": [
+      [
+       "aglianico",
+       "n"
+      ],
+      [
+       "fiano",
+       "b"
+      ],
+      [
+       "greco",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "400-700 m"
+     ],
+     "chai": [
+      "élevage ≥3 ans"
+     ],
+     "style": "aglianico tannins puissants, acidité élevée ; Fiano miel, noisette",
+     "atlas": "italie-sud",
+     "doute": "",
+     "top": false
+    },
+    {
+     "group": "Italie du Sud",
+     "name": "Pouilles (Primitivo, Salice Salentino)",
+     "status": "DOC",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen chaud",
+     "mods": [
+      "sec"
+     ],
+     "relief": [
+      "plaine"
+     ],
+     "soils": [],
+     "grapes": [
+      [
+       "primitivo",
+       "n"
+      ],
+      [
+       "negroamaro",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "gobelet (alberello)"
+     ],
+     "chai": [],
+     "style": "primitivo fort en alcool, fruits noirs cuits ; negroamaro prune bleue",
+     "atlas": "italie-sud",
+     "doute": "sols non donnés par l'atlas",
+     "top": false
+    },
+    {
+     "group": "Italie du Sud",
+     "name": "Sicile — Etna · Sicilia",
+     "status": "DOC + IGT",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen chaud",
+     "mods": [
+      "alt",
+      "vent",
+      "sec"
+     ],
+     "relief": [
+      "montagne"
+     ],
+     "soils": [
+      "volcanique",
+      "sable"
+     ],
+     "grapes": [
+      [
+       "nero d'avola",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "gobelet",
+      "franc de pied"
+     ],
+     "chai": [],
+     "style": "Etna : acidité élevée ; nero d'avola : prune bleue, cerise noire",
+     "atlas": "sicile",
+     "doute": "relief, sols et pratiques = Etna ; cépages de l'Etna non donnés par l'atlas",
+     "top": false
+    }
+   ]
+  },
+  {
+   "id": "f24",
+   "title": "Terroirs — Espagne, Portugal",
+   "rows": [
+    {
+     "group": "Espagne — Haut-Èbre",
+     "name": "Rioja",
+     "status": "DOCa",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental",
+     "mods": [
+      "ombre",
+      "fleuve"
+     ],
+     "relief": [
+      "vallee"
+     ],
+     "soils": [],
+     "grapes": [
+      [
+       "tempranillo",
+       "n"
+      ],
+      [
+       "garnacha",
+       "n"
+      ],
+      [
+       "graciano",
+       "n"
+      ],
+      [
+       "mazuelo",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "chêne américain",
+      "chêne français (moderne)"
+     ],
+     "style": "corps moyen à puissant, fraise, vanille, noix de coco ; Gran Reserva cuir",
+     "atlas": "rioja",
+     "doute": "atlas : océanique à l'ouest, méditerranéen à l'est ; ombre = Sierra de Cantabria qui abrite des vents atlantiques ; sols non donnés",
+     "top": true
+    },
+    {
+     "group": "Espagne — Haut-Èbre",
+     "name": "Navarra",
+     "status": "DO",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental",
+     "mods": [],
+     "relief": [
+      "vallee"
+     ],
+     "soils": [],
+     "grapes": [
+      [
+       "tempranillo",
+       "n"
+      ],
+      [
+       "garnacha",
+       "n"
+      ],
+      [
+       "cabernet sauvignon",
+       "n"
+      ],
+      [
+       "merlot",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "rosados de garnacha ; rouges de tempranillo et internationaux",
+     "atlas": "navarre-aragon",
+     "doute": "relief et sols non donnés ; cabernet sauvignon et merlot = « internationaux » de l'atlas",
+     "top": false
+    },
+    {
+     "group": "Espagne — Haut-Èbre",
+     "name": "Calatayud · Cariñena (Aragon)",
+     "status": "DO",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental",
+     "mods": [
+      "alt"
+     ],
+     "relief": [
+      "plateau"
+     ],
+     "soils": [],
+     "grapes": [
+      [
+       "garnacha",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "vieilles vignes"
+     ],
+     "chai": [],
+     "style": "garnacha mûre, fruitée, fort en alcool ; très bon rapport qualité-prix",
+     "atlas": "navarre-aragon",
+     "doute": "relief et sols non donnés (« en altitude »)",
+     "top": false
+    },
+    {
+     "group": "Espagne — Catalogne",
+     "name": "Penedès · Cava",
+     "status": "DO",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen",
+     "mods": [
+      "alt"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [],
+     "grapes": [
+      [
+       "macabeo",
+       "b"
+      ],
+      [
+       "xarel·lo",
+       "b"
+      ],
+      [
+       "parellada",
+       "b"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "méthode traditionnelle",
+      "gyropalettes"
+     ],
+     "style": "Cava : pomme, citron, notes de terre, moins d'autolyse qu'en Champagne",
+     "atlas": "penedes-cava",
+     "doute": "alt = parellada plantée en altitude ; relief et sols non donnés",
+     "top": false
+    },
+    {
+     "group": "Espagne — Catalogne",
+     "name": "Priorat",
+     "status": "DOCa (DOQ en catalan)",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen chaud",
+     "mods": [
+      "alt",
+      "sec"
+     ],
+     "relief": [
+      "pentes",
+      "terrasses"
+     ],
+     "soils": [
+      "licorella"
+     ],
+     "grapes": [
+      [
+       "garnacha",
+       "n"
+      ],
+      [
+       "cariñena",
+       "n"
+      ],
+      [
+       "cabernet sauvignon",
+       "n"
+      ],
+      [
+       "syrah",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "vieilles vignes",
+      "travail manuel"
+     ],
+     "chai": [
+      "chêne français neuf"
+     ],
+     "style": "fort en alcool, tannins puissants, fruits noirs, réglisse ; garde",
+     "atlas": "priorat",
+     "doute": "",
+     "top": true
+    },
+    {
+     "group": "Espagne — Vallée du Duero",
+     "name": "Ribera del Duero",
+     "status": "DO",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental extrême",
+     "mods": [
+      "alt",
+      "diurne"
+     ],
+     "relief": [
+      "plateau"
+     ],
+     "soils": [
+      "calcaire",
+      "argile",
+      "sable"
+     ],
+     "grapes": [
+      [
+       "tempranillo",
+       "n"
+      ],
+      [
+       "cabernet sauvignon",
+       "n"
+      ],
+      [
+       "merlot",
+       "n"
+      ],
+      [
+       "malbec",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "gel printemps, automne"
+     ],
+     "chai": [
+      "fût français/américain"
+     ],
+     "style": "couleur intense, corps puissant, tannins puissants, fruits noirs ; fût",
+     "atlas": "ribera",
+     "doute": "",
+     "top": true
+    },
+    {
+     "group": "Espagne — Vallée du Duero",
+     "name": "Toro",
+     "status": "DO",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental chaud",
+     "mods": [],
+     "relief": [
+      "plateau"
+     ],
+     "soils": [
+      "sable"
+     ],
+     "grapes": [
+      [
+       "tempranillo",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "franc de pied"
+     ],
+     "chai": [],
+     "style": "tempranillo corps puissant, fort en alcool, tannins puissants",
+     "atlas": "toro-rueda",
+     "doute": "",
+     "top": false
+    },
+    {
+     "group": "Espagne — Vallée du Duero",
+     "name": "Rueda",
+     "status": "DO",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental",
+     "mods": [
+      "alt"
+     ],
+     "relief": [
+      "plateau"
+     ],
+     "soils": [],
+     "grapes": [
+      [
+       "verdejo",
+       "b"
+      ],
+      [
+       "sauvignon",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "vendange mécanique nocturne"
+     ],
+     "chai": [
+      "inox, anti-oxydation"
+     ],
+     "style": "verdejo herbe coupée, fenouil, pamplemousse, amande",
+     "atlas": "toro-rueda",
+     "doute": "sols non donnés par l'atlas (700-800 m)",
+     "top": false
+    },
+    {
+     "group": "Espagne — Nord-Ouest",
+     "name": "Rías Baixas (Galice)",
+     "status": "DO",
+     "star": true,
+     "climate": "oce",
+     "climate_label": "océanique frais",
+     "mods": [
+      "pluie",
+      "mer"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "granite",
+      "sable"
+     ],
+     "grapes": [
+      [
+       "albariño",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "pergolas (parrales)"
+     ],
+     "chai": [
+      "inox, sur lies"
+     ],
+     "style": "albariño sec, acidité élevée, pêche, pamplemousse, fleurs",
+     "atlas": "rias-baixas",
+     "doute": "relief non donné par l'atlas",
+     "top": false
+    },
+    {
+     "group": "Espagne — Nord-Ouest",
+     "name": "Bierzo",
+     "status": "DO",
+     "star": true,
+     "climate": "oce",
+     "climate_label": "océanique (transition)",
+     "mods": [],
+     "relief": [
+      "pentes"
+     ],
+     "soils": [
+      "ardoise",
+      "schiste"
+     ],
+     "grapes": [
+      [
+       "mencía",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "vieilles vignes"
+     ],
+     "chai": [],
+     "style": "mencía fruits rouges, floral, acidité moyenne(+), tannins moyens",
+     "atlas": "bierzo",
+     "doute": "atlas : « transition océanique » ; code oce choisi",
+     "top": false
+    },
+    {
+     "group": "Espagne — Levant",
+     "name": "Valencia · Jumilla · Yecla",
+     "status": "DO",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen chaud",
+     "mods": [
+      "sec"
+     ],
+     "relief": [
+      "plateau"
+     ],
+     "soils": [
+      "sable"
+     ],
+     "grapes": [
+      [
+       "monastrell",
+       "n"
+      ],
+      [
+       "moscatel",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "franc de pied"
+     ],
+     "chai": [],
+     "style": "monastrell corps puissant, tannins puissants, fort en alcool, fruits noirs",
+     "atlas": "levante",
+     "doute": "relief non donné ; sable et franc de pied = Jumilla",
+     "top": false
+    },
+    {
+     "group": "Espagne — Castille-La Manche",
+     "name": "La Mancha · Valdepeñas",
+     "status": "DO",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental chaud, sec",
+     "mods": [
+      "sec"
+     ],
+     "relief": [
+      "plateau"
+     ],
+     "soils": [],
+     "grapes": [
+      [
+       "airén",
+       "b"
+      ],
+      [
+       "tempranillo",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "gobelets bas espacés",
+      "irrigation depuis 1996"
+     ],
+     "chai": [],
+     "style": "vins de volume, fruités, bon rapport qualité-prix",
+     "atlas": "la-mancha",
+     "doute": "sols non donnés ; tempranillo = cencibel",
+     "top": false
+    },
+    {
+     "group": "Espagne — Andalousie",
+     "name": "Jerez (Xérès)",
+     "status": "DO",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen chaud",
+     "mods": [
+      "mer",
+      "vent"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "albariza",
+      "argile",
+      "sable"
+     ],
+     "grapes": [
+      [
+       "palomino",
+       "b"
+      ],
+      [
+       "pedro ximénez",
+       "b"
+      ],
+      [
+       "moscatel",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "raisins séchés (PX)"
+     ],
+     "chai": [
+      "flor ou oxydatif",
+      "solera"
+     ],
+     "style": "Fino sec, amande ; Oloroso noix, caramel ; PX très doux, raisins secs",
+     "atlas": "xeres",
+     "doute": "relief non donné ; vents Poniente (humide) et Levante (chaud) ; Manzanilla = Sanlúcar, flor plus épaisse",
+     "top": true
+    },
+    {
+     "group": "Portugal",
+     "name": "Vinho Verde",
+     "status": "DOC",
+     "star": true,
+     "climate": "oce",
+     "climate_label": "océanique pluvieux",
+     "mods": [
+      "pluie"
+     ],
+     "relief": [
+      "vallee"
+     ],
+     "soils": [
+      "granite",
+      "fertile"
+     ],
+     "grapes": [
+      [
+       "alvarinho",
+       "b"
+      ],
+      [
+       "loureiro",
+       "b"
+      ],
+      [
+       "arinto",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "conduite haute",
+      "palissage moderne"
+     ],
+     "chai": [
+      "inox, basse température",
+      "CO₂ ajouté"
+     ],
+     "style": "corps léger, alcool faible, acidité élevée, citron, pomme ; perlant",
+     "atlas": "vinho-verde",
+     "doute": "relief non donné (entre Minho et Douro)",
+     "top": false
+    },
+    {
+     "group": "Portugal",
+     "name": "Douro — vins tranquilles",
+     "status": "DOC",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental chaud",
+     "mods": [
+      "ombre",
+      "fleuve"
+     ],
+     "relief": [
+      "pentes",
+      "terrasses"
+     ],
+     "soils": [
+      "schiste",
+      "granite"
+     ],
+     "grapes": [
+      [
+       "touriga nacional",
+       "n"
+      ],
+      [
+       "touriga franca",
+       "n"
+      ],
+      [
+       "tinta roriz",
+       "n"
+      ],
+      [
+       "tinta barroca",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "terrasses (patamares)",
+      "rangs verticaux"
+     ],
+     "chai": [
+      "fût"
+     ],
+     "style": "rouges secs, corps puissant, fruits noirs, violette, tannins puissants",
+     "atlas": "douro",
+     "doute": "ombre = Serra do Marão abrite des pluies atlantiques",
+     "top": false
+    },
+    {
+     "group": "Portugal",
+     "name": "Douro — Porto",
+     "status": "DOC",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental chaud",
+     "mods": [
+      "ombre",
+      "fleuve"
+     ],
+     "relief": [
+      "pentes",
+      "terrasses"
+     ],
+     "soils": [
+      "schiste",
+      "granite"
+     ],
+     "grapes": [
+      [
+       "touriga nacional",
+       "n"
+      ],
+      [
+       "touriga franca",
+       "n"
+      ],
+      [
+       "tinta roriz",
+       "n"
+      ],
+      [
+       "tinta barroca",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "mutage eau-de-vie",
+      "réductif ou oxydatif"
+     ],
+     "style": "doux, fort en alcool ; Ruby, Vintage : fruits noirs ; Tawny : noix, caramel",
+     "atlas": "porto",
+     "doute": "",
+     "top": true
+    },
+    {
+     "group": "Portugal",
+     "name": "Dão",
+     "status": "DOC",
+     "star": true,
+     "climate": "oce",
+     "climate_label": "océanique (abrité)",
+     "mods": [
+      "ombre"
+     ],
+     "relief": [
+      "plateau"
+     ],
+     "soils": [
+      "granite"
+     ],
+     "grapes": [
+      [
+       "touriga nacional",
+       "n"
+      ],
+      [
+       "alfrocheiro",
+       "n"
+      ],
+      [
+       "jaen",
+       "n"
+      ],
+      [
+       "tinta roriz",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "rouges corps moyen, acidité moyenne(+) ; garde",
+     "atlas": "dao-bairrada",
+     "doute": "atlas : carte « océanique » ; montagnes protègent des pluies atlantiques et de la chaleur → ombre",
+     "top": false
+    },
+    {
+     "group": "Portugal",
+     "name": "Bairrada",
+     "status": "DOC",
+     "star": true,
+     "climate": "oce",
+     "climate_label": "océanique",
+     "mods": [
+      "mer"
+     ],
+     "relief": [
+      "plaine"
+     ],
+     "soils": [
+      "argilo-calcaire"
+     ],
+     "grapes": [
+      [
+       "baga",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "méthode traditionnelle"
+     ],
+     "style": "baga tannins puissants, acidité élevée, austère ; garde ; mousseux",
+     "atlas": "dao-bairrada",
+     "doute": "relief non donné (« près de la côte »)",
+     "top": false
+    },
+    {
+     "group": "Portugal",
+     "name": "Alentejo",
+     "status": "DOC + Vinho Regional",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen chaud",
+     "mods": [
+      "sec"
+     ],
+     "relief": [
+      "plaine"
+     ],
+     "soils": [],
+     "grapes": [
+      [
+       "aragonês",
+       "n"
+      ],
+      [
+       "trincadeira",
+       "n"
+      ],
+      [
+       "alicante bouschet",
+       "n"
+      ],
+      [
+       "touriga nacional",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "irrigation",
+      "grands domaines"
+     ],
+     "chai": [],
+     "style": "rouges mûrs, ronds, fruités",
+     "atlas": "alentejo",
+     "doute": "atlas : « chaud et sec » sans type ; code med choisi ; sols non donnés",
+     "top": false
+    },
+    {
+     "group": "Portugal",
+     "name": "Lisboa",
+     "status": "Vinho Regional + DOC",
+     "star": false,
+     "climate": "oce",
+     "climate_label": "océanique",
+     "mods": [
+      "mer"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [],
+     "grapes": [
+      [
+       "touriga nacional",
+       "n"
+      ],
+      [
+       "syrah",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "gros volumes, cépages locaux et internationaux",
+     "atlas": "alentejo",
+     "doute": "atlas ne donne ni climat, ni relief, ni sols, ni cépages précis (savoir général : influence atlantique) ; cépages = exemples",
+     "top": false
+    }
+   ]
+  }
+ ]
+}

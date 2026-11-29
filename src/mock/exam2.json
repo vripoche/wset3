@@ -1,0 +1,370 @@
+{
+ "exam": 2,
+ "questions": [
+  {
+   "id": "e2q1",
+   "title": "Bourgogne et Beaujolais : pinot noir et gamay",
+   "themes": [
+    "fr",
+    "viti",
+    "vini"
+   ],
+   "freq": 3,
+   "source": "Plan de l'épreuve WSET : question 1 = vins tranquilles ; Bourgogne et Beaujolais, classiques du programme.",
+   "intro": "La Côte d'Or et le Beaujolais sont voisins, mais le pinot noir de l'une et le gamay de l'autre donnent des rouges très différents.",
+   "labels": [
+    {
+     "cap": "Vin A",
+     "l1": "Beaujolais-Villages",
+     "l2": [
+      "Appellation d'origine contrôlée"
+     ],
+     "l3": [
+      "2025",
+      "12,5 % vol"
+     ]
+    },
+    {
+     "cap": "Vin B",
+     "l1": "Moulin-à-Vent",
+     "l2": [
+      "Appellation d'origine contrôlée",
+      "Élevé en fût de chêne"
+     ],
+     "l3": [
+      "2020",
+      "13,5 % vol"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "pts": 6,
+     "q": "Comparez les facteurs naturels (climat, relief, sols) de la Côte d'Or et du nord du Beaujolais, et expliquez leur effet sur le pinot noir et sur le gamay.",
+     "a": [
+      "Côte d'Or : continental frais, hivers froids → maturation lente du pinot noir, précoce : acidité élevée, fruits rouges délicats.",
+      "Côte d'Or : coteaux orientés est et sud-est (250-350 m) → soleil du matin, maturité suffisante en climat frais.",
+      "Côte d'Or : collines à l'ouest → abri contre les vents humides.",
+      "Côte d'Or : calcaires et marnes ; à mi-pente, sol mince et drainant → vigueur faible, raisins concentrés (Grands et Premiers Crus).",
+      "Côte d'Or : gel de printemps, grêle, pluie aux vendanges → quantité et qualité très variables selon le millésime.",
+      "Beaujolais : continental tempéré, plus chaud que le nord de la Bourgogne → gamay bien mûr, fruits rouges mûrs.",
+      "Nord du Beaujolais : collines de granite et de schiste → sols drainants, pentes bien exposées, rendements plus faibles.",
+      "→ crus et Villages plus concentrés et plus structurés que le Beaujolais du sud, plus plat, sur argilo-calcaire."
+     ],
+     "alt": "Accepter : pluie à la floraison (coulure, millerandage) en Côte d'Or ; réchauffement qui avance les vendanges ; bas de pente argileux et gélif.",
+     "tip": "Il faut les deux régions : une réponse sur la seule Côte d'Or plafonne vers 3 points."
+    },
+    {
+     "n": "2",
+     "pts": 5,
+     "q": "Citez les niveaux de la hiérarchie des appellations de la Côte d'Or, du plus simple au plus prestigieux, avec un exemple pour chacun. Situez ensuite les vins A et B dans la hiérarchie du Beaujolais.",
+     "a": [
+      "AOC régionales : Bourgogne rouge, Bourgogne Hautes-Côtes de Nuits.",
+      "Appellations Villages (communales) : Gevrey-Chambertin, Volnay.",
+      "Premier Cru : nom du village + nom du climat.",
+      "Grand Cru : nom du climat seul (Chambertin) ; le rendement autorisé baisse à chaque niveau.",
+      "Beaujolais → Beaujolais-Villages (vin A) → 10 crus, au sommet (vin B : Moulin-à-Vent)."
+     ],
+     "alt": "Les sous-régionales (Côte de Nuits-Villages, Côte de Beaune-Villages), entre régionales et Villages, sont acceptées.",
+     "tip": "Un niveau sans exemple ne vaut pas le point ; l'ordre doit être juste."
+    },
+    {
+     "n": "3",
+     "pts": 6,
+     "q": "Pourquoi un producteur choisirait-il la macération semi-carbonique pour le vin A, et une vinification traditionnelle suivie d'un élevage en fût pour le vin B ?",
+     "a": [
+      "Vin A : grappes entières (vendange manuelle) en cuve saturée de CO₂ → fermentation intracellulaire des baies intactes.",
+      "→ couleur extraite mais peu de tannins : rouge souple, qui met en valeur le gamay, fruité et peu tannique.",
+      "→ fraise, framboise, banane, bonbon anglais : le style fruité attendu à ce niveau de prix.",
+      "→ vin vite prêt, à boire jeune et vendu tôt : coûts et prix modérés.",
+      "Vin B : raisins de cru, plus concentrés (granite, coteaux) → ils supportent une macération plus longue.",
+      "Vinification traditionnelle : plus de couleur et de tannins extraits → structure pour vieillir.",
+      "Élevage en fût : oxygénation lente → tannins assouplis, complexité ; un peu de vanille si le fût est neuf.",
+      "Vin plus structuré, apte à la garde, vendu plus cher : le prix paie le fût et le temps d'élevage."
+     ],
+     "tip": "Il faut les deux vins et une raison (le « pourquoi »), pas seulement la description des techniques."
+    },
+    {
+     "n": "4",
+     "pts": 8,
+     "q": "Décrivez les vins A et B sous les rubriques : corps, tannins, arômes, aptitude au vieillissement.",
+     "a": [
+      "Vin A, corps : léger.",
+      "Vin A, tannins : faibles.",
+      "Vin A, arômes : fraise, framboise, cerise rouge ; parfois banane, bonbon anglais ; pas de chêne.",
+      "Vin A, aptitude au vieillissement : à boire, ne gagnerait pas à vieillir davantage.",
+      "Vin B, corps : moyen.",
+      "Vin B, tannins : moyens, plus fermes que ceux du vin A.",
+      "Vin B, arômes : cerise rouge, prune rouge, un peu de vanille (fût) ; sous-bois avec l'âge.",
+      "Vin B, aptitude au vieillissement : peut être bu maintenant, mais bon potentiel de garde."
+     ],
+     "alt": "Vin B : corps et tannins moyens(+) acceptés. « Trop jeune » refusé : un cru du Beaujolais garde quelques années, pas des décennies.",
+     "tip": "Mots SAT obligatoires (léger, faibles, moyens) ; « léger » pour des tannins ou « tannins élevés » ne valent rien."
+    }
+   ]
+  },
+  {
+   "id": "e2q2",
+   "title": "Afrique du Sud : du Swartland à la Breede River",
+   "themes": [
+    "nm",
+    "viti"
+   ],
+   "freq": 3,
+   "source": "Plan de l'épreuve WSET : question 2 = vins tranquilles ; l'Afrique du Sud, région Nouveau Monde du programme.",
+   "intro": "Le Western Cape a un climat méditerranéen chaud. Il produit pourtant aussi bien des chenins blancs de volume que des vins concentrés et chers.",
+   "labels": [
+    {
+     "cap": "Vin A",
+     "l1": "Chenin blanc",
+     "l2": [
+      "Breede River Valley",
+      "Wine of Origin"
+     ],
+     "l3": [
+      "2025",
+      "12,5 % vol"
+     ]
+    },
+    {
+     "cap": "Vin B",
+     "l1": "Chenin blanc · vieilles vignes",
+     "l2": [
+      "Swartland",
+      "Wine of Origin",
+      "Fermenté en fût"
+     ],
+     "l3": [
+      "2022",
+      "13,5 % vol"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "pts": 7,
+     "q": "Expliquez comment les facteurs naturels du Western Cape permettent d'obtenir des vins équilibrés malgré un climat méditerranéen chaud.",
+     "a": [
+      "Climat méditerranéen chaud, étés secs et ensoleillés → raisins mûrs et sains, mais risque de perte d'acidité.",
+      "Courant froid de Benguela (côte ouest) → air côtier rafraîchi : maturation plus lente, acidité gardée.",
+      "Deux océans : brises marines l'après-midi (False Bay) → températures abaissées près des côtes.",
+      "Vent fort et sec du sud-est en été → vignes rafraîchies et ventilées : moins de maladies.",
+      "… mais ce vent peut abîmer la vigne → rendements parfois réduits.",
+      "Montagnes : coteaux en altitude → nuits plus fraîches ; expositions variées, choisies selon le cépage.",
+      "Derrière les montagnes (Breede River Valley) : plus chaud et plus sec → irrigation nécessaire.",
+      "Sols très anciens : granite drainant sur les pentes, grès, schiste.",
+      "→ fruit mûr avec une acidité gardée : vins équilibrés, du frais au puissant selon le site."
+     ],
+     "tip": "Chaque facteur doit aller jusqu'au raisin et au vin : citer « Benguela » sans son effet rapporte peu."
+    },
+    {
+     "n": "2",
+     "pts": 8,
+     "q": "Les vins A et B sont deux chenins blancs. Comparez la conduite des vignobles dont ils viennent, et expliquez pourquoi le vin B coûte beaucoup plus cher.",
+     "a": [
+      "Vin A : intérieur, derrière les montagnes, chaud et sec → vignes irriguées (rivière Breede).",
+      "Vin A : eau disponible → vigueur et rendements élevés, gros volumes réguliers.",
+      "Vin A : vignes conduites pour le volume, travail mécanisable → coût par bouteille bas.",
+      "Vin A : vinifié en inox et vendu jeune → pas de coût d'élevage : prix bas.",
+      "Vin B : Swartland, chaud et sec, vignes cultivées sans irrigation (culture sèche).",
+      "Vin B : vieilles vignes en gobelet, racines profondes, vigueur faible → rendements très faibles, raisins concentrés.",
+      "Vin B : gobelet non mécanisable → travail et vendange à la main : coûts élevés.",
+      "Vin B : fermentation en fût → coût des fûts et du temps d'élevage.",
+      "Vin B : vieilles vignes rares, petits volumes, jeune génération de vignerons réputés → forte demande."
+     ],
+     "tip": "Comparer point par point (eau, rendement, main-d'œuvre, chai) et relier chaque différence au prix."
+    },
+    {
+     "n": "3",
+     "pts": 6,
+     "q": "Décrivez les vins A et B sous les rubriques : corps, arômes, qualité attendue.",
+     "a": [
+      "Vin A, corps : léger à moyen.",
+      "Vin A, arômes : intensité moyenne, fruits frais (pomme verte, poire, citron) ; pas de chêne.",
+      "Vin A, qualité : acceptable à bonne ; simple, à boire jeune.",
+      "Vin B, corps : moyen(+) à puissant, texture plus ronde.",
+      "Vin B, arômes : prononcés, pomme mûre, coing, pêche ; vanille, pain grillé (fût) ; plus complexes.",
+      "Vin B, qualité : très bonne à excellente (concentration, complexité, longueur)."
+     ],
+     "alt": "Vin A : fruits exotiques (ananas) acceptés, la zone étant chaude ; vin B : qualité « très bonne » suffit pour le point."
+    },
+    {
+     "n": "4",
+     "pts": 4,
+     "q": "Stellenbosch est réputé pour ses assemblages de style bordelais. Pourquoi un producteur choisirait-il d'assembler le cabernet sauvignon avec le merlot ?",
+     "a": [
+      "cabernet sauvignon : couleur intense, tannins puissants, acidité élevée, cassis → structure et garde.",
+      "merlot : corps plus rond, tannins plus souples, prune rouge → il assouplit le cabernet, vin prêt plus tôt.",
+      "Assemblage plus équilibré et plus complexe que chaque cépage seul.",
+      "Maturités différentes (merlot plus précoce) → risques répartis, vendange étalée.",
+      "Proportions ajustées chaque année → style maison constant malgré le millésime."
+     ],
+     "tip": "Dire ce que chaque cépage apporte : « pour l'équilibre » seul ne vaut qu'un point."
+    }
+   ]
+  },
+  {
+   "id": "e2q3",
+   "title": "Californie : Napa, Central Valley et zinfandel",
+   "themes": [
+    "nm",
+    "vini",
+    "serv"
+   ],
+   "freq": 3,
+   "source": "Plan de l'épreuve WSET : question 3 = vins tranquilles + une partie service ; la Californie au programme.",
+   "intro": "La Californie produit aussi bien des vins de marque bon marché que des cabernets sauvignons parmi les plus chers du monde.",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1",
+     "pts": 5,
+     "q": "Décrivez un cabernet sauvignon haut de gamme de Napa Valley, jeune, sous les rubriques : corps, tannins, arômes, qualité attendue, aptitude au vieillissement.",
+     "a": [
+      "Corps : puissant, fort en alcool.",
+      "Tannins : puissants mais mûrs.",
+      "Arômes : prononcés ; fruits noirs très mûrs (cassis, mûre), vanille et pain grillé du chêne français neuf.",
+      "Qualité attendue : très bonne à excellente.",
+      "Aptitude au vieillissement : peut être bu maintenant, mais bon potentiel de garde."
+     ],
+     "alt": "« Trop jeune » accepté pour un cabernet de montagne (Howell Mountain) aux tannins plus puissants."
+    },
+    {
+     "n": "2",
+     "pts": 7,
+     "q": "Expliquez pourquoi un cabernet sauvignon d'Oakville ou de Howell Mountain coûte beaucoup plus cher qu'un cabernet sauvignon de la Central Valley.",
+     "a": [
+      "Central Valley : plate, très chaude, alluvions fertiles et irrigation → rendements très élevés.",
+      "Central Valley : vendange mécanique, inox, élevage court (copeaux) → coûts bas ; environ 70 % des volumes de l'État.",
+      "Oakville : « benches » (cônes de déjection) drainants → vigueur faible, rendements plus bas, raisins concentrés.",
+      "Napa : brouillard le matin, après-midi chauds → cabernet pleinement mûr mais frais : vins de garde recherchés.",
+      "Howell Mountain : au-dessus du brouillard, pentes et sols pauvres → très faibles rendements, travail manuel.",
+      "Vendange manuelle, tri, vinification lot par lot en petites cuves → main-d'œuvre coûteuse.",
+      "Élevage long en barriques de chêne français neuf → coût des fûts, du temps et de la place au chai.",
+      "Napa : vallée d'environ 50 km, très demandée → terres et vignes très chères.",
+      "Réputation, « cult wines » produits en petites quantités → forte demande, prix très élevés."
+     ],
+     "tip": "Traiter les deux vins ; « Napa = prestige » seul rapporte peu : chaque coût doit être relié au prix."
+    },
+    {
+     "n": "3 a",
+     "pts": 4,
+     "q": "Décrivez comment est élaboré un White Zinfandel, et expliquez pourquoi il est pâle et moelleux.",
+     "a": [
+      "Raisins noirs de zinfandel pressés aussitôt (pressurage direct) ou après une macération très courte.",
+      "→ très peu de contact avec les peaux : peu de couleur extraite, rosé pâle.",
+      "Jus fermenté sans les peaux, en inox à basse température → fruits rouges frais (fraise).",
+      "Fermentation arrêtée avant la fin (froid, filtration, SO₂) → sucre résiduel : moelleux, alcool faible à moyen.",
+      "Raisins de zones de volume, vin vendu jeune → prix bas."
+     ],
+     "alt": "Ajout de moût non fermenté (réserve douce) à un vin fermenté à sec : accepté pour expliquer la douceur."
+    },
+    {
+     "n": "3 b",
+     "pts": 4,
+     "q": "Expliquez comment la maturation du zinfandel et le climat de Lodi donnent un rouge puissant aux notes de confiture.",
+     "a": [
+      "Lodi : Central Valley, chaud, un peu rafraîchi par les brises du delta ; vieilles vignes de zinfandel.",
+      "zinfandel : maturité irrégulière dans la grappe → baies vertes et baies sèches (raisins secs) en même temps.",
+      "On attend que les baies vertes mûrissent → vendange tardive, beaucoup de sucre → vin fort en alcool.",
+      "Baies passerillées → confiture, fruits noirs cuits, raisins secs.",
+      "Vieilles vignes : rendements faibles → concentration, corps puissant, intensité prononcée."
+     ]
+    },
+    {
+     "n": "4",
+     "pts": 5,
+     "q": "Un client achète six bouteilles d'un cabernet sauvignon de Napa pour les garder dix ans. Décrivez comment il doit les stocker, puis comment servir l'une d'elles arrivée à maturité.",
+     "a": [
+      "Lieu frais et constant (10-15 °C) : les variations de température font travailler le bouchon.",
+      "Dans le noir, humidité modérée (environ 70 %), sans vibrations ni odeurs fortes.",
+      "Bouteilles couchées → le bouchon reste humide, ne sèche pas et ne laisse pas entrer l'oxygène.",
+      "Avant le service : bouteille debout la veille → le dépôt tombe au fond.",
+      "Décanter lentement dans une carafe propre, lumière sous le col ; s'arrêter quand le dépôt arrive au col.",
+      "Servir à 15-18 °C (rouge corsé), dans un grand verre à vin rouge."
+     ],
+     "tip": "Deux temps attendus : stockage (au moins 2 idées) et service ; « à température ambiante » ne vaut rien."
+    }
+   ]
+  },
+  {
+   "id": "e2q4",
+   "title": "Méthode traditionnelle hors Champagne et portos",
+   "themes": [
+    "eff",
+    "doux",
+    "serv"
+   ],
+   "freq": 3,
+   "source": "Plan de l'épreuve WSET : question 4 = effervescents et vins mutés + une partie service.",
+   "intro": "La méthode traditionnelle n'est pas réservée à la Champagne, et le porto ne se limite pas au vintage.",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1",
+     "pts": 8,
+     "q": "Comparez un Cava et un effervescent de méthode traditionnelle de Tasmanie : cépages, climat, style et prix.",
+     "a": [
+      "Cava : surtout Penedès (Catalogne), climat méditerranéen, plus chaud qu'en Champagne.",
+      "Cava : cépages locaux, macabeo (fruit, neutre), xarel·lo (corps, acidité), parellada (floral, fraîcheur).",
+      "Cava : climat plus chaud et cépages neutres → moins d'autolyse que le Champagne : pomme, citron, notes de terre.",
+      "Cava : au moins 9 mois sur lies ; Reserva 18 mois, Gran Reserva 30 mois, plus complexes.",
+      "Cava : gyropalettes (nées en Catalogne), grands volumes → coûts bas, bon rapport qualité-prix.",
+      "Tasmanie : île au sud de l'Australie (41-43° S), région la plus fraîche du pays, longue saison de maturation.",
+      "Tasmanie : chardonnay et pinot noir → maturation lente : acidité élevée, alcool potentiel bas, vin de base idéal.",
+      "Tasmanie : style plus proche du Champagne, acidité élevée, citron, notes d'autolyse ; parmi les meilleurs d'Australie.",
+      "Tasmanie : petits volumes, raisins recherchés par les grandes maisons du continent → prix plus élevé que le Cava."
+     ],
+     "alt": "Un Los Carneros (Napa et Sonoma, frais et venteux : chardonnay, pinot noir) peut remplacer la Tasmanie avec le même raisonnement.",
+     "tip": "« Comparez » : les deux vins pour chaque rubrique. Le climat doit être relié à l'acidité du vin de base."
+    },
+    {
+     "n": "2",
+     "pts": 4,
+     "q": "Le Crémant d'Alsace et le Crémant de Loire sont souvent proposés à la place du Champagne. Citez le cépage principal de chacun, puis expliquez ce qui les rapproche du Champagne et ce qui les en distingue.",
+     "a": [
+      "Crémant d'Alsace : surtout pinot blanc.",
+      "Crémant de Loire : surtout chenin blanc (avec chardonnay, cabernet franc).",
+      "Comme le Champagne : méthode traditionnelle, vendange manuelle, pressurage de grappes entières.",
+      "Différence : au moins 9 mois sur lies (12 pour un Champagne non millésimé) → moins d'autolyse, plus de fruit.",
+      "→ élevage plus court, donc moins coûteux : bon rapport qualité-prix."
+     ],
+     "alt": "Crémant de Bourgogne (chardonnay, pinot noir) accepté à la place de l'un des deux, s'il est bien décrit."
+    },
+    {
+     "n": "3",
+     "pts": 8,
+     "q": "Décrivez comment sont élevés un porto Ruby, un LBV et un Tawny 10 ans, et comparez leur style.",
+     "a": [
+      "Tous : mutage à l'eau-de-vie pendant la fermentation → doux, fort en alcool (19-22 % vol.).",
+      "Ruby : élevage réductif court en grandes cuves ou grands fûts, peu d'oxygène → couleur et fruit gardés.",
+      "Ruby : rubis, fruits noirs, simple ; à boire jeune, prix bas (Reserve Ruby : meilleure qualité).",
+      "LBV : un seul millésime, élevage réductif de 4 à 6 ans en bois, plus long que celui du vintage.",
+      "LBV : souvent filtré → pas de dépôt, prêt à boire ; non filtré → dépôt, à décanter, peut vieillir en bouteille.",
+      "LBV : fruits noirs plus concentrés que le Ruby ; alternative plus abordable au vintage.",
+      "Tawny 10 ans : élevage oxydatif de plusieurs années en pipas (environ 550-650 L) → couleur tuilée.",
+      "Tawny : noix, caramel, café, fruits séchés ; tannins fondus et souples.",
+      "« 10 ans » = âge moyen d'un assemblage de plusieurs années, pas un âge exact ; prêt à boire à la mise en bouteille."
+     ],
+     "tip": "L'élevage (réductif ou oxydatif, durée, contenant) explique le style : le décrire, pas seulement citer les couleurs."
+    },
+    {
+     "n": "4",
+     "pts": 5,
+     "q": "Un client commande une bouteille de Cava pour l'apéritif. Décrivez comment l'ouvrir en toute sécurité, et indiquez la température et le verre de service.",
+     "a": [
+      "Servir bien frais, 6-10 °C : la pression baisse, le bouchon sort plus calmement.",
+      "Retirer la capsule, desserrer le muselet en gardant la main sur le bouchon.",
+      "Bouteille inclinée à 30-45°, dirigée loin des personnes.",
+      "Tourner la bouteille, pas le bouchon, en le retenant : un léger soupir, pas de détonation.",
+      "Verser en deux temps pour que la mousse ne déborde pas.",
+      "Verre : flûte ou tulipe → bulles et arômes gardés plus longtemps."
+     ],
+     "tip": "La sécurité d'abord : main sur le bouchon et bouteille tournée loin des gens. Une détonation est une faute de service."
+    }
+   ]
+  }
+ ]
+}

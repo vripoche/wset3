@@ -1,0 +1,1793 @@
+{
+ "sheets": [
+  {
+   "id": "f21",
+   "title": "Terroirs — France (1)",
+   "rows": [
+    {
+     "group": "Bordeaux",
+     "name": "Médoc · Haut-Médoc",
+     "status": "AOC · sous-régionales",
+     "star": false,
+     "climate": "oce",
+     "climate_label": "océanique",
+     "mods": [
+      "mer",
+      "fleuve",
+      "pluie"
+     ],
+     "relief": [
+      "croupes"
+     ],
+     "soils": [
+      "graves"
+     ],
+     "grapes": [
+      [
+       "cabernet sauvignon",
+       "n"
+      ],
+      [
+       "merlot",
+       "n"
+      ],
+      [
+       "cabernet franc",
+       "n"
+      ],
+      [
+       "petit verdot",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "haute densité",
+      "vendanges vertes"
+     ],
+     "chai": [
+      "barrique 225 L",
+      "second vin"
+     ],
+     "style": "rouge corps puissant, tannins puissants, cassis, cèdre ; garde",
+     "atlas": "bordeaux",
+     "doute": "",
+     "top": false
+    },
+    {
+     "group": "Bordeaux",
+     "name": "Saint-Estèphe · Pauillac · Saint-Julien · Margaux",
+     "status": "AOC · communales",
+     "star": true,
+     "climate": "oce",
+     "climate_label": "océanique",
+     "mods": [
+      "mer",
+      "fleuve"
+     ],
+     "relief": [
+      "croupes"
+     ],
+     "soils": [
+      "graves",
+      "argile"
+     ],
+     "grapes": [
+      [
+       "cabernet sauvignon",
+       "n"
+      ],
+      [
+       "merlot",
+       "n"
+      ],
+      [
+       "cabernet franc",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "vendanges vertes"
+     ],
+     "chai": [
+      "fût neuf 225 L"
+     ],
+     "style": "Pauillac puissant, cassis, cèdre ; Margaux élégant ; St-Estèphe austère",
+     "atlas": "bordeaux",
+     "doute": "",
+     "top": true
+    },
+    {
+     "group": "Bordeaux",
+     "name": "Graves · Pessac-Léognan",
+     "status": "AOC · sous-régionales",
+     "star": false,
+     "climate": "oce",
+     "climate_label": "océanique",
+     "mods": [
+      "mer",
+      "pluie"
+     ],
+     "relief": [
+      "croupes"
+     ],
+     "soils": [
+      "graves"
+     ],
+     "grapes": [
+      [
+       "cabernet sauvignon",
+       "n"
+      ],
+      [
+       "merlot",
+       "n"
+      ],
+      [
+       "sauvignon blanc",
+       "b"
+      ],
+      [
+       "sémillon",
+       "b"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "bâtonnage (blancs)"
+     ],
+     "style": "rouges type Médoc ; blancs secs en fût : agrumes, pain grillé, garde",
+     "atlas": "bordeaux",
+     "doute": "",
+     "top": true
+    },
+    {
+     "group": "Bordeaux",
+     "name": "Sauternes · Barsac",
+     "status": "AOC · communales (liquoreux)",
+     "star": true,
+     "climate": "oce",
+     "climate_label": "océanique",
+     "mods": [
+      "fleuve",
+      "brouillard"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "graves"
+     ],
+     "grapes": [
+      [
+       "sémillon",
+       "b"
+      ],
+      [
+       "sauvignon blanc",
+       "b"
+      ],
+      [
+       "muscadelle",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "tries manuelles successives",
+      "rendements très faibles"
+     ],
+     "chai": [
+      "fût neuf"
+     ],
+     "style": "liquoreux botrytisé : abricot, miel, marmelade, gingembre ; acidité élevée",
+     "atlas": "bordeaux",
+     "doute": "sols et relief du Sauternais non détaillés dans l'atlas (graves de rive gauche, relief doucement vallonné)",
+     "top": true
+    },
+    {
+     "group": "Bordeaux",
+     "name": "Saint-Émilion",
+     "status": "AOC · communale (+ St-Émilion Grand Cru)",
+     "star": true,
+     "climate": "oce",
+     "climate_label": "océanique",
+     "mods": [
+      "mer",
+      "pluie"
+     ],
+     "relief": [
+      "plateau",
+      "coteaux"
+     ],
+     "soils": [
+      "calcaire",
+      "argilo-calcaire",
+      "sable"
+     ],
+     "grapes": [
+      [
+       "merlot",
+       "n"
+      ],
+      [
+       "cabernet franc",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "fût neuf 225 L"
+     ],
+     "style": "rouge corps puissant, prune rouge, tannins plus souples qu'en rive gauche",
+     "atlas": "bordeaux",
+     "doute": "",
+     "top": true
+    },
+    {
+     "group": "Bordeaux",
+     "name": "Pomerol",
+     "status": "AOC · communale",
+     "star": false,
+     "climate": "oce",
+     "climate_label": "océanique",
+     "mods": [
+      "mer",
+      "pluie"
+     ],
+     "relief": [
+      "plateau"
+     ],
+     "soils": [
+      "argile",
+      "graves"
+     ],
+     "grapes": [
+      [
+       "merlot",
+       "n"
+      ],
+      [
+       "cabernet franc",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "fût neuf 225 L"
+     ],
+     "style": "rouge corps puissant, tannins moyens, prune bleue, chocolat",
+     "atlas": "bordeaux",
+     "doute": "",
+     "top": true
+    },
+    {
+     "group": "Bordeaux",
+     "name": "Entre-Deux-Mers",
+     "status": "AOC · sous-régionale",
+     "star": false,
+     "climate": "oce",
+     "climate_label": "océanique",
+     "mods": [
+      "fleuve",
+      "mer"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "argilo-calcaire"
+     ],
+     "grapes": [
+      [
+       "sauvignon blanc",
+       "b"
+      ],
+      [
+       "sémillon",
+       "b"
+      ],
+      [
+       "muscadelle",
+       "b"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "inox"
+     ],
+     "style": "blanc sec, fruité, acidité élevée, agrumes, herbe coupée ; à boire jeune",
+     "atlas": "bordeaux",
+     "doute": "",
+     "top": false
+    },
+    {
+     "group": "Bordeaux",
+     "name": "Bordeaux · Bordeaux Supérieur",
+     "status": "AOC · régionales",
+     "star": false,
+     "climate": "oce",
+     "climate_label": "océanique",
+     "mods": [
+      "mer",
+      "pluie"
+     ],
+     "relief": [
+      "plaine"
+     ],
+     "soils": [
+      "argilo-calcaire",
+      "graves"
+     ],
+     "grapes": [
+      [
+       "merlot",
+       "n"
+      ],
+      [
+       "cabernet sauvignon",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "peu de bois"
+     ],
+     "style": "rouge fruité de merlot, à boire jeune ; aussi rosé et clairet",
+     "atlas": "bordeaux",
+     "doute": "",
+     "top": false
+    },
+    {
+     "group": "Dordogne et Sud-Ouest",
+     "name": "Bergerac · Monbazillac",
+     "status": "AOC · sous-régionale + communale",
+     "star": false,
+     "climate": "oce",
+     "climate_label": "océanique",
+     "mods": [
+      "fleuve",
+      "brouillard"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "argilo-calcaire"
+     ],
+     "grapes": [
+      [
+       "merlot",
+       "n"
+      ],
+      [
+       "cabernet sauvignon",
+       "n"
+      ],
+      [
+       "sémillon",
+       "b"
+      ],
+      [
+       "sauvignon blanc",
+       "b"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "Bergerac : style Bordeaux, moins cher ; Monbazillac : liquoreux botrytisé",
+     "atlas": "sud-ouest",
+     "doute": "",
+     "top": false
+    },
+    {
+     "group": "Dordogne et Sud-Ouest",
+     "name": "Cahors",
+     "status": "AOC · sous-régionale",
+     "star": true,
+     "climate": "semi",
+     "climate_label": "plus continental",
+     "mods": [
+      "fleuve"
+     ],
+     "relief": [
+      "terrasses",
+      "plateau"
+     ],
+     "soils": [
+      "alluvions",
+      "calcaire"
+     ],
+     "grapes": [
+      [
+       "malbec",
+       "n"
+      ],
+      [
+       "merlot",
+       "n"
+      ],
+      [
+       "tannat",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "rouge couleur intense, acidité élevée, tannins puissants, prune bleue",
+     "atlas": "sud-ouest",
+     "doute": "climat : l'atlas dit « plus chaud et plus sec vers l'intérieur », pas « semi-continental » ; code semi choisi pour l'intérieur",
+     "top": false
+    },
+    {
+     "group": "Dordogne et Sud-Ouest",
+     "name": "Madiran",
+     "status": "AOC · sous-régionale",
+     "star": true,
+     "climate": "oce",
+     "climate_label": "océanique",
+     "mods": [],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "argile"
+     ],
+     "grapes": [
+      [
+       "tannat",
+       "n"
+      ],
+      [
+       "cabernet sauvignon",
+       "n"
+      ],
+      [
+       "cabernet franc",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "micro-oxygénation",
+      "élevage en fût"
+     ],
+     "style": "rouge tannins puissants, assouplis par micro-oxygénation ; longue garde",
+     "atlas": "sud-ouest",
+     "doute": "sols et relief de Madiran non précisés dans l'atlas",
+     "top": false
+    },
+    {
+     "group": "Dordogne et Sud-Ouest",
+     "name": "Jurançon",
+     "status": "AOC · sous-régionale",
+     "star": false,
+     "climate": "oce",
+     "climate_label": "océanique",
+     "mods": [],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "argilo-calcaire"
+     ],
+     "grapes": [
+      [
+       "petit manseng",
+       "b"
+      ],
+      [
+       "gros manseng",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "passerillage sur souche"
+     ],
+     "chai": [],
+     "style": "sec, ou moelleux par passerillage (pas de botrytis) ; acidité élevée",
+     "atlas": "sud-ouest",
+     "doute": "sols et climat de Jurançon (pied des Pyrénées) non précisés dans l'atlas",
+     "top": false
+    },
+    {
+     "group": "Dordogne et Sud-Ouest",
+     "name": "Côtes de Gascogne",
+     "status": "IGP",
+     "star": true,
+     "climate": "oce",
+     "climate_label": "océanique",
+     "mods": [],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "argilo-calcaire",
+      "sable"
+     ],
+     "grapes": [
+      [
+       "colombard",
+       "b"
+      ],
+      [
+       "ugni blanc",
+       "b"
+      ],
+      [
+       "gros manseng",
+       "b"
+      ],
+      [
+       "sauvignon blanc",
+       "b"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "inox basse température",
+      "protection oxydation"
+     ],
+     "style": "blanc sec aromatique, acidité élevée ; ancienne zone de l'Armagnac",
+     "atlas": "sud-ouest",
+     "doute": "sols et relief de Gascogne non précisés dans l'atlas",
+     "top": false
+    },
+    {
+     "group": "Bourgogne",
+     "name": "Chablis",
+     "status": "AOC · communale → Grand Cru",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental frais",
+     "mods": [],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "kimmeridgien"
+     ],
+     "grapes": [
+      [
+       "chardonnay",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "protection gel"
+     ],
+     "chai": [
+      "inox + FML",
+      "bois neuf rare"
+     ],
+     "style": "sec, corps léger à moyen, acidité élevée, citron, pomme, pierres mouillées",
+     "atlas": "chablis",
+     "doute": "",
+     "top": true
+    },
+    {
+     "group": "Bourgogne",
+     "name": "Côte de Nuits · Gevrey-Chambertin · Vosne-Romanée",
+     "status": "AOC · communale → Grand Cru",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental",
+     "mods": [],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "calcaire",
+      "marnes"
+     ],
+     "grapes": [
+      [
+       "pinot noir",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "Guyot simple",
+      "haute densité"
+     ],
+     "chai": [
+      "macération à froid",
+      "fût 228 L"
+     ],
+     "style": "rouge structuré, acidité élevée, fruits rouges ; sous-bois avec l'âge",
+     "atlas": "cote-dor",
+     "doute": "",
+     "top": true
+    },
+    {
+     "group": "Bourgogne",
+     "name": "Côte de Beaune · Meursault · Puligny-Montrachet",
+     "status": "AOC · communale → Grand Cru",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental",
+     "mods": [],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "calcaire",
+      "marnes",
+      "argile"
+     ],
+     "grapes": [
+      [
+       "chardonnay",
+       "b"
+      ],
+      [
+       "pinot noir",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "Guyot simple",
+      "haute densité"
+     ],
+     "chai": [
+      "fût + bâtonnage",
+      "FML"
+     ],
+     "style": "blancs corps puissant, beurre, noisette, pain grillé ; rouges plus souples",
+     "atlas": "cote-dor",
+     "doute": "",
+     "top": true
+    },
+    {
+     "group": "Bourgogne",
+     "name": "Côte Chalonnaise · Rully · Mercurey",
+     "status": "AOC · communale → Premier Cru",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental plus frais",
+     "mods": [
+      "alt"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "calcaire",
+      "marnes"
+     ],
+     "grapes": [
+      [
+       "chardonnay",
+       "b"
+      ],
+      [
+       "pinot noir",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "corps plus léger, acidité plus élevée qu'en Côte d'Or ; aussi crémant",
+     "atlas": "chalonnaise",
+     "doute": "",
+     "top": false
+    },
+    {
+     "group": "Bourgogne",
+     "name": "Mâconnais · Pouilly-Fuissé · Saint-Véran",
+     "status": "AOC · régionale → communale",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental plus chaud",
+     "mods": [],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "calcaire",
+      "argile"
+     ],
+     "grapes": [
+      [
+       "chardonnay",
+       "b"
+      ],
+      [
+       "gamay",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "inox (Mâcon)",
+      "fût (Pouilly-Fuissé)"
+     ],
+     "style": "blanc corps moyen, acidité moyenne, melon, pêche ; Pouilly-Fuissé + riche",
+     "atlas": "maconnais",
+     "doute": "",
+     "top": false
+    },
+    {
+     "group": "Beaujolais",
+     "name": "Beaujolais · Beaujolais-Villages",
+     "status": "AOC · régionales",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental tempéré",
+     "mods": [],
+     "relief": [
+      "plaine",
+      "coteaux"
+     ],
+     "soils": [
+      "argilo-calcaire",
+      "granite"
+     ],
+     "grapes": [
+      [
+       "gamay",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "gobelet",
+      "vendange manuelle"
+     ],
+     "chai": [
+      "macération semi-carbonique"
+     ],
+     "style": "rouge pâle, corps léger, tannins faibles, framboise, banane ; à boire jeune",
+     "atlas": "beaujolais",
+     "doute": "statut : badge de la carte = « AOC · régionale → communale (cru) » ; « AOC · régionales » retenu pour Beaujolais et Beaujolais-Villages",
+     "top": false
+    },
+    {
+     "group": "Beaujolais",
+     "name": "Moulin-à-Vent · Morgon · Fleurie · Brouilly",
+     "status": "AOC · communales (crus)",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental tempéré",
+     "mods": [],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "granite",
+      "schiste"
+     ],
+     "grapes": [
+      [
+       "gamay",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "vendange manuelle"
+     ],
+     "chai": [
+      "vinification traditionnelle",
+      "parfois fût"
+     ],
+     "style": "Moulin-à-Vent, Morgon : structurés, garde ; Fleurie : violette, plus léger",
+     "atlas": "beaujolais",
+     "doute": "",
+     "top": false
+    },
+    {
+     "group": "Champagne",
+     "name": "Champagne",
+     "status": "AOC · régionale",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental frais",
+     "mods": [
+      "mer"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "craie",
+      "kimmeridgien"
+     ],
+     "grapes": [
+      [
+       "pinot noir",
+       "n"
+      ],
+      [
+       "meunier",
+       "n"
+      ],
+      [
+       "chardonnay",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "vendange manuelle"
+     ],
+     "chai": [
+      "prise de mousse",
+      "lies ≥ 12 mois"
+     ],
+     "style": "mousseux, acidité élevée, pomme, citron, brioche, pain grillé ; garde",
+     "atlas": "champagne",
+     "doute": "",
+     "top": true
+    }
+   ]
+  },
+  {
+   "id": "f22",
+   "title": "Terroirs — France (2)",
+   "rows": [
+    {
+     "group": "Alsace",
+     "name": "Alsace · Alsace Grand Cru",
+     "status": "AOC · régionale → Grand Cru",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental sec",
+     "mods": [
+      "ombre",
+      "sec"
+     ],
+     "relief": [
+      "coteaux",
+      "plaine"
+     ],
+     "soils": [
+      "granite",
+      "calcaire",
+      "marnes"
+     ],
+     "grapes": [
+      [
+       "riesling",
+       "b"
+      ],
+      [
+       "gewurztraminer",
+       "b"
+      ],
+      [
+       "pinot gris",
+       "b"
+      ],
+      [
+       "muscat",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "palissage haut",
+      "bio, biodynamie"
+     ],
+     "chai": [
+      "grands fûts anciens",
+      "FML souvent évitée"
+     ],
+     "style": "blancs aromatiques, corps moyen à puissant, du sec au liquoreux",
+     "atlas": "alsace",
+     "doute": "sols : mosaïque (aussi schiste, grès, volcanique, loess) ; 3 codes seulement",
+     "top": true
+    },
+    {
+     "group": "Alsace",
+     "name": "Vendanges Tardives · Sélection de Grains Nobles",
+     "status": "Mention",
+     "star": false,
+     "climate": "cont",
+     "climate_label": "continental sec",
+     "mods": [
+      "ombre",
+      "sec"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "granite",
+      "calcaire",
+      "marnes"
+     ],
+     "grapes": [
+      [
+       "riesling",
+       "b"
+      ],
+      [
+       "gewurztraminer",
+       "b"
+      ],
+      [
+       "pinot gris",
+       "b"
+      ],
+      [
+       "muscat",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "surmaturation",
+      "tries (SGN)"
+     ],
+     "chai": [
+      "chaptalisation interdite"
+     ],
+     "style": "VT : riches, du sec au doux ; SGN : liquoreux botrytisés concentrés",
+     "atlas": "alsace",
+     "doute": "",
+     "top": false
+    },
+    {
+     "group": "Val de Loire",
+     "name": "Muscadet",
+     "status": "AOC · régionale",
+     "star": true,
+     "climate": "oce",
+     "climate_label": "océanique",
+     "mods": [
+      "mer",
+      "pluie"
+     ],
+     "relief": [
+      "plaine"
+     ],
+     "soils": [
+      "granite",
+      "schiste"
+     ],
+     "grapes": [
+      [
+       "melon blanc",
+       "b"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "sur lie"
+     ],
+     "style": "sec, corps léger, acidité élevée, citron, pomme, pâte à pain ; perlant",
+     "atlas": "loire-nantais",
+     "doute": "relief du Pays nantais non précisé dans l'atlas",
+     "top": false
+    },
+    {
+     "group": "Val de Loire",
+     "name": "Savennières",
+     "status": "AOC · communale",
+     "star": true,
+     "climate": "oce",
+     "climate_label": "océanique modéré",
+     "mods": [
+      "fleuve"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "schiste"
+     ],
+     "grapes": [
+      [
+       "chenin blanc",
+       "b"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "blanc sec, acidité élevée, corps moyen(+) ; longue garde",
+     "atlas": "loire-anjou",
+     "doute": "",
+     "top": false
+    },
+    {
+     "group": "Val de Loire",
+     "name": "Coteaux du Layon",
+     "status": "AOC · sous-régionale (+ villages)",
+     "star": true,
+     "climate": "oce",
+     "climate_label": "océanique modéré",
+     "mods": [
+      "fleuve",
+      "brouillard"
+     ],
+     "relief": [
+      "coteaux",
+      "vallee"
+     ],
+     "soils": [
+      "schiste"
+     ],
+     "grapes": [
+      [
+       "chenin blanc",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "tries successives",
+      "passerillage"
+     ],
+     "chai": [],
+     "style": "moelleux à liquoreux, botrytisé, acidité élevée, miel ; garde",
+     "atlas": "loire-anjou",
+     "doute": "",
+     "top": false
+    },
+    {
+     "group": "Val de Loire",
+     "name": "Saumur-Champigny",
+     "status": "AOC · sous-régionale",
+     "star": true,
+     "climate": "oce",
+     "climate_label": "océanique modéré",
+     "mods": [
+      "fleuve"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "tuffeau"
+     ],
+     "grapes": [
+      [
+       "cabernet franc",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "rouge acidité moyenne(+), tannins moyens(–), framboise, fraise",
+     "atlas": "loire-anjou",
+     "doute": "relief non précisé dans l'atlas",
+     "top": false
+    },
+    {
+     "group": "Val de Loire",
+     "name": "Vouvray",
+     "status": "AOC · communales",
+     "star": true,
+     "climate": "oce",
+     "climate_label": "océanique, transition",
+     "mods": [
+      "fleuve"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "tuffeau",
+      "silex"
+     ],
+     "grapes": [
+      [
+       "chenin blanc",
+       "b"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "sec à moelleux selon l'année ; mousseux ; pomme, poire, miel ; garde",
+     "atlas": "loire-touraine",
+     "doute": "",
+     "top": true
+    },
+    {
+     "group": "Val de Loire",
+     "name": "Chinon · Bourgueil",
+     "status": "AOC · communales",
+     "star": true,
+     "climate": "oce",
+     "climate_label": "océanique, transition",
+     "mods": [
+      "fleuve"
+     ],
+     "relief": [
+      "terrasses",
+      "coteaux"
+     ],
+     "soils": [
+      "graves",
+      "sable",
+      "tuffeau"
+     ],
+     "grapes": [
+      [
+       "cabernet franc",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "terrasses : léger, fruité ; coteaux : tannins plus puissants, garde",
+     "atlas": "loire-touraine",
+     "doute": "",
+     "top": false
+    },
+    {
+     "group": "Val de Loire",
+     "name": "Sancerre · Pouilly-Fumé",
+     "status": "AOC · communales",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "continental",
+     "mods": [
+      "fleuve"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "kimmeridgien",
+      "calcaire",
+      "silex"
+     ],
+     "grapes": [
+      [
+       "sauvignon blanc",
+       "b"
+      ],
+      [
+       "pinot noir",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "inox, sans FML",
+      "pas de bois"
+     ],
+     "style": "sec, acidité élevée, groseille à maquereau, herbe coupée, fumée, silex",
+     "atlas": "loire-centre",
+     "doute": "statut : badge « AOC · communale » pour chacune, mis au pluriel",
+     "top": true
+    },
+    {
+     "group": "Vallée du Rhône",
+     "name": "Côte-Rôtie",
+     "status": "AOC · communale (cru)",
+     "star": true,
+     "climate": "semi",
+     "climate_label": "semi-continental",
+     "mods": [
+      "vent",
+      "fleuve"
+     ],
+     "relief": [
+      "pentes",
+      "terrasses"
+     ],
+     "soils": [
+      "schiste"
+     ],
+     "grapes": [
+      [
+       "syrah",
+       "n"
+      ],
+      [
+       "viognier",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "échalas",
+      "travail manuel"
+     ],
+     "chai": [
+      "co-fermentation viognier"
+     ],
+     "style": "rouge élégant, rubis intense, mûre, poivre noir, violette ; garde",
+     "atlas": "rhone-nord",
+     "doute": "",
+     "top": true
+    },
+    {
+     "group": "Vallée du Rhône",
+     "name": "Condrieu",
+     "status": "AOC · communale (cru)",
+     "star": true,
+     "climate": "semi",
+     "climate_label": "semi-continental",
+     "mods": [
+      "vent",
+      "fleuve"
+     ],
+     "relief": [
+      "pentes",
+      "terrasses"
+     ],
+     "soils": [
+      "granite"
+     ],
+     "grapes": [
+      [
+       "viognier",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "travail manuel"
+     ],
+     "chai": [
+      "parfois fût"
+     ],
+     "style": "blanc fort en alcool, acidité faible, corps puissant, abricot, pêche",
+     "atlas": "rhone-nord",
+     "doute": "",
+     "top": true
+    },
+    {
+     "group": "Vallée du Rhône",
+     "name": "Hermitage · Cornas",
+     "status": "AOC · communales (crus)",
+     "star": true,
+     "climate": "semi",
+     "climate_label": "semi-continental",
+     "mods": [
+      "vent",
+      "fleuve"
+     ],
+     "relief": [
+      "pentes",
+      "terrasses"
+     ],
+     "soils": [
+      "granite",
+      "loess",
+      "alluvions"
+     ],
+     "grapes": [
+      [
+       "syrah",
+       "n"
+      ],
+      [
+       "marsanne",
+       "b"
+      ],
+      [
+       "roussanne",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "échalas",
+      "travail manuel"
+     ],
+     "chai": [
+      "grappes entières",
+      "bois neuf rare"
+     ],
+     "style": "rouge corps puissant, tannins puissants, mûre, poivre noir ; longue garde",
+     "atlas": "rhone-nord",
+     "doute": "",
+     "top": true
+    },
+    {
+     "group": "Vallée du Rhône",
+     "name": "Crozes-Hermitage · Saint-Joseph",
+     "status": "AOC · communales (crus)",
+     "star": false,
+     "climate": "semi",
+     "climate_label": "semi-continental",
+     "mods": [
+      "vent",
+      "fleuve"
+     ],
+     "relief": [
+      "plaine",
+      "pentes"
+     ],
+     "soils": [
+      "granite",
+      "galets",
+      "alluvions"
+     ],
+     "grapes": [
+      [
+       "syrah",
+       "n"
+      ],
+      [
+       "marsanne",
+       "b"
+      ],
+      [
+       "roussanne",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "mécanisable (Crozes)"
+     ],
+     "chai": [],
+     "style": "rouges plus légers, fruités, poivre noir ; accessibles jeunes",
+     "atlas": "rhone-nord",
+     "doute": "",
+     "top": false
+    },
+    {
+     "group": "Vallée du Rhône",
+     "name": "Côtes du Rhône · Côtes du Rhône Villages",
+     "status": "AOC · régionale",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen",
+     "mods": [
+      "vent",
+      "sec"
+     ],
+     "relief": [
+      "plaine",
+      "coteaux"
+     ],
+     "soils": [
+      "galets",
+      "argile",
+      "calcaire"
+     ],
+     "grapes": [
+      [
+       "grenache",
+       "n"
+      ],
+      [
+       "syrah",
+       "n"
+      ],
+      [
+       "mourvèdre",
+       "n"
+      ],
+      [
+       "cinsault",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "gobelet bas"
+     ],
+     "chai": [
+      "cuves béton",
+      "assemblage"
+     ],
+     "style": "rouge fruité, fort en alcool, fraise, framboise, poivre blanc",
+     "atlas": "rhone-sud",
+     "doute": "style des Côtes du Rhône repris du style général du Rhône méridional",
+     "top": false
+    },
+    {
+     "group": "Vallée du Rhône",
+     "name": "Châteauneuf-du-Pape",
+     "status": "AOC · communale (cru)",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen",
+     "mods": [
+      "vent",
+      "sec"
+     ],
+     "relief": [
+      "plaine"
+     ],
+     "soils": [
+      "galets",
+      "sable",
+      "calcaire"
+     ],
+     "grapes": [
+      [
+       "grenache",
+       "n"
+      ],
+      [
+       "syrah",
+       "n"
+      ],
+      [
+       "mourvèdre",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "gobelet bas",
+      "vieilles vignes"
+     ],
+     "chai": [
+      "grands fûts anciens",
+      "assemblage 13 cépages"
+     ],
+     "style": "rouge corps puissant, fort en alcool, fraise mûre, poivre blanc ; garde",
+     "atlas": "rhone-sud",
+     "doute": "",
+     "top": true
+    },
+    {
+     "group": "Vallée du Rhône",
+     "name": "Gigondas · Vacqueyras",
+     "status": "AOC · communales (crus)",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen",
+     "mods": [
+      "alt",
+      "vent"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "calcaire"
+     ],
+     "grapes": [
+      [
+       "grenache",
+       "n"
+      ],
+      [
+       "syrah",
+       "n"
+      ],
+      [
+       "mourvèdre",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "gobelet bas"
+     ],
+     "chai": [],
+     "style": "rouge structuré, corps puissant, fort en alcool ; Vacqueyras plus souple",
+     "atlas": "rhone-sud",
+     "doute": "",
+     "top": false
+    },
+    {
+     "group": "Vallée du Rhône",
+     "name": "Tavel",
+     "status": "AOC · communale (cru, rosé)",
+     "star": false,
+     "climate": "med",
+     "climate_label": "méditerranéen",
+     "mods": [
+      "vent",
+      "sec"
+     ],
+     "relief": [
+      "plaine"
+     ],
+     "soils": [
+      "galets",
+      "sable",
+      "calcaire"
+     ],
+     "grapes": [
+      [
+       "grenache",
+       "n"
+      ],
+      [
+       "cinsault",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "macération longue"
+     ],
+     "style": "rosé couleur intense, corps puissant, de gastronomie",
+     "atlas": "rhone-sud",
+     "doute": "sols et relief de Tavel non précisés dans l'atlas (repris du Rhône méridional)",
+     "top": false
+    },
+    {
+     "group": "Sud de la France",
+     "name": "Languedoc · Corbières · Minervois · Fitou",
+     "status": "AOC · régionale + sous-régionales",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen chaud",
+     "mods": [
+      "vent",
+      "sec",
+      "alt"
+     ],
+     "relief": [
+      "coteaux",
+      "montagne"
+     ],
+     "soils": [
+      "schiste",
+      "calcaire",
+      "galets"
+     ],
+     "grapes": [
+      [
+       "carignan",
+       "n"
+      ],
+      [
+       "grenache",
+       "n"
+      ],
+      [
+       "syrah",
+       "n"
+      ],
+      [
+       "mourvèdre",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "vieilles vignes"
+     ],
+     "chai": [
+      "macération carbonique"
+     ],
+     "style": "rouges mûrs, corps moyen à puissant, fruits noirs, poivre noir, réglisse",
+     "atlas": "languedoc",
+     "doute": "",
+     "top": false
+    },
+    {
+     "group": "Sud de la France",
+     "name": "Picpoul de Pinet",
+     "status": "AOC · sous-régionale",
+     "star": false,
+     "climate": "med",
+     "climate_label": "méditerranéen",
+     "mods": [
+      "mer"
+     ],
+     "relief": [
+      "plaine"
+     ],
+     "soils": [
+      "calcaire"
+     ],
+     "grapes": [
+      [
+       "picpoul",
+       "b"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "blanc sec, acidité élevée, citron ; avec les huîtres",
+     "atlas": "languedoc",
+     "doute": "sols et relief de Picpoul de Pinet non précisés dans l'atlas ; mod « mer » = étang de Thau",
+     "top": false
+    },
+    {
+     "group": "Sud de la France",
+     "name": "Pays d'Oc",
+     "status": "IGP",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen chaud",
+     "mods": [
+      "sec"
+     ],
+     "relief": [
+      "plaine"
+     ],
+     "soils": [
+      "fertile",
+      "alluvions"
+     ],
+     "grapes": [
+      [
+       "merlot",
+       "n"
+      ],
+      [
+       "cabernet sauvignon",
+       "n"
+      ],
+      [
+       "chardonnay",
+       "b"
+      ],
+      [
+       "sauvignon blanc",
+       "b"
+      ]
+     ],
+     "vigne": [
+      "irrigation",
+      "vendange mécanique"
+     ],
+     "chai": [],
+     "style": "vins de cépage fruités, gros volumes, prix accessibles",
+     "atlas": "languedoc",
+     "doute": "",
+     "top": false
+    },
+    {
+     "group": "Sud de la France",
+     "name": "Côtes du Roussillon · Côtes du Roussillon Villages",
+     "status": "AOC · régionale → sous-régionale",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen chaud",
+     "mods": [
+      "vent",
+      "sec"
+     ],
+     "relief": [
+      "coteaux",
+      "montagne"
+     ],
+     "soils": [
+      "schiste",
+      "granite",
+      "calcaire"
+     ],
+     "grapes": [
+      [
+       "grenache",
+       "n"
+      ],
+      [
+       "carignan",
+       "n"
+      ],
+      [
+       "syrah",
+       "n"
+      ],
+      [
+       "mourvèdre",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [],
+     "style": "rouges mûrs, corps puissant, fort en alcool ; Villages plus qualitatif",
+     "atlas": "roussillon",
+     "doute": "style du Roussillon non détaillé dans l'atlas (déduit du climat le plus chaud et sec de France)",
+     "top": false
+    },
+    {
+     "group": "Sud de la France",
+     "name": "Côtes de Provence",
+     "status": "AOC · régionale (+ dénominations de terroir)",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen",
+     "mods": [
+      "vent",
+      "mer"
+     ],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "calcaire",
+      "schiste"
+     ],
+     "grapes": [
+      [
+       "grenache",
+       "n"
+      ],
+      [
+       "cinsault",
+       "n"
+      ],
+      [
+       "syrah",
+       "n"
+      ],
+      [
+       "mourvèdre",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "vendange de nuit"
+     ],
+     "chai": [
+      "pressurage direct",
+      "inox basse température"
+     ],
+     "style": "rosé pâle saumon, sec, corps léger, acidité moyenne(+), fraise, agrumes",
+     "atlas": "provence",
+     "doute": "relief non précisé dans l'atlas ; schiste = roches cristallines et schistes de l'est (Maures)",
+     "top": false
+    },
+    {
+     "group": "Sud de la France",
+     "name": "Bandol",
+     "status": "AOC · communale",
+     "star": true,
+     "climate": "med",
+     "climate_label": "méditerranéen",
+     "mods": [
+      "mer"
+     ],
+     "relief": [
+      "terrasses"
+     ],
+     "soils": [
+      "calcaire"
+     ],
+     "grapes": [
+      [
+       "mourvèdre",
+       "n"
+      ],
+      [
+       "grenache",
+       "n"
+      ],
+      [
+       "cinsault",
+       "n"
+      ]
+     ],
+     "vigne": [],
+     "chai": [
+      "bois ≥ 18 mois",
+      "grands fûts anciens"
+     ],
+     "style": "rouge tannins puissants, fruits noirs, gibier ; longue garde ; rosé",
+     "atlas": "provence",
+     "doute": "",
+     "top": false
+    },
+    {
+     "group": "Crémants",
+     "name": "Crémant d'Alsace · de Bourgogne · de Loire",
+     "status": "AOC · régionale (mousseux)",
+     "star": true,
+     "climate": "cont",
+     "climate_label": "variable selon région",
+     "mods": [],
+     "relief": [
+      "coteaux"
+     ],
+     "soils": [
+      "calcaire",
+      "tuffeau"
+     ],
+     "grapes": [
+      [
+       "pinot blanc",
+       "b"
+      ],
+      [
+       "chardonnay",
+       "b"
+      ],
+      [
+       "chenin blanc",
+       "b"
+      ],
+      [
+       "pinot noir",
+       "n"
+      ]
+     ],
+     "vigne": [
+      "vendange manuelle"
+     ],
+     "chai": [
+      "méthode traditionnelle",
+      "lies ≥ 9 mois"
+     ],
+     "style": "mousseux fruité, moins d'autolyse que Champagne ; bon rapport qualité-prix",
+     "atlas": "cremants",
+     "doute": "climat : variable selon la région d'origine (continental pour Alsace et Bourgogne, océanique pour la Loire)",
+     "top": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,378 @@
+{
+ "exam": 3,
+ "questions": [
+  {
+   "id": "e3q1",
+   "title": "Espagne : Rioja Gran Reserva et verdejo de Rueda",
+   "themes": [
+    "eu",
+    "viti",
+    "vini"
+   ],
+   "freq": 3,
+   "source": "Classique : l'Espagne (Rioja, Rueda) ; plan WSET : question 1 = vins tranquilles, menée par deux étiquettes.",
+   "intro": "Le vin A est un Rioja de style traditionnel, assemblage de tempranillo et de garnacha élevé en barriques de chêne américain. Le vin B est un verdejo de Rueda vinifié en cuve inox.",
+   "labels": [
+    {
+     "cap": "Vin A",
+     "l1": "Rioja",
+     "l2": [
+      "Gran Reserva",
+      "Denominación de Origen Calificada"
+     ],
+     "l3": [
+      "2015",
+      "14 % vol"
+     ]
+    },
+    {
+     "cap": "Vin B",
+     "l1": "Verdejo",
+     "l2": [
+      "Rueda",
+      "Denominación de Origen"
+     ],
+     "l3": [
+      "2025",
+      "13 % vol"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Décrivez les vins A et B sous les rubriques : douceur, acidité, corps, arômes, aptitude au vieillissement.",
+     "pts": 8,
+     "a": [
+      "Vin A — douceur : sec.",
+      "Vin A — acidité : moyenne.",
+      "Vin A — corps : moyen à puissant, tannins fondus par le long élevage.",
+      "Vin A — arômes du chêne américain : vanille, noix de coco, aneth.",
+      "Vin A — arômes d'évolution : cuir, champignon, tabac.",
+      "Vin A — fruit évolué : figue, pruneau (la fraise et la cerise rouge du tempranillo jeune ont évolué).",
+      "Vin A — aptitude : vendu prêt à boire ; peut être bu maintenant, mais bon potentiel de garde.",
+      "Vin B — douceur : sec.",
+      "Vin B — acidité : moyenne(+).",
+      "Vin B — corps : moyen.",
+      "Vin B — arômes : herbe coupée, fenouil.",
+      "Vin B — arômes : pamplemousse, amande en finale ; pas de notes de chêne.",
+      "Vin B — aptitude : à boire, ne gagnerait pas à vieillir davantage."
+     ],
+     "alt": "Vin A : couleur grenat à tuilé acceptée en complément. Vin B : sauvignon blanc parfois assemblé (notes plus herbacées).",
+     "tip": "Il faut traiter les deux vins : 4 points au plus pour un seul. « Fruité » ou « boisé » sans descripteur précis ne rapporte rien."
+    },
+    {
+     "n": "2",
+     "q": "Expliquez comment les influences atlantique et méditerranéenne créent des différences au sein de la Rioja, et pourquoi le producteur du vin A assemble tempranillo et garnacha.",
+     "pts": 6,
+     "a": [
+      "La Sierra de Cantabria, au nord, abrite le vignoble des vents froids et humides de l'Atlantique.",
+      "À l'ouest, influence atlantique : plus frais et plus humide → maturation plus lente, acidité mieux gardée, vins plus fins.",
+      "Le tempranillo, précoce, convient à cette partie fraîche : il y mûrit sans surmaturité → fraise, cerise rouge, acidité moyenne.",
+      "À l'est, influence méditerranéenne : plus chaud et sec → la garnacha, tardive, qui supporte chaleur et sécheresse, y mûrit pleinement.",
+      "garnacha très mûre → beaucoup de sucre → vin fort en alcool, au corps plus puissant, fruits rouges mûrs.",
+      "Assemblage : la garnacha, très mûre, apporte corps, alcool et fruit mûr au tempranillo (fraise, cerise rouge, tannins moyens, garde).",
+      "Assembler des zones et des cépages limite les effets d'un millésime difficile dans une zone et garde un style constant."
+     ],
+     "alt": "Noms des sous-zones acceptés sans être exigés : Rioja Alta et Rioja Alavesa (ouest), Rioja Oriental (est). Graciano (acidité, arômes) et mazuelo (acidité, couleur) peuvent compléter l'assemblage.",
+     "tip": "Climat sans effet sur le raisin et le vin : moitié des points. Le climat de la Rioja est continental, influencé par l'océan à l'ouest."
+    },
+    {
+     "n": "3",
+     "q": "Le vin A coûte beaucoup plus cher qu'un Rioja Crianza du même producteur. Expliquez pourquoi.",
+     "pts": 5,
+     "a": [
+      "Gran Reserva : au moins 60 mois de vieillissement avant la mise en vente, dont 24 en fût (Crianza : 24 mois, dont 12 en fût).",
+      "Le vin reste des années en cave : coût de stockage et argent immobilisé avant toute vente.",
+      "Deux fois plus de temps en barrique : achat et entretien des fûts, ouillage, main-d'œuvre, pertes par évaporation.",
+      "Seuls les meilleurs lots, souvent des meilleures années, supportent un élevage aussi long → sélection stricte, volumes faibles.",
+      "Le client reçoit un vin déjà évolué (cuir, figue), prêt à boire et complexe : un style rare et recherché, que le marché paie plus cher."
+     ],
+     "alt": "",
+     "tip": "Citer seulement « il est plus vieux » ne rapporte qu'un point : il faut relier chaque durée ou chaque choix à un coût."
+    },
+    {
+     "n": "4",
+     "q": "Rueda : expliquez comment l'altitude du vignoble et les choix faits à la vendange et au chai préservent les arômes du vin B.",
+     "pts": 6,
+     "a": [
+      "Plateau à 700-800 m : nuits fraîches, forte amplitude thermique diurne → le raisin garde acidité et arômes malgré des étés chauds.",
+      "Vendange mécanique de nuit : raisins frais, récoltés vite au bon moment → arômes et acidité préservés, pas de fermentation précoce.",
+      "Protection contre l'oxydation du moût et du vin (SO₂, gaz inerte, cuves pleines) → arômes frais d'herbe coupée et de pamplemousse gardés.",
+      "Cette protection garde aussi une couleur pâle et évite les notes d'oxydation, auxquelles le verdejo est sensible.",
+      "Fermentation en cuve inox à basse température → arômes primaires du cépage préservés, vin vif et propre.",
+      "Pas de fût pour la plupart des cuvées → pas de vanille ni de pain grillé qui masqueraient les arômes du verdejo.",
+      "Mise en bouteille et vente rapides → le vin est bu jeune, quand ses arômes primaires sont les plus intenses."
+     ],
+     "alt": "Certaines cuvées sont élevées sur lies ou en fût : plus de texture et de complexité, arômes du cépage moins nets.",
+     "tip": "Chaque technique doit être reliée à son effet sur les arômes ; « vinifié en inox » sans explication = un demi-point."
+    }
+   ]
+  },
+  {
+   "id": "e3q2",
+   "title": "Le cabernet sauvignon : Bordeaux et Australie",
+   "themes": [
+    "fr",
+    "nm",
+    "viti"
+   ],
+   "freq": 3,
+   "source": "Classique : question par cépage sur trois régions ; plan WSET : question 2 = vins tranquilles et vignoble.",
+   "intro": "Le cabernet sauvignon est planté dans le monde entier, mais ses meilleurs vins viennent de quelques régions bien précises, comme le Haut-Médoc, Coonawarra et Margaret River.",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Le cabernet sauvignon débourre et mûrit tard, et sa peau est épaisse. Expliquez pourquoi il a besoin d'un site chaud et de sols drainants, et ce qui arrive au vin quand il mûrit mal.",
+     "pts": 4,
+     "a": [
+      "Maturité tardive → il lui faut une saison longue et chaude pour mûrir avant les pluies et le froid de l'automne.",
+      "Peau épaisse → il faut chaleur et soleil pour que les tannins mûrissent ; en retour, couleur intense et tannins puissants.",
+      "Sols drainants (graves) : se réchauffent vite et rendent la chaleur la nuit → maturité possible même en climat océanique.",
+      "Sols drainants : peu d'eau → vigueur limitée, rendements plus faibles, la vigne consacre son énergie aux raisins.",
+      "Raisins mal mûrs → poivron vert (herbacé), tannins verts et astringents, acidité élevée : vin déséquilibré."
+     ],
+     "alt": "",
+     "tip": "Décrire le cépage sans le relier au site (chaleur, drainage) ne rapporte pas de point."
+    },
+    {
+     "n": "2",
+     "q": "Pour chacune de ces trois régions — Haut-Médoc, Coonawarra, Margaret River — expliquez comment les facteurs naturels permettent au cabernet sauvignon de mûrir, et identifiez un risque climatique pour la récolte.",
+     "pts": 9,
+     "a": [
+      "Haut-Médoc : climat océanique modéré (Gulf Stream), saison longue ; l'estuaire de la Gironde adoucit les températures.",
+      "Haut-Médoc : croupes de graves près de l'estuaire, chaudes et drainantes → le cabernet tardif y mûrit : tannins mûrs, cassis.",
+      "Haut-Médoc, risque : pluie à la floraison (coulure) ou aux vendanges, mildiou → millésimes variables, cabernet parfois peu mûr.",
+      "Coonawarra : climat frais (Southern Ocean, courants froids) → maturation lente : acidité moyenne(+), cassis, menthe, eucalyptus.",
+      "Coonawarra : terra rossa (argile rouge sur calcaire), drainante, nappe d'eau accessible → vigueur maîtrisée, raisins concentrés.",
+      "Coonawarra, risque : gel de printemps, pluie possible aux vendanges.",
+      "Margaret River : océan Indien sur trois côtés → climat méditerranéen très régulier : cabernet mûr presque chaque année.",
+      "Margaret River : l'océan modère la chaleur → acidité gardée, cabernet élégant, de style bordelais.",
+      "Margaret River, risque : vents forts au printemps, pendant la floraison → nouaison difficile, rendements plus faibles."
+     ],
+     "alt": "Haut-Médoc : gel de printemps accepté. Margaret River : oiseaux et kangourous (filets) ne sont pas climatiques, acceptés en complément.",
+     "tip": "3 points par région : deux facteurs qui aident la maturité, reliés au raisin, et un risque. Le même facteur répété pour les trois régions ne compte qu'une fois."
+    },
+    {
+     "n": "3",
+     "q": "Identifiez trois choix faits au chai par un cru classé du Haut-Médoc et expliquez la caractéristique que chacun donne au vin.",
+     "pts": 6,
+     "a": [
+      "Assemblage avec le merlot, précoce, vendangé avant les pluies d'automne → assurance contre un millésime difficile.",
+      "Le merlot apporte rondeur, chair et prune ; il assouplit les tannins puissants du cabernet sauvignon.",
+      "Fermentation séparée par parcelle, puis assemblage → le producteur garde les meilleurs lots pour le grand vin.",
+      "Les lots moins réussis vont dans le second vin → grand vin plus concentré, qualité plus régulière.",
+      "Élevage de 18 à 24 mois en barriques bordelaises de 225 L → oxygénation lente : tannins assouplis, complexité.",
+      "Beaucoup de bois neuf → arômes de vanille et de pain grillé, structure pour une longue garde.",
+      "cabernet franc ou petit verdot en appoint → arômes, couleur et fraîcheur supplémentaires."
+     ],
+     "alt": "",
+     "tip": "1 point pour le choix, 1 point pour sa caractéristique dans le vin. Un choix au vignoble (vendange verte, effeuillage) ne répond pas à la question."
+    },
+    {
+     "n": "4",
+     "q": "Comparez un cabernet sauvignon de qualité de Coonawarra et un Haut-Médoc de qualité, tous deux jeunes, sous les rubriques : acidité, tannins, arômes, aptitude au vieillissement.",
+     "pts": 6,
+     "a": [
+      "Acidité : moyenne(+) pour les deux (climat frais à Coonawarra, océanique en Haut-Médoc).",
+      "Tannins : moyens(+) à puissants en Haut-Médoc ; moyens(+), mûrs, à Coonawarra.",
+      "Arômes communs : cassis, avec les notes du chêne (vanille, pain grillé).",
+      "Haut-Médoc : cèdre, prune bleue ; poivron vert possible les années fraîches.",
+      "Coonawarra : menthe, eucalyptus, fruits noirs plus mûrs.",
+      "Aptitude : les deux peuvent être bus maintenant, mais ont un bon potentiel de garde.",
+      "Haut-Médoc : avec l'âge, tabac, sous-bois ; très longue garde pour les meilleurs crus."
+     ],
+     "alt": "",
+     "tip": "Comparer point par point : décrire un seul vin plafonne à 3 points."
+    }
+   ]
+  },
+  {
+   "id": "e3q3",
+   "title": "La syrah : Rhône septentrional et Barossa Valley",
+   "themes": [
+    "fr",
+    "nm",
+    "serv"
+   ],
+   "freq": 3,
+   "source": "Classique : la syrah, Ancien et Nouveau Monde ; plan WSET : question 3 = vins tranquilles + conseil et service.",
+   "intro": "La syrah donne deux grands styles : celui du Rhône septentrional (Hermitage, Côte-Rôtie, Crozes-Hermitage) et celui du shiraz de la Barossa Valley, en Australie-Méridionale.",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Comparez les facteurs naturels et la conduite de la vigne à Hermitage et dans la Barossa Valley, et expliquez leur effet sur le raisin.",
+     "pts": 8,
+     "a": [
+      "Hermitage : climat semi-continental, étés chauds → la syrah mûrit sans excès : acidité moyenne(+), poivre noir, violette.",
+      "Hermitage : colline exposée plein sud au-dessus du Rhône → soleil maximal, maturité complète à cette latitude.",
+      "Hermitage : granite pauvre et drainant (à l'ouest) → vigueur faible, petits rendements, raisins concentrés.",
+      "Hermitage : le mistral, froid et sec, assainit le vignoble (moins de maladies) mais casse les rameaux → vignes attachées à un échalas.",
+      "Hermitage : pentes raides en terrasses à murets de pierre sèche → tout à la main, coût élevé.",
+      "Barossa : climat chaud et sec → raisins très mûrs, beaucoup de sucre : fort en alcool, fruits noirs cuits, acidité plus faible.",
+      "Barossa : sécheresse → irrigation souvent nécessaire pour éviter un stress hydrique excessif.",
+      "Barossa : parmi les plus vieilles vignes de shiraz au monde, franches de pied (pas de phylloxéra) → rendements faibles, raisins concentrés.",
+      "Barossa : vallée large et assez plate → vignes en fond de vallée, mécanisation possible, coûts plus bas qu'à Hermitage."
+     ],
+     "alt": "Hermitage : loess et alluvions à l'est de la colline acceptés. Barossa : acidification au chai acceptée comme conséquence de l'acidité faible.",
+     "tip": "Comparer point par point : une seule région traitée plafonne à 4 points. « Climat chaud » sans effet sur le raisin = un demi-point."
+    },
+    {
+     "n": "2",
+     "q": "Identifiez trois choix de vinification ou d'élevage — au moins un dans chaque région — et expliquez la caractéristique que chacun donne au vin.",
+     "pts": 6,
+     "a": [
+      "Côte-Rôtie : syrah co-fermentée avec un peu de viognier (jusqu'à 20 %)…",
+      "… qui stabilise la couleur et ajoute des notes florales : vin plus élégant.",
+      "Rhône septentrional : élevage en fûts ou en demi-muids, peu de bois neuf…",
+      "… donc oxygénation douce sans goût de chêne marqué : le poivre et la violette de la syrah restent au premier plan.",
+      "Barossa : élevage traditionnel en chêne américain…",
+      "… qui ajoute vanille et noix de coco au fruit noir très mûr.",
+      "Barossa : de plus en plus de chêne français → notes plus discrètes (vanille, pain grillé), plus de finesse.",
+      "Barossa : acidification, courante en climat chaud → corrige l'acidité faible des raisins très mûrs, vin plus équilibré."
+     ],
+     "alt": "Fermentation en grappes entières (Rhône septentrional) acceptée comme choix, si son effet est expliqué.",
+     "tip": "1 point pour le choix, 1 point pour sa caractéristique. Trois choix dans la même région : 4 points au plus."
+    },
+    {
+     "n": "3",
+     "q": "Comparez un Crozes-Hermitage issu de la partie plate de l'appellation et un Hermitage : vignoble, coût de production et style du vin.",
+     "pts": 6,
+     "a": [
+      "Crozes-Hermitage : la plus grande appellation, autour d'Hermitage ; partie plate au sud, sur alluvions et galets.",
+      "Crozes : terrain plat → vendange mécanique possible, moins de main-d'œuvre → coût et prix plus bas.",
+      "Hermitage : petite colline exposée plein sud, terrasses travaillées à la main → coût élevé, petits volumes, prix élevé.",
+      "Crozes : vins plus légers, fruités et accessibles : corps moyen, mûre, prune, poivre noir, tannins moyens.",
+      "Hermitage : corps puissant, couleur intense, tannins moyens(+) à puissants, fruits noirs, poivre, viande, fumée.",
+      "Crozes : à boire dans ses premières années ; Hermitage : très longue garde.",
+      "Hermitage : site renommé et forte demande → prix encore plus élevés que ne le justifient les seuls coûts."
+     ],
+     "alt": "",
+     "tip": "« Crozes est moins bon » sans cause (relief, coût, style) ne rapporte rien."
+    },
+    {
+     "n": "4",
+     "q": "Un client aime l'Hermitage et cherche un vin australien de syrah dans un style proche. Recommandez une région australienne et justifiez votre choix, puis indiquez comment servir un Hermitage de 15 ans (température, décantation, verre).",
+     "pts": 5,
+     "a": [
+      "Recommandation : un shiraz de climat frais, par exemple de l'Eden Valley, du Great Southern ou de la Yarra Valley (pas de la Barossa).",
+      "Justification : climat plus frais (altitude, océan) → acidité plus élevée, alcool plus modéré, poivre noir : proche du Rhône nord.",
+      "Température : 15-18 °C.",
+      "Décantation : un Hermitage de 15 ans a souvent un dépôt → bouteille debout, puis verser lentement en carafe et arrêter au dépôt.",
+      "Verre : grand verre à vin rouge, au large bol, pour laisser s'exprimer des arômes complexes."
+     ],
+     "alt": "Great Southern : « shiraz au poivre noir » ; Eden Valley : « shiraz plus fin » ; Yarra Valley : « shiraz de climat frais ».",
+     "tip": "Recommander un shiraz de la Barossa, au style opposé, fait perdre les 2 points de la recommandation."
+    }
+   ]
+  },
+  {
+   "id": "e3q4",
+   "title": "Champagne et Muscat de Rutherglen",
+   "themes": [
+    "eff",
+    "doux",
+    "serv"
+   ],
+   "freq": 3,
+   "source": "Classique : Champagne et muscats fortifiés ; plan WSET : question 4 = effervescents + mutés + service.",
+   "intro": "Une cave propose un Brut non millésimé, un Champagne millésimé et le Champagne rosé de l'étiquette, ainsi qu'un Muscat de Rutherglen (Victoria, Australie).",
+   "labels": [
+    {
+     "cap": "Étiquette",
+     "l1": "Champagne",
+     "l2": [
+      "Rosé",
+      "Extra Brut"
+     ],
+     "l3": [
+      "Appellation d'origine contrôlée",
+      "12 % vol"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Expliquez comment le climat et les sols de la Champagne influencent le raisin et le vin de base.",
+     "pts": 5,
+     "a": [
+      "49° N, en limite de maturité : climat frais, le raisin mûrit juste assez → acidité élevée, alcool potentiel bas.",
+      "C'est l'idéal pour un vin de base : la prise de mousse ajoutera de l'alcool, et l'acidité élevée donne la fraîcheur.",
+      "Climat continental à influence océanique : gel de printemps, grêle, pluie → rendements et qualité variables d'une année à l'autre.",
+      "Le meunier, qui débourre tard, limite le risque de gel (Vallée de la Marne).",
+      "Craie : draine bien → racines profondes, raisins sains malgré la pluie.",
+      "Craie : garde une réserve d'eau → la vigne ne manque pas d'eau en été, maturation régulière.",
+      "Craie : réfléchit la lumière et la chaleur → aide la maturité dans ce climat frais."
+     ],
+     "alt": "Marnes kimméridgiennes de la Côte des Bar acceptées.",
+     "tip": "Ne pas décrire ici la prise de mousse ou l'autolyse : la question porte sur le raisin et le vin de base."
+    },
+    {
+     "n": "2",
+     "q": "Expliquez comment l'assemblage de cépages, de crus et de vins de réserve donne au Brut non millésimé un style constant, puis expliquez ce qui distingue le Champagne millésimé.",
+     "pts": 7,
+     "a": [
+      "pinot noir (Montagne de Reims, Côte des Bar) → structure, corps, fruits rouges.",
+      "chardonnay (Côte des Blancs) → finesse, acidité élevée, aptitude à la garde.",
+      "meunier (Vallée de la Marne) → fruité, vin accessible jeune.",
+      "Crus de plusieurs zones et villages : chacun apporte son caractère ; l'assemblage compense un secteur touché par le gel ou la grêle.",
+      "Vins de réserve des années précédentes, gardés en cave → compensent un millésime faible, ajoutent maturité et complexité.",
+      "Ainsi la maison reproduit chaque année le même style maison, quel que soit le millésime.",
+      "Millésimé : vins d'une seule année, déclarée seulement les bonnes années → il reflète l'année, son style varie.",
+      "Millésimé : au moins 3 ans avant la vente, contre 15 mois (dont 12 sur lies) → plus d'autolyse et d'évolution (pain grillé, noisette, miel).",
+      "Millésimé : volumes limités, élevage plus long → plus cher, bonne aptitude au vieillissement."
+     ],
+     "alt": "",
+     "tip": "Citer les cépages sans leur apport au vin ne rapporte rien. Le millésimé n'est pas « meilleur » par principe : il exprime une année."
+    },
+    {
+     "n": "3",
+     "q": "Expliquez ce que les mentions « Rosé » et « Extra Brut » de l'étiquette indiquent sur l'élaboration et le style de ce vin.",
+     "pts": 3,
+     "a": [
+      "Rosé : obtenu par assemblage d'un peu de vin rouge tranquille (pinots de Champagne) avec le vin de base blanc → couleur et fruits rouges.",
+      "La Champagne est la seule AOC française où ce mélange de vin rouge et de vin blanc est permis pour un rosé.",
+      "Extra Brut : 0 à 6 g/L de sucre → très sec, plus sec qu'un Brut (moins de 12 g/L).",
+      "Avec l'acidité élevée du Champagne, ce faible dosage donne un vin très vif."
+     ],
+     "alt": "",
+     "tip": "« Extra Brut » n'est pas « extra sucré » : c'est l'un des styles les plus secs (seul le Brut Nature, 0-3 g/L, l'est davantage)."
+    },
+    {
+     "n": "4",
+     "q": "Le Muscat de Rutherglen est muté au début de la fermentation, puis élevé pendant des années en solera dans des hangars très chauds. Expliquez l'effet de chacun de ces choix, puis décrivez le style du vin.",
+     "pts": 6,
+     "a": [
+      "Climat chaud et continental : les raisins (muscat à petits grains rouges) sont laissés passerillés sur souche → sucre très concentré.",
+      "Mutage tôt : l'eau-de-vie arrête les levures → la plus grande partie du sucre reste : vin très doux et fort en alcool.",
+      "Solera : on soutire une partie des fûts les plus vieux et on complète avec des vins plus jeunes → style constant, sans millésime.",
+      "Solera : les vieux vins transmettent leur complexité aux plus jeunes → arômes d'évolution prononcés.",
+      "Hangars très chauds : la chaleur accélère l'oxydation dans les vieux fûts → couleur brune ; l'évaporation concentre le vin.",
+      "Style : très doux, corps puissant, fort en alcool ; caramel, noix, café, figue, raisins secs ; finale longue.",
+      "Vendu prêt à boire : il ne gagnerait pas à vieillir en bouteille."
+     ],
+     "alt": "",
+     "tip": "Décrire un Muscat de Beaumes-de-Venise (doré, raisin frais, à boire jeune) ne répond pas : la question porte sur l'élevage oxydatif."
+    },
+    {
+     "n": "5",
+     "q": "Un client achète six bouteilles du Champagne rosé de l'étiquette pour un dîner dans quelques mois, qu'il finira avec le Muscat de Rutherglen. Conseillez-le : conservation à la maison, température et verre pour le Champagne, ordre de service des deux vins.",
+     "pts": 4,
+     "a": [
+      "Conserver au frais, à température constante (10-15 °C), sans vibrations : les variations font travailler le bouchon.",
+      "Bouteilles couchées, à l'abri de la lumière (qui abîme le vin) : le bouchon reste humide et étanche.",
+      "Servir bien frais, 6-10 °C (seau d'eau et de glace) : mousse maîtrisée à l'ouverture, vin plus vif.",
+      "Verre : flûte ou verre tulipe, qui garde les bulles et concentre les arômes.",
+      "Ordre : le Champagne, sec et léger, au début du repas ; le Muscat de Rutherglen, doux et fort en alcool, à la fin (sec avant doux).",
+      "Un Champagne non millésimé est prêt à boire à la vente : inutile de le garder des années."
+     ],
+     "alt": "",
+     "tip": "« Au frigo » pour plusieurs mois ne convient pas : trop sec et vibrations ; le réfrigérateur sert seulement à rafraîchir avant le service."
+    }
+   ]
+  }
+ ]
+}

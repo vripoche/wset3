@@ -1,0 +1,339 @@
+{
+ "exam": 4,
+ "questions": [
+  {
+   "id": "e4q1",
+   "title": "Piémont et Vénétie : nebbiolo et raisins séchés",
+   "themes": [
+    "eu",
+    "viti",
+    "vini"
+   ],
+   "freq": 3,
+   "source": "Classique : l'Italie du Nord revient souvent ; plan WSET : question 1 = vins tranquilles, facteurs de la vigne et du chai.",
+   "intro": "",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Barolo : expliquez comment le climat et le relief du Piémont, ainsi que le cycle du nebbiolo, déterminent l'emplacement des meilleures vignes et le style du vin.",
+     "pts": 7,
+     "a": [
+      "Climat continental : étés chauds, hivers froids, automne court → la saison de maturation est limitée.",
+      "Le nebbiolo débourre tôt → sensible au gel de printemps : on évite les bas de pente où l'air froid stagne.",
+      "Il mûrit très tard → il lui faut les coteaux des Langhe les mieux exposés (sud) pour mûrir avant l'automne.",
+      "Brouillard d'automne (nebbia) et grêle en fin de saison → les sites qui mûrissent le plus vite sont les plus sûrs.",
+      "Les Alpes, sur trois côtés, créent une ombre pluviométrique → étés assez secs, raisins sains.",
+      "Marnes calcaires ; selon les sols, vins plus parfumés (ouest) ou plus puissants et structurés (est).",
+      "Style : couleur pâle, grenat ; acidité élevée, tannins puissants, fort en alcool ; rose, cerise rouge, goudron.",
+      "Cette structure donne une très longue garde ; les sites capables de mûrir le nebbiolo sont rares → vin cher."
+     ],
+     "alt": "",
+     "tip": "« Il fait chaud » sans relier la chaleur au cycle long du nebbiolo ne rapporte rien. Couleur pâle : ne pas écrire « intense »."
+    },
+    {
+     "n": "2",
+     "q": "Un Barolo « traditionaliste » et un Barolo « moderniste » : identifiez deux choix de vinification ou d'élevage de chaque style, et la caractéristique que chacun donne au vin.",
+     "pts": 5,
+     "a": [
+      "Traditionaliste : longue macération → extraction maximale des tannins : vin austère jeune, très longue garde.",
+      "Traditionaliste : grands fûts anciens → peu d'arômes de bois ; le fruit et le caractère du nebbiolo dominent.",
+      "Moderniste : macération courte, cuves rotatives → couleur et fruit extraits vite, tannins plus souples.",
+      "Moderniste : barriques neuves → vanille, pain grillé, épices ; vin accessible plus tôt.",
+      "Les deux : au moins 38 mois dont 18 en bois (Riserva 62 mois) → arômes tertiaires : cuir, sous-bois, réglisse."
+     ],
+     "alt": "",
+     "tip": "Un choix sans son effet sur le vin = 0. Ne pas confondre « fût ancien » (neutre) et « barrique neuve » (arômes)."
+    },
+    {
+     "n": "3",
+     "q": "Un caviste propose un Valpolicella, un Valpolicella Ripasso et un Amarone della Valpolicella. Décrivez comment chacun est élaboré, puis expliquez la différence de style et de prix.",
+     "pts": 8,
+     "a": [
+      "Valpolicella : corvina des collines au nord de Vérone, vinifiée juste après la vendange, peu ou pas de bois.",
+      "→ corps léger, acidité élevée, cerise rouge ; à boire jeune ; prix bas.",
+      "Amarone : raisins séchés 3 à 4 mois en grenier aéré (fruttaio) → l'eau s'évapore : sucres, arômes, tannins concentrés.",
+      "Amarone fermenté jusqu'au sec → 15-16 % vol. (fort en alcool), corps puissant, cerise noire cuite, raisins secs, chocolat.",
+      "Élevage en fût → arômes plus complexes, aptitude au vieillissement.",
+      "Amarone cher : volume de jus perdu au séchage, place et main-d'œuvre, risque de pourriture, long élevage.",
+      "Ripasso : le Valpolicella est « repassé » sur les marcs de l'Amarone → nouvelle fermentation.",
+      "→ plus de corps, d'alcool et de tannins que le Valpolicella ; style et prix intermédiaires."
+     ],
+     "alt": "Recioto della Valpolicella (même séchage, fermentation arrêtée → rouge doux) accepté s'il est clairement distingué de l'Amarone, sec.",
+     "tip": "Amarone n'est pas doux : il est fermenté jusqu'au sec. Pour le prix, citer les coûts du séchage, pas « c'est meilleur »."
+    },
+    {
+     "n": "4",
+     "q": "Comparez le Barbaresco et le Barolo : situation du vignoble, règles d'élevage et style du vin.",
+     "pts": 5,
+     "a": [
+      "Même cépage, le nebbiolo, sur les collines des Langhe autour d'Alba, sur marnes calcaires.",
+      "Barbaresco : au nord-est d'Alba, plus bas, plus près du Tanaro → un peu plus chaud.",
+      "→ le nebbiolo y mûrit plus tôt ; tannins un peu moins puissants.",
+      "Élevage minimum : Barbaresco 26 mois dont 9 en bois ; Barolo 38 mois dont 18 en bois.",
+      "Barbaresco accessible plus tôt ; Barolo plus structuré, plus longue garde."
+     ],
+     "alt": "",
+     "tip": "Dire lequel est lequel à chaque ligne. « Barbaresco plus léger » seul ne suffit pas : donner la cause (site plus chaud)."
+    }
+   ]
+  },
+  {
+   "id": "e4q2",
+   "title": "Loire et Marlborough : melon, chenin, sauvignon",
+   "themes": [
+    "fr",
+    "nm",
+    "viti"
+   ],
+   "freq": 2,
+   "source": "Thème récurrent : Sancerre contre Marlborough et la Loire reviennent dans les banques de préparation ; question 2 = vins tranquilles.",
+   "intro": "Une cave propose les vins A et B ainsi qu'un Sancerre. Elle hésite à ajouter un sauvignon blanc de Marlborough (Nouvelle-Zélande).",
+   "labels": [
+    {
+     "cap": "Vin A",
+     "l1": "Muscadet",
+     "l2": [
+      "Sur lie"
+     ],
+     "l3": [
+      "Appellation d'origine contrôlée",
+      "12 % vol"
+     ]
+    },
+    {
+     "cap": "Vin B",
+     "l1": "Vouvray",
+     "l2": [
+      "Moelleux"
+     ],
+     "l3": [
+      "Appellation d'origine contrôlée",
+      "12 % vol"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Décrivez les vins A et B sous les rubriques : douceur, acidité, corps, arômes, aptitude au vieillissement.",
+     "pts": 8,
+     "a": [
+      "A : sec.",
+      "A : acidité élevée, corps léger.",
+      "A : intensité légère : citron, pomme ; notes de levure (pâte à pain), parfois un léger perlant.",
+      "A : à boire jeune.",
+      "B : moelleux : sucre résiduel.",
+      "B : acidité élevée (chenin), qui équilibre le sucre ; corps moyen à moyen(+).",
+      "B : pomme, poire, miel ; abricot, marmelade si les raisins sont botrytisés.",
+      "B : très longue garde, grâce à l'acidité élevée et au sucre."
+     ],
+     "alt": "",
+     "tip": "Une ligne par rubrique et par vin. Mots SAT : « moelleux », pas « sucré » ; « acidité élevée », pas « vif »."
+    },
+    {
+     "n": "2",
+     "q": "Expliquez comment le climat, le cépage et l'élevage « sur lie » donnent au vin A son style.",
+     "pts": 5,
+     "a": [
+      "Climat océanique près de l'Atlantique : doux, humide, nuageux → maturation lente : acidité élevée, alcool modéré.",
+      "Melon blanc : précoce et résistant au froid → il mûrit dans ce climat frais.",
+      "Cépage neutre → intensité légère : citron, pomme.",
+      "Sur lie : le vin reste sur ses lies fines tout l'hiver, sans soutirage → texture plus ronde, notes de levure.",
+      "Mise en bouteille directement depuis la cuve → garde un léger perlant (CO₂) qui renforce la fraîcheur.",
+      "Humidité → risque de maladies, millésimes variables."
+     ],
+     "alt": "",
+     "tip": "« Sur lie » sans dire ce que cela apporte au vin (texture, levure, perlant) ne rapporte rien."
+    },
+    {
+     "n": "3",
+     "q": "Expliquez pourquoi un producteur de Vouvray ne peut pas produire un vin moelleux chaque année.",
+     "pts": 4,
+     "a": [
+      "Vouvray : chenin 100 %, climat frais de transition (océanique à continental) → la maturité varie selon l'année.",
+      "Années chaudes : raisins plus mûrs, passerillés ou botrytisés (chenin sensible au botrytis) → assez de sucre pour un moelleux.",
+      "Années fraîches : raisins moins mûrs, acidité élevée → vins secs ou demi-secs, ou mousseux.",
+      "Moelleux : tries successives à la main, rendements faibles → coût élevé, production seulement quand l'année le permet.",
+      "La mention de douceur sur l'étiquette (sec, demi-sec, moelleux) indique le style de l'année."
+     ],
+     "alt": "",
+     "tip": "La question porte sur la variation d'une année à l'autre : relier chaque style au millésime."
+    },
+    {
+     "n": "4",
+     "q": "Comparez un Sancerre et un sauvignon blanc de Marlborough : climat, sols, vinification et style. Dites clairement de quel vin vous parlez.",
+     "pts": 8,
+     "a": [
+      "Sancerre : climat continental, hivers froids, étés chauds mais courts, gel de printemps.",
+      "Marlborough : climat océanique, très ensoleillé et sec (ombre des montagnes), nuits fraîches, saison longue.",
+      "Marlborough : fort ensoleillement et UV, grande amplitude → arômes d'intensité prononcée, acidité élevée gardée.",
+      "Sancerre : terres blanches (marnes kimméridgiennes), caillottes (calcaire), silex.",
+      "Marlborough : graviers et limons alluviaux ; argiles au sud.",
+      "Sancerre : inox à basse température, pas de FML, pas de bois → arômes primaires, acidité élevée.",
+      "Marlborough : vendange mécanique de nuit, transport rapide, inox froid, levures aromatiques, protection contre l'oxydation.",
+      "Marlborough : assemblage de parcelles différentes → complexité.",
+      "Sancerre : plus retenu : groseille à maquereau, citron, herbe coupée, silex ; corps léger à moyen.",
+      "Marlborough : plus exubérant : fruit de la passion, groseille à maquereau, poivron vert, herbe coupée."
+     ],
+     "alt": "",
+     "tip": "Comparer rubrique par rubrique. « Marlborough est plus fruité » sans la cause (soleil, UV, nuits fraîches) = un demi-point au mieux."
+    }
+   ]
+  },
+  {
+   "id": "e4q3",
+   "title": "Argentine : altitude, malbec et torrontés",
+   "themes": [
+    "nm",
+    "viti",
+    "serv"
+   ],
+   "freq": 2,
+   "source": "Thème récurrent : l'altitude en Argentine revient dans les rapports de candidats ; question 3 = vins tranquilles + conseil.",
+   "intro": "",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Expliquez comment les facteurs naturels de Mendoza permettent de produire des vins de qualité malgré une latitude basse et un climat désertique.",
+     "pts": 8,
+     "a": [
+      "Au pied est des Andes : ombre pluviométrique → climat très sec et très ensoleillé.",
+      "Sec → peu de maladies, raisins sains.",
+      "Pluie insuffisante → irrigation indispensable avec l'eau de fonte des Andes (goutte-à-goutte) : le vigneron dose l'eau.",
+      "Altitude (Luján de Cuyo 800-1 100 m, Valle de Uco 900 à plus de 1 500 m) → compense la latitude basse.",
+      "Nuits fraîches, grande amplitude thermique → acidité et arômes gardés ; sucre et tannins mûrs le jour.",
+      "Fort rayonnement UV en altitude → peaux plus épaisses : couleur intense, plus de tannins.",
+      "Sols alluviaux sableux et pauvres → peu de vigueur ; peu de phylloxéra, beaucoup de vignes franches de pied.",
+      "Risques : grêle (filets anti-grêle), vent chaud et sec au printemps qui perturbe la floraison → rendements variables."
+     ],
+     "alt": "",
+     "tip": "Chaque facteur doit aller jusqu'au raisin ou au vin. Citer l'altitude sans l'amplitude thermique et l'acidité = 1 point au lieu de 2."
+    },
+    {
+     "n": "2",
+     "q": "Un malbec de la Valle de Uco coûte souvent bien plus cher qu'un malbec de l'est de Mendoza. Expliquez pourquoi.",
+     "pts": 6,
+     "a": [
+      "Uco : 900 à plus de 1 500 m, plus frais → maturation lente : malbec plus floral (violette), acidité plus élevée.",
+      "Uco : palissage pour la qualité, rendements plus bas → raisins concentrés.",
+      "Uco : souvent élevé en fût → coût des barriques ; vanille, épices, plus de complexité et de garde.",
+      "Est de Mendoza : chaud et plat → maturité facile, grandes quantités.",
+      "Est : treille haute (parral), irrigation généreuse, rendements élevés → fruits mûrs simples, moins de concentration.",
+      "Est : grandes cuves inox, vendu jeune, gros volumes → coût et prix bas."
+     ],
+     "alt": "",
+     "tip": "Sujet « haut de gamme ou volume » : donner les leviers des deux côtés (site, rendements, chai), pas seulement ceux du vin cher."
+    },
+    {
+     "n": "3",
+     "q": "Salta : décrivez un torrontés de Cafayate, puis expliquez comment le site et les choix au chai donnent ce style.",
+     "pts": 6,
+     "a": [
+      "Vignes parmi les plus hautes du monde : 1 700 à plus de 3 000 m.",
+      "Altitude → nuits très fraîches, grande amplitude : arômes préservés malgré la latitude basse.",
+      "Fort ensoleillement et UV → raisins très mûrs, riches en sucre → vin fort en alcool.",
+      "Style : blanc sec, intensité prononcée : rose, pêche, raisin ; parfois une légère amertume.",
+      "Chai : inox à basse température, sans FML ni bois → arômes primaires floraux préservés.",
+      "À boire jeune et frais, pour garder son fruit."
+     ],
+     "alt": "",
+     "tip": "Ne pas confondre avec le malbec : la question porte sur le blanc aromatique de Salta."
+    },
+    {
+     "n": "4",
+     "q": "Un client aime le Condrieu (viognier) mais le trouve trop cher. Recommandez un vin argentin, justifiez votre choix, puis indiquez la température de service et le verre.",
+     "pts": 5,
+     "a": [
+      "Recommandation : un torrontés de Salta (Cafayate).",
+      "Comme le viognier : blanc sec très aromatique, floral et fruité (pêche, fleurs).",
+      "Comme le Condrieu : fort en alcool, texture ample.",
+      "Prix plus bas : production plus importante ; Condrieu = petite appellation sur coteaux de granite.",
+      "Température : environ 8-12 °C : frais pour la fraîcheur, pas trop froid pour ne pas fermer les arômes.",
+      "Verre à vin blanc en forme de tulipe → concentre les arômes."
+     ],
+     "alt": "7-10 °C (blanc aromatique, frais) accepté. Un chardonnay de la Valle de Uco est accepté s'il est bien justifié (corps, fût).",
+     "tip": "Un pays sans vin précis = 0. La justification doit comparer le style des deux vins, puis le prix."
+    }
+   ]
+  },
+  {
+   "id": "e4q4",
+   "title": "Moscato d'Asti et porto : garder le sucre du raisin",
+   "themes": [
+    "eff",
+    "doux",
+    "serv"
+   ],
+   "freq": 3,
+   "source": "Classique : méthode Asti et porto ; plan WSET : question 4 = effervescents + mutés + service.",
+   "intro": "Pour la fin des repas, un caviste propose un Moscato d'Asti, un Asti et un porto Ruby Reserve.",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1",
+     "q": "Décrivez la méthode Asti, puis expliquez pourquoi le Moscato d'Asti est doux, peu alcoolisé et très aromatique.",
+     "pts": 7,
+     "a": [
+      "Cépage moscato bianco, très aromatique (raisin, pêche, fleurs), autour d'Asti dans le Piémont.",
+      "Une seule fermentation, en cuve close : le CO₂ produit reste dissous dans le vin.",
+      "Fermentation arrêtée par le froid, puis filtration → levures retirées, sucre résiduel gardé : vin doux.",
+      "Arrêt tôt → alcool faible : Moscato d'Asti vers 5,5 % vol., Asti vers 7 % vol.",
+      "Moscato d'Asti : moins de CO₂, perlant (1-2,5 bar) ; Asti : mousseux.",
+      "Pas d'élevage sur lies, pas d'autolyse → arômes primaires du raisin intacts.",
+      "Mis en bouteille et vendu vite → à boire jeune, frais, pour garder les arômes."
+     ],
+     "alt": "",
+     "tip": "Pas de deuxième fermentation, pas de liqueur d'expédition : c'est la seule méthode à une fermentation."
+    },
+    {
+     "n": "2",
+     "q": "Expliquez comment les facteurs naturels de la vallée du Douro et la conduite de la vigne influencent le raisin destiné au porto.",
+     "pts": 6,
+     "a": [
+      "Abrité des pluies atlantiques par la Serra do Marão → climat continental chaud et sec.",
+      "→ raisins très mûrs, riches en sucre, en couleur et en tannins.",
+      "Schiste : la roche se fend verticalement → les racines descendent chercher l'eau malgré la sécheresse.",
+      "Pentes très raides → terrasses : socalcos (murets de pierre), patamares (terre, petits tracteurs), vinha ao alto.",
+      "Pentes → beaucoup de travail manuel, rendements faibles → coût élevé.",
+      "Cépages : touriga nacional (arômes floraux, structure), touriga franca (le plus planté) ; vieilles vignes en complantation."
+     ],
+     "alt": "",
+     "tip": "Ne pas décrire ici la vinification : la question s'arrête au raisin."
+    },
+    {
+     "n": "3",
+     "q": "Expliquez comment le porto est vinifié jusqu'au mutage, et l'effet de chaque étape sur le vin.",
+     "pts": 7,
+     "a": [
+      "Fermentation courte (2-3 jours) → il faut extraire couleur et tannins très vite, avant le mutage.",
+      "Foulage au pied en lagares → extraction rapide et douce.",
+      "Lagares à pistons plongeurs, cuves d'autovinification → même extraction rapide, à moindre coût.",
+      "Mutage : ajout d'eau-de-vie de vin (~77 %) quand le moût est vers 6-8 % vol.",
+      "L'alcool tue les levures → fermentation arrêtée : beaucoup de sucre gardé → vin doux.",
+      "Vin fortifié, fort en alcool : 19-22 % vol.",
+      "Résultat : rouge doux, corps puissant, fruits noirs, cassis, chocolat ; tannins puissants pour les Vintage."
+     ],
+     "alt": "",
+     "tip": "Le mutage a lieu pendant la fermentation (vin doux), pas après comme pour le xérès (vin sec)."
+    },
+    {
+     "n": "4",
+     "q": "Le client sert le Moscato d'Asti et le porto Ruby Reserve à la fin d'un repas. Conseillez-le sur la température, le verre, et la conservation de chaque bouteille une fois ouverte.",
+     "pts": 5,
+     "a": [
+      "Moscato d'Asti : bien frais, 6-10 °C → fraîcheur, arômes, sucre moins lourd.",
+      "Moscato d'Asti : verre à vin blanc ou flûte → garde le perlant et les arômes.",
+      "Moscato ouvert : bouchon spécial pour effervescent, au frais ; à finir en un ou deux jours (perlant et arômes s'en vont).",
+      "Porto Ruby : 15-18 °C, comme un rouge corsé ; trop chaud, l'alcool domine.",
+      "Porto : petite portion dans un verre plus petit (vin doux, fort en alcool).",
+      "Ruby ouvert : rebouché, se garde quelques semaines ; l'alcool et le sucre le protègent, mais il perd peu à peu son fruit."
+     ],
+     "alt": "",
+     "tip": "Donner une température chiffrée et sa raison pour chaque vin."
+    }
+   ]
+  }
+ ]
+}

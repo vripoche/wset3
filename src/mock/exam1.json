@@ -1,0 +1,363 @@
+{
+ "exam": 1,
+ "questions": [
+  {
+   "id": "e1q1",
+   "title": "Italie du Sud et Sicile : altitude, chaleur et volume",
+   "themes": [
+    "eu",
+    "viti"
+   ],
+   "freq": 2,
+   "source": "Thème récurrent : l'Italie revient dans les rapports de candidats ; plan WSET : question 1 = vins tranquilles.",
+   "intro": "Le Sud de l'Italie et la Sicile ont un climat méditerranéen chaud et sec. On y produit à la fois des rouges de longue garde et de grands volumes de vins de cépage bon marché.",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1",
+     "pts": 7,
+     "q": "Taurasi (Campanie) : expliquez comment les facteurs naturels et le cépage aglianico permettent d'y produire un rouge de longue garde malgré la chaleur du Sud.",
+     "a": [
+      "Vignes dans les collines des Apennins, entre 400 et 700 m d'altitude.",
+      "Altitude → nuits plus fraîches → maturation plus lente, acide conservé → acidité élevée malgré la chaleur.",
+      "aglianico mûrit très tard : il a besoin de la longue saison chaude du Sud pour mûrir complètement.",
+      "La fraîcheur de l'altitude allonge encore la saison → sucre, tannins et arômes mûrissent ensemble : vin équilibré.",
+      "Climat chaud et sec → raisins sains et mûrs chaque année → corps puissant, fruits noirs.",
+      "Sols volcaniques drainants → vigueur limitée, petits rendements → raisins concentrés.",
+      "Peau de l'aglianico → tannins puissants ; avec l'acidité élevée, ils forment la structure de garde.",
+      "Élevage d'au moins 3 ans avant la vente → tannins assouplis ; avec l'âge, cuir, notes de terre."
+     ],
+     "alt": "Aglianico del Vulture (Basilicate, pentes volcaniques du mont Vulture) : accepté comme exemple du même principe.",
+     "tip": "Citer « altitude » ou « aglianico » sans l'effet sur le raisin puis sur le vin (acidité, tannins, garde) ne rapporte pas le point."
+    },
+    {
+     "n": "2",
+     "pts": 6,
+     "q": "Etna (Sicile) : décrivez les conditions de culture de la vigne sur le volcan et expliquez pourquoi ses vins ont une acidité élevée alors que la Sicile est très chaude.",
+     "a": [
+      "Volcan actif : vignes en altitude, de 400 m à plus de 1 000 m.",
+      "Altitude → températures plus basses, nuits fraîches → maturation lente, acide conservé → acidité élevée.",
+      "Climat sicilien chaud, sec et venteux → peu de maladies, viticulture biologique facile, raisins sains.",
+      "Sols volcaniques sableux, drainants, peu de réserve en eau → vigueur faible, petits rendements, raisins concentrés.",
+      "Nombreuses vieilles vignes franches de pied → rendements faibles, concentration, intensité.",
+      "Conduite en gobelet : vigne basse dont le feuillage ombre les grappes → maturité sans brûlure ; pas mécanisable.",
+      "Style : rouges et blancs à l'acidité élevée, plus frais que les vins de la plaine sicilienne."
+     ],
+     "alt": "",
+     "tip": "Il faut la chaîne altitude → maturation lente → acide conservé → acidité élevée. Décrire le climat sicilien seul ne répond pas au « pourquoi »."
+    },
+    {
+     "n": "3",
+     "pts": 7,
+     "q": "Pouilles : expliquez comment le relief, le climat et le cépage primitivo donnent un rouge fort en alcool, et pourquoi la région produit surtout des vins de volume.",
+     "a": [
+      "Pouilles plates, très chaudes et sèches → maturation rapide, beaucoup de sucre → vin fort en alcool, corps puissant.",
+      "Pas d'altitude pour rafraîchir les nuits → l'acide chute pendant la maturation → acidité moins élevée qu'en Campanie.",
+      "primitivo : maturité irrégulière (baies vertes et baies flétries sur une même grappe).",
+      "→ on vendange tard pour que toutes les baies mûrissent → sucre très élevé : fort en alcool, fruits noirs cuits.",
+      "→ les fermentations peuvent laisser un peu de sucre résiduel dans le vin.",
+      "Relief plat → palissage moderne et vendange mécanique possibles → coûts bas.",
+      "Le gobelet traditionnel (alberello), peu productif, recule au profit du palissage → rendements plus élevés.",
+      "Chaleur sèche, raisins sains → rendements élevés et réguliers → gros volumes à bas prix (Primitivo, Salice Salentino)."
+     ],
+     "alt": "negroamaro (Salice Salentino : prune bleue, cerise noire, légère amertume) accepté comme autre cépage de volume.",
+     "tip": "« Il fait chaud » ne suffit pas : reliez la chaleur au sucre puis à l'alcool, et le relief plat aux coûts et aux volumes."
+    },
+    {
+     "n": "4",
+     "pts": 5,
+     "q": "Comparez un Taurasi et un nero d'avola Terre Siciliane IGT : tannins, arômes, aptitude au vieillissement et prix.",
+     "a": [
+      "Tannins : Taurasi puissants ; nero d'avola moyens.",
+      "Arômes : Taurasi fruits noirs, puis cuir et terre avec l'âge ; nero d'avola fruit primaire, prune bleue, cerise noire.",
+      "Garde : Taurasi de longue garde (acidité élevée, tannins puissants, au moins 3 ans d'élevage).",
+      "Garde : nero d'avola IGT à boire jeune, ne gagnerait pas à vieillir.",
+      "Prix : Taurasi plus cher (collines, petits rendements, DOCG, long élevage).",
+      "Prix : Terre Siciliane bon marché (gros volumes, vin de cépage, élevage court)."
+     ],
+     "alt": "",
+     "tip": "Comparer = donner les deux vins pour chaque rubrique. Un seul vin décrit = moitié des points au mieux."
+    }
+   ]
+  },
+  {
+   "id": "e1q2",
+   "title": "Le riesling : Mosel, Clare Valley et Alsace",
+   "themes": [
+    "eu",
+    "nm",
+    "vini"
+   ],
+   "freq": 3,
+   "source": "Classique : un cépage dans plusieurs régions ; plan WSET : question 2 = vins tranquilles, ici avec étiquettes.",
+   "intro": "Le riesling donne des vins très différents selon le climat et les choix du producteur. Les vins A et B ci-dessous sont deux rieslings.",
+   "labels": [
+    {
+     "cap": "Vin A",
+     "l1": "Riesling Kabinett",
+     "l2": [
+      "Mosel",
+      "Prädikatswein"
+     ],
+     "l3": [
+      "Allemagne",
+      "8 % vol"
+     ]
+    },
+    {
+     "cap": "Vin B",
+     "l1": "Riesling",
+     "l2": [
+      "Clare Valley"
+     ],
+     "l3": [
+      "Australie-Méridionale",
+      "12 % vol"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "pts": 8,
+     "q": "Décrivez les vins A et B sous les rubriques : douceur, alcool et corps, arômes, aptitude au vieillissement.",
+     "a": [
+      "Douceur : vin A demi-sec à moelleux (sucre résiduel : 8 % vol. = fermentation arrêtée).",
+      "Douceur : vin B sec (fermenté jusqu'au bout).",
+      "Alcool et corps : vin A alcool faible, corps léger.",
+      "Alcool et corps : vin B alcool moyen, corps moyen, plus ample que A.",
+      "Arômes : vin A fleurs, pomme verte, citron.",
+      "Arômes : vin B citron vert prononcé, fruit pur, sans bois.",
+      "Garde : vin A peut être bu maintenant, mais bon potentiel de garde (acidité élevée) → miel, pain grillé, essence.",
+      "Garde : vin B peut être bu maintenant, mais bon potentiel de garde → pain grillé, kérosène avec l'âge."
+     ],
+     "alt": "Corps moyen(−) accepté pour le vin B. Pomme et citron = une seule idée si le reste manque.",
+     "tip": "2 vins × 4 rubriques = 8 points. Employez les termes du lexique (kérosène, essence, pain grillé, miel)."
+    },
+    {
+     "n": "2",
+     "pts": 6,
+     "q": "Le vin A contient du sucre résiduel et n'a que 8 % vol. Expliquez comment le climat de la Moselle et les choix du vinificateur donnent ce style, et pourquoi ce sucre est utile.",
+     "a": [
+      "Climat frais, à la limite de la maturité → maturation lente : sucre modéré dans le raisin.",
+      "→ l'acide est conservé → acidité élevée.",
+      "Kabinett : raisins mûrs mais les moins mûrs des Prädikats ; chaptalisation interdite → alcool potentiel bas.",
+      "Le vinificateur arrête la fermentation avant la fin, par le froid puis la filtration des levures.",
+      "→ une partie du sucre n'est pas transformée : sucre résiduel et alcool faible (8 % vol.).",
+      "Le sucre résiduel équilibre l'acidité élevée : sans lui, le vin paraîtrait mince et trop acide.",
+      "Inox ou grands fûts anciens, sans FML → acidité élevée et fruit frais gardés."
+     ],
+     "alt": "Ajout de Süssreserve (moût non fermenté) après une fermentation complète : accepté (surtout pour les vins de base).",
+     "tip": "« Arrêt de fermentation » sans dire comment (froid, filtration) ni l'effet (sucre gardé, alcool faible) ne vaut qu'un point."
+    },
+    {
+     "n": "3",
+     "pts": 6,
+     "q": "Le producteur du vin B veut garder la fraîcheur et le fruit du riesling. Identifiez trois choix qu'il fait au chai ou à la mise en bouteille, et expliquez l'effet de chacun sur le vin.",
+     "a": [
+      "Vendange de nuit, raisins gardés au frais → arômes frais protégés, pas d'oxydation avant la fermentation.",
+      "Fermentation en inox à basse température (contrôle des températures) → arômes primaires purs : citron vert, fleurs.",
+      "Pas de fût de chêne → aucun arôme de bois (vanille, pain grillé) : le fruit du cépage reste au premier plan.",
+      "Pas de FML → acide malique conservé : acidité élevée, pas d'arôme de beurre.",
+      "Protection contre l'oxygène (cuves pleines, gaz inerte, SO₂) → couleur pâle, fruit frais.",
+      "Capsule à vis (adoptée en Clare Valley en 2000) → presque pas d'oxygène, pas de goût de bouchon : fruit gardé.",
+      "Fermentation menée jusqu'au sec → vin sec, alcool moyen."
+     ],
+     "alt": "",
+     "tip": "3 choix × 2 points : le choix (1 point), son effet sur le vin (1 point). Un choix sans effet = 1 point."
+    },
+    {
+     "n": "4",
+     "pts": 5,
+     "q": "Un riesling d'Alsace Grand Cru coûte souvent bien plus cher qu'un riesling d'Alsace de la plaine. Expliquez pourquoi.",
+     "a": [
+      "Grands Crus sur les coteaux des Vosges (200-400 m), exposés est et sud-est → soleil du matin, maturité complète.",
+      "Coteaux bien drainés, sols variés → vigueur limitée, rendements plus faibles → raisins concentrés, arômes intenses.",
+      "Plaine alluviale plus fertile → rendements élevés → vins de volume, moins intenses, moins chers.",
+      "Pentes → travail en grande partie manuel, peu mécanisable → coûts plus élevés.",
+      "Ombre pluviométrique des Vosges, automnes longs et secs → riesling mûr, sec, acidité élevée, citron, pierres mouillées.",
+      "Concentration + acidité élevée → longue garde (essence, kérosène) : vin plus recherché.",
+      "Grand Cru : seulement 51 lieux-dits, production limitée et réputée → prix plus élevé."
+     ],
+     "alt": "",
+     "tip": "Reliez chaque facteur au coût ou à la qualité, donc au prix. Une liste de facteurs sans conséquence ne vaut que la moitié."
+    }
+   ]
+  },
+  {
+   "id": "e1q3",
+   "title": "Chili : rapport qualité-prix, côte et vallée centrale",
+   "themes": [
+    "nm",
+    "viti",
+    "serv"
+   ],
+   "freq": 2,
+   "source": "Le Chili revient dans les banques d'entraînement ; plan WSET : question 3 = vins tranquilles + conseil client.",
+   "intro": "Le Chili est connu pour ses vins à bon rapport qualité-prix, mais il produit aussi des vins haut de gamme, des vallées côtières à la vallée centrale.",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1",
+     "pts": 9,
+     "q": "Expliquez pourquoi le Chili peut produire de grands volumes de vins mûrs et sains à un prix modéré.",
+     "a": [
+      "Climat méditerranéen : étés chauds, secs et ensoleillés → raisins mûrs chaque année → fruit mûr, fruits noirs.",
+      "Étés secs → peu de maladies (mildiou, pourriture) → peu de traitements, raisins sains, coûts réduits.",
+      "Irrigation par l'eau de fonte des Andes (canaux, goutte-à-goutte) → la vigne ne manque pas d'eau.",
+      "→ rendements élevés et réguliers d'une année sur l'autre → gros volumes.",
+      "Isolement (désert d'Atacama, Andes, océan, glaces du sud) → le phylloxéra n'est jamais arrivé.",
+      "→ vignes franches de pied : pas de greffage sur porte-greffe, plantation moins coûteuse.",
+      "Vallée centrale (Entre Cordilleras) chaude et vaste → palissage et vendange mécanique → coûts bas.",
+      "Coûts de la terre et de la main-d'œuvre plus bas qu'en Europe → prix de revient bas.",
+      "Grandes entreprises, production à grande échelle → économies d'échelle, prix compétitifs à l'export.",
+      "Air froid descendu des Andes la nuit → acidité conservée : même les vins bon marché restent frais et fruités."
+     ],
+     "alt": "",
+     "tip": "Chaque facteur doit mener au volume, à la régularité ou au coût. Ne décrivez pas les régions une à une."
+    },
+    {
+     "n": "2",
+     "pts": 10,
+     "q": "Comparez les vallées côtières (Casablanca, San Antonio) et la vallée centrale (Maipo, Colchagua) : climat, cépages plantés et style des vins. Expliquez aussi pourquoi les vins côtiers coûtent souvent plus cher.",
+     "a": [
+      "Côte : courant froid de Humboldt → brouillard matinal, brises fraîches → maturation lente, acide conservé.",
+      "Côte → cépages précoces de climat frais : sauvignon blanc, chardonnay, pinot noir.",
+      "Côte : sauvignon blanc à l'acidité élevée, agrumes, herbe coupée.",
+      "San Antonio (Leyda), encore plus près de la mer, est plus frais que Casablanca → acidité encore plus vive.",
+      "Vallée centrale (Entre Cordilleras) : abritée de la mer par la cordillère de la Côte, chaude et sèche → sucre élevé.",
+      "→ cépages tardifs qui ont besoin de chaleur : cabernet sauvignon (Maipo), carmenère, syrah (Colchagua).",
+      "Maipo : cabernet sauvignon élégant, cassis, menthe.",
+      "Colchagua : rouges puissants, fruits noirs mûrs ; carmenère au poivre noir.",
+      "Vallée centrale : air froid des Andes la nuit → acidité conservée dans les rouges.",
+      "Coût côtier : gel de printemps à Casablanca → récoltes réduites, protection antigel coûteuse.",
+      "Coût côtier : eau rare (puits) → irrigation limitée et chère, rendements plus faibles → prix plus élevé."
+     ],
+     "alt": "",
+     "tip": "Comparer = les deux zones pour chaque point. Le prix doit être expliqué par les coûts (gel, eau, rendements)."
+    },
+    {
+     "n": "3 a",
+     "pts": 4,
+     "q": "Un client aime le Pauillac mais cherche un vin chilien moins cher, de style proche. Recommandez un vin précis et justifiez votre choix.",
+     "a": [
+      "Recommandation : un cabernet sauvignon de Maipo (ou un assemblage bordelais de Maipo), élevé en fût de chêne.",
+      "Même cépage dominant que le Pauillac → cassis, tannins et structure proches.",
+      "Maipo : réputé pour un cabernet élégant ; air froid des Andes la nuit → acidité conservée, fraîcheur.",
+      "Élevage en fût → notes de chêne (vanille, pain grillé, cèdre) et aptitude au vieillissement, comme un Pauillac.",
+      "Prix plus bas : coûts de production plus faibles, pas de réputation de cru classé à payer.",
+      "Prévenir le client : fruit plus mûr, souvent menthe ou eucalyptus, tannins un peu plus souples."
+     ],
+     "alt": "Accepté : cabernet sauvignon ou assemblage de Colchagua ou de Cachapoal, si la justification relie cépage, style et prix.",
+     "tip": "Un vin vague (« un rouge chilien ») ne rapporte rien : nommez cépage et vallée, puis reliez-les au style du Pauillac."
+    },
+    {
+     "n": "3 b",
+     "pts": 2,
+     "q": "À quelle température servez-vous ce vin ? Le décantez-vous ? Justifiez.",
+     "a": [
+      "15-18 °C (rouge corsé) : plus chaud, l'alcool domine ; trop frais, les tannins paraissent plus durs.",
+      "Jeune : le carafer pour l'aérer → arômes plus ouverts, tannins plus souples.",
+      "Âgé : le décanter pour séparer le vin de son dépôt."
+     ],
+     "alt": "",
+     "tip": "Une température sans justification, ou « chambré » sans chiffre, ne vaut pas le point."
+    }
+   ]
+  },
+  {
+   "id": "e1q4",
+   "title": "Prosecco et xérès : cuve close, oxydation, douceur",
+   "themes": [
+    "eff",
+    "doux",
+    "serv"
+   ],
+   "freq": 2,
+   "source": "Plan WSET : question 4 = effervescents + mutés ; Prosecco et xérès reviennent dans les banques d'entraînement.",
+   "intro": "",
+   "labels": [],
+   "parts": [
+    {
+     "n": "1 a",
+     "pts": 6,
+     "q": "Un caviste vend un Prosecco DOC Brut et un Crémant de Bourgogne Brut. Comparez leurs méthodes d'élaboration et expliquez l'effet de chacune sur le style et sur le prix.",
+     "a": [
+      "Prosecco : prise de mousse en grande cuve close sous pression, puis filtration et mise en bouteille sous pression.",
+      "Crémant : prise de mousse dans la bouteille vendue, après le tirage (vin + sucre + levures).",
+      "Prosecco : contact court avec les lies → peu d'autolyse : arômes primaires du glera gardés (pomme, poire, acacia).",
+      "Crémant : au moins 9 mois sur lies → autolyse : brioche, biscuit, pain grillé, plus de complexité.",
+      "Le producteur de Prosecco choisit la cuve close pour garder le fruit et les fleurs du glera, à boire jeune.",
+      "Cuve close : rapide, gros volumes, ni remuage ni dégorgement → coût bas, Prosecco moins cher.",
+      "Méthode traditionnelle : remuage, dégorgement, stock immobilisé des mois → coût et prix plus élevés.",
+      "Prosecco à boire jeune, sur le fruit ; Crémant plus complexe, plus apte à la garde."
+     ],
+     "alt": "",
+     "tip": "Comparez les deux vins à chaque étape. « Cuve close = bon marché » sans dire pourquoi elle coûte moins ne vaut pas le point."
+    },
+    {
+     "n": "1 b",
+     "pts": 4,
+     "q": "Expliquez pourquoi un Conegliano Valdobbiadene Prosecco Superiore DOCG est généralement plus cher qu'un Prosecco DOC.",
+     "a": [
+      "Prosecco DOC : vaste zone de plaine (Vénétie et Frioul) → rendements élevés, mécanisation, coût bas.",
+      "Superiore : collines très raides → travail manuel, vendange manuelle → coût élevé.",
+      "Collines : meilleure exposition, sols drainés, nuits plus fraîches → maturation lente, arômes plus fins.",
+      "→ plus de finesse : vin de meilleure qualité, plus recherché.",
+      "Rendements plus faibles, zone plus petite, DOCG → production limitée, prix plus élevé."
+     ],
+     "alt": "",
+     "tip": ""
+    },
+    {
+     "n": "2 a",
+     "pts": 5,
+     "q": "Un amontillado et un oloroso sont tous deux secs et vieillis au contact de l'oxygène. Expliquez pourquoi l'amontillado a des notes d'amande que l'oloroso n'a pas, et décrivez le style de chacun.",
+     "a": [
+      "Les deux : palomino fermenté jusqu'au sec, puis muté → vins secs ; vieillis en solera.",
+      "Amontillado : vin fin, muté à 15-15,5 % vol. → la flor peut vivre : élevage biologique d'abord.",
+      "La flor protège de l'oxygène et donne amande, pâte à pain, pomme ; elle consomme le glycérol → corps plus léger.",
+      "Puis la flor meurt, ou le vin est remuté à 17 % vol. pour la tuer → élevage oxydatif : couleur ambrée, noisette.",
+      "Amontillado : ambré, sec, amande (flor) et noisette (oxydation).",
+      "Oloroso : vin plus structuré, muté d'emblée à 17 % vol. → pas de flor, oxydation seule.",
+      "Oloroso : brun, sec, corps puissant, noix, caramel, toffee ; aucune note de flor."
+     ],
+     "alt": "",
+     "tip": "Le point clé est l'ordre des élevages : biologique puis oxydatif (amontillado), oxydatif seul (oloroso)."
+    },
+    {
+     "n": "2 b",
+     "pts": 5,
+     "q": "Les xérès doux sont soit des vins de raisins séchés (Pedro Ximénez), soit des vins adoucis (Pale Cream, Cream). Décrivez comment chacun est élaboré et son style.",
+     "a": [
+      "PX : raisins de pedro ximénez séchés au soleil (asoleo) → eau évaporée, sucre très concentré.",
+      "PX : moût si sucré qu'il fermente à peine ; il est muté → sucre gardé, vin très doux.",
+      "PX : élevage oxydatif en solera → brun, très doux, corps puissant, raisins secs, figue, caramel.",
+      "Cream : oloroso adouci (souvent avec du PX) → brun, doux, noix, caramel, fruits secs.",
+      "Pale Cream : xérès d'élevage biologique (type fino) adouci avec du moût concentré rectifié, incolore → reste pâle.",
+      "Pale Cream : jaune citron pâle, doux, corps léger à moyen, amande, pâte à pain.",
+      "Vins adoucis : le sucre est ajouté par assemblage, après l'élevage, avant la mise en bouteille."
+     ],
+     "alt": "Accepté : Medium (amontillado adouci) s'il est correctement décrit.",
+     "tip": "Distinguez l'origine du sucre : raisins séchés (PX) ou ajout après l'élevage (Cream, Pale Cream)."
+    },
+    {
+     "n": "3",
+     "pts": 5,
+     "q": "Dans un bar à vins, une bouteille de fino et une bouteille d'oloroso sont ouvertes le même soir. Expliquez comment servir chacune, puis la conserver une fois ouverte.",
+     "a": [
+      "Fino : servi bien frais (environ 6-10 °C), comme un blanc léger, pour sa fraîcheur.",
+      "Fino : protégé de l'oxygène par la flor pendant tout l'élevage → il perd vite sa fraîcheur une fois ouvert.",
+      "Fino : reboucher, garder au réfrigérateur, finir en quelques jours.",
+      "Fino : préférer de petits formats et des bouteilles récentes → moins de pertes.",
+      "Oloroso : servi légèrement frais ou à température ambiante fraîche (environ 12-16 °C).",
+      "Oloroso : déjà oxydé pendant l'élevage → plus stable : se garde plusieurs semaines rebouché.",
+      "Les deux : bouteille rebouchée, debout, au frais, à l'abri de la lumière ; petit verre (fort en alcool)."
+     ],
+     "alt": "",
+     "tip": "La durée de conservation doit être justifiée par l'élevage : biologique (fragile) ou oxydatif (stable)."
+    }
+   ]
+  }
+ ]
+}
